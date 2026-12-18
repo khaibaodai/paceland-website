@@ -413,6 +413,9 @@ for (const p of PROJECTS) {
   const relatedFinal = related.length ? related : PROJECTS.filter((x) => x.id !== p.id).slice(0, 3);
   const detail = loadDetail(p.id);
   const detailHtml = detail ? renderProjectDetail(p, detail) : "";
+  /* Nút "Xem bản đồ 3D" ở đầu trang: bật khi <id>.json có banDo3D.url (chỉ nhận đường dẫn nội bộ /…).
+     Bản 3D nặng nằm ở repo paceland-3d (GitHub Pages); trang /3d/<slug>.html trên site chỉ nhúng lại. */
+  const map3d = detail && detail.banDo3D && /^\/[^/]/.test(detail.banDo3D.url || "") ? detail.banDo3D : null;
   const faqLd = detail && (detail.faq || []).length ? {
     "@context": "https://schema.org", "@type": "FAQPage",
     mainEntity: detail.faq.map((f) => ({ "@type": "Question", name: stripTags(f.q), acceptedAnswer: { "@type": "Answer", text: mdPlain(f.a) } })),
@@ -444,6 +447,7 @@ for (const p of PROJECTS) {
     <span class="eyebrow">${esc(p.status)}${p.badge ? " · " + esc(p.badge) : ""}</span>
     <h1 class="mt-1" style="font-size:clamp(2rem,4.5vw,3.2rem);line-height:1.1">${esc(p.name)}</h1>
     <p class="lead mt-2" style="max-width:64ch">${esc(p.short)}</p>
+    ${map3d ? `<div class="mt-3"><a class="btn" href="${esc(map3d.url)}">${esc(map3d.label || "Xem bản đồ 3D")} <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a></div>` : ""}
     <figure class="mt-3" style="border-radius:12px;overflow:hidden;box-shadow:var(--shadow)"><img src="/${esc(resolveImg(p.cover, 1600))}" alt="${esc(p.name)}" style="width:100%"></figure>
 
     <div class="grid mt-4" style="grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:10px;overflow:hidden">
