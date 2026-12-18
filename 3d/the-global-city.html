@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+<title>Bản đồ 3D The Global City — toàn khu, mặt bằng tầng, danh sách căn | PaceLand</title>
+<meta name="description" content="Bản đồ 3D toàn khu The Global City (Masterise Homes, phường Bình Trưng, TP.HCM): xoay xem vị trí các dự án Masteri, Lumière, nhà phố SOHO, tiện ích nội khu, mặt bằng tầng và danh sách căn theo bản vẽ chủ đầu tư.">
+<link rel="icon" href="/assets/img/icon.png">
+<link rel="apple-touch-icon" href="/assets/img/icon.png">
+<link rel="canonical" href="https://paceland.vn/3d/the-global-city.html">
+<meta name="author" content="PaceLand">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#C70018">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="PaceLand">
+<meta property="og:locale" content="vi_VN">
+<meta property="og:title" content="Bản đồ 3D The Global City | PaceLand">
+<meta property="og:description" content="Xoay xem toàn khu The Global City: vị trí từng dự án, tiện ích, mặt bằng tầng và danh sách căn.">
+<meta property="og:url" content="https://paceland.vn/3d/the-global-city.html">
+<meta property="og:image" content="https://paceland.vn/assets/img/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="PaceLand — Bản đồ 3D The Global City">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Bản đồ 3D The Global City | PaceLand">
+<meta name="twitter:description" content="Xoay xem toàn khu The Global City: vị trí từng dự án, tiện ích, mặt bằng tầng và danh sách căn.">
+<meta name="twitter:image" content="https://paceland.vn/assets/img/og-image.jpg">
+<style>
+html, body { margin: 0; height: 100%; background: #15110d; color: #d9cbb4; font: 15px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+.tai { position: fixed; inset: 0; display: flex; align-items: center; justify-content: center; padding: 24px; text-align: center; }
+.tai a { color: #e8c98a; }
+#ban-do-3d { position: fixed; inset: 0; width: 100%; height: 100%; border: 0; display: block; }
+</style>
+<noscript><style>#ban-do-3d { display: none; }</style></noscript>
+</head>
+<body>
+<div class="tai">Đang tải bản đồ 3D The Global City…</div>
+<iframe id="ban-do-3d" title="Bản đồ 3D toàn khu The Global City" allow="fullscreen; autoplay" allowfullscreen></iframe>
+<script>
+/* Bản 3D nặng ~14 MB nên đặt trên GitHub Pages (repo khaibaodai/paceland-3d), không đưa vào gói Tinh Gọn
+   (gói vượt ~20 MB là build hay hỏng). Chuyển tiếp ?du-an=... và #... để mở đúng dự án. */
+(function () {
+  var khung = document.getElementById("ban-do-3d");
+  khung.src = "https://khaibaodai.github.io/paceland-3d/the-global-city/" + location.search + location.hash;
+})();
+</script>
+<noscript><div class="tai"><p>Bản đồ 3D cần bật JavaScript. <a href="https://khaibaodai.github.io/paceland-3d/the-global-city/">Mở bản đồ 3D The Global City</a></p></div></noscript>
+</body>
+</html>

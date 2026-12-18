@@ -1003,6 +1003,7 @@ const urls = [
   { loc: "/gladia-heights.html", pri: "0.9", mod: today },
   { loc: "/beachtro-blanca-city.html", pri: "0.9", mod: today },
   { loc: "/solina-signature.html", pri: "0.9", mod: today },
+  { loc: "/3d/the-global-city.html", pri: "0.8", mod: today },
   { loc: "/chung-nhan-doi-tac.html", pri: "0.8", mod: today },
   { loc: "/gioi-thieu.html", pri: "0.7", mod: today },
   { loc: "/doi-tac.html", pri: "0.7", mod: today },
