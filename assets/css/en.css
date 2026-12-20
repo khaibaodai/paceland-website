@@ -1,0 +1,209 @@
+/* ============================================================
+   en.css — khung riêng cho các trang tiếng Anh dưới /en/
+
+   Chỉ chứa phần khác với trang tiếng Việt: thanh đầu trang có nút
+   chuyển ngôn ngữ, hero gọn hơn (không có ảnh nền full-bleed vì
+   trang tiếng Anh thiên về đọc), thẻ điều hướng và phần chữ dài.
+   Mọi màu, khoảng cách, bóng đổ đều lấy từ biến trong styles.css
+   để hai bản không lệch nhau.
+   ============================================================ */
+
+/* ---------- thanh đầu trang ---------- */
+.en-topbar {
+  position: sticky;
+  top: 0;
+  z-index: 60;
+  background: rgba(251, 249, 244, 0.92);
+  backdrop-filter: saturate(140%) blur(12px);
+  border-bottom: 1px solid var(--line-soft);
+}
+.en-topbar > .container {
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+  min-height: 68px;
+}
+.en-topbar .brand { flex: none; line-height: 0; }
+.en-topbar .brand img { height: 34px; width: auto; }
+
+.en-nav {
+  display: flex;
+  gap: 1.35rem;
+  margin-inline-start: auto;
+  font-size: .925rem;
+}
+.en-nav a {
+  color: var(--ink-soft);
+  font-weight: 500;
+  text-decoration: none;
+  padding: .35rem 0;
+  border-bottom: 2px solid transparent;
+  white-space: nowrap;
+}
+.en-nav a:hover { color: var(--ink); }
+.en-nav a.active { color: var(--red); border-bottom-color: var(--red); }
+
+.en-topbar .acts {
+  display: flex;
+  align-items: center;
+  gap: .9rem;
+  flex: none;
+}
+.en-topbar .tel {
+  color: var(--ink);
+  font-weight: 700;
+  font-size: .925rem;
+  text-decoration: none;
+  white-space: nowrap;
+}
+.en-topbar .tel:hover { color: var(--red); }
+
+/* Nút chuyển ngôn ngữ nằm trong styles.css vì cả hai bản ngôn ngữ đều dùng. */
+
+/* ---------- hero ---------- */
+.en-hero {
+  background: linear-gradient(180deg, var(--paper) 0%, var(--ivory) 100%);
+  border-bottom: 1px solid var(--line-soft);
+  padding: clamp(2.6rem, 6vw, 5rem) 0 clamp(2.4rem, 5vw, 4rem);
+}
+.en-hero > .container {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, .85fr);
+  gap: clamp(1.8rem, 4vw, 3.4rem);
+  align-items: start;
+}
+.en-hero--slim > .container { grid-template-columns: minmax(0, 1fr); }
+.en-hero--slim h1, .en-hero--slim .sub { max-width: 30ch; }
+.en-hero--slim .sub { max-width: 68ch; }
+
+.en-hero h1 {
+  font-size: clamp(1.95rem, 4.4vw, 3.15rem);
+  line-height: 1.1;
+  letter-spacing: -.02em;
+  margin: .55rem 0 0;
+  text-wrap: balance;
+}
+.en-hero .sub {
+  margin-top: 1rem;
+  font-size: clamp(1.02rem, 1.6vw, 1.14rem);
+  line-height: 1.62;
+  color: var(--ink-soft);
+  max-width: 62ch;
+}
+.en-hero .lp-chips { margin-top: 1.4rem; }
+
+/* Chip trong landing.css vẽ cho hero nền ảnh tối (chữ trắng). Hero tiếng
+   Anh là nền sáng nên phải đảo lại, nếu không chữ trắng trên nền kem sẽ
+   gần như không đọc được. */
+.en-hero .lp-chips .chip {
+  border-color: var(--line);
+  background: var(--white);
+  color: var(--ink-soft);
+  box-shadow: var(--shadow-sm);
+}
+.en-hero .lp-chips .chip b { color: var(--red); }
+
+/* ---------- phần chữ dài ---------- */
+.en-prose { max-width: 68ch; }
+.en-prose > * + * { margin-top: 1rem; }
+.en-prose p { line-height: 1.72; color: var(--ink-soft); }
+.en-prose h2 {
+  font-size: clamp(1.25rem, 2.3vw, 1.6rem);
+  line-height: 1.25;
+  letter-spacing: -.01em;
+  color: var(--ink);
+  margin-top: 1.9rem;
+}
+.en-prose h3 {
+  font-size: 1.08rem;
+  color: var(--ink);
+  margin-top: 1.7rem;
+}
+.en-prose ul, .en-prose ol { padding-inline-start: 1.25rem; display: grid; gap: .72rem; }
+.en-prose li { line-height: 1.66; color: var(--ink-soft); }
+.en-prose b { color: var(--ink); }
+.en-prose a { color: var(--red); text-underline-offset: .18em; }
+
+.en-prose--dark p, .en-prose--dark li { color: #D9C7AF; }
+.en-prose--dark h2, .en-prose--dark h3, .en-prose--dark b { color: #fff; }
+.en-prose--dark a { color: var(--gold-soft); }
+
+/* ---------- thẻ điều hướng ---------- */
+.en-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(255px, 1fr));
+  gap: 1.1rem;
+}
+.en-card {
+  display: block;
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  padding: 1.5rem 1.4rem;
+  text-decoration: none;
+  box-shadow: var(--shadow-sm);
+  transition: transform .2s ease, box-shadow .2s ease, border-color .2s ease;
+}
+.en-card:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--shadow);
+  border-color: var(--line-gold);
+}
+.en-card h3 {
+  margin: 0 0 .6rem;
+  font-size: 1.06rem;
+  color: var(--ink);
+  line-height: 1.3;
+}
+.en-card p {
+  margin: 0;
+  font-size: .94rem;
+  line-height: 1.6;
+  color: var(--ink-soft);
+}
+.en-card .more {
+  display: inline-block;
+  margin-top: .9rem;
+  font-weight: 700;
+  font-size: .9rem;
+  color: var(--red);
+}
+.en-card:hover .more { text-decoration: underline; text-underline-offset: .2em; }
+
+/* ---------- chân trang ---------- */
+.en-footer {
+  background: var(--ink);
+  color: #D9C7AF;
+  padding: clamp(2.2rem, 5vw, 3.4rem) 0;
+  margin-top: 0;
+}
+.en-footer img { height: 34px; width: auto; margin-bottom: 1.1rem; }
+.en-footer nav { margin-bottom: 1rem; font-size: .93rem; color: var(--muted-2); }
+.en-footer a { color: var(--gold-soft); text-decoration: none; }
+.en-footer a:hover { text-decoration: underline; text-underline-offset: .2em; }
+.en-footer p { font-size: .9rem; line-height: 1.65; max-width: 78ch; }
+.en-footer .fine {
+  margin-top: 1rem;
+  font-size: .8rem;
+  line-height: 1.6;
+  color: var(--muted);
+  padding-top: 1rem;
+  border-top: 1px solid rgba(255, 255, 255, .1);
+}
+
+/* ---------- điện thoại ---------- */
+@media (max-width: 900px) {
+  .en-hero > .container { grid-template-columns: minmax(0, 1fr); }
+  .en-nav { display: none; }
+  .en-topbar .acts { margin-inline-start: auto; gap: .6rem; }
+  .en-topbar .tel { display: none; }
+}
+@media (max-width: 560px) {
+  .en-topbar .btn { padding: .5rem .8rem; font-size: .82rem; }
+  .en-topbar > .container { gap: .7rem; }
+}
+
+/* khoảng trống cho thanh CTA dính đáy trên điện thoại */
+@media (max-width: 760px) {
+  body.en .en-footer { padding-bottom: calc(clamp(2.2rem, 5vw, 3.4rem) + 68px); }
+}

@@ -154,6 +154,7 @@ function buildHeader() {
       '<a class="brand" href="/index.html"><img src="/assets/img/logo.png" alt="PaceLand — Kiến tạo giá trị thịnh vượng"></a>' +
       '<nav class="nav" aria-label="Điều hướng chính">' + links + "</nav>" +
       '<div class="header-cta">' +
+        nutNgonNgu() +
         '<a class="header-phone" href="tel:' + SITE.hotlineRaw + '">' + ICONS.phone + SITE.hotline + "</a>" +
         headerCta() +
       "</div>" +
@@ -162,6 +163,29 @@ function buildHeader() {
   "</header>" +
   '<div class="mobile-nav" id="mobileNav">' + mlinks +
     '<div class="m-foot"><a href="tel:' + SITE.hotlineRaw + '" style="color:var(--red);font-weight:700">' + SITE.hotline + "</a><br>" + SITE.email + "</div>" +
+  "</div>";
+}
+
+/* Nút chuyển ngôn ngữ.
+   Bản tiếng Anh chỉ có các trang khách nước ngoài cần, nên trang nào
+   có bản đối ứng thì trỏ thẳng sang trang đó, còn lại trỏ về trang chủ
+   tiếng Anh — tốt hơn là dẫn khách tới một URL không tồn tại.
+   Danh sách cặp này phải khớp CAP_NGON_NGU trong tools/build-en.mjs. */
+var CAP_EN = {
+  "/": "/en/index.html",
+  "/index.html": "/en/index.html",
+  "/du-an.html": "/en/projects.html",
+  "/masteri-ct2.html": "/en/masteri-ct2.html",
+  "/du-an/the-global-city.html": "/en/the-global-city.html",
+  "/lien-he.html": "/en/contact.html"
+};
+
+function nutNgonNgu() {
+  var doi = CAP_EN[location.pathname] || "/en/index.html";
+  var nhan = CAP_EN[location.pathname] ? "Read this page in English" : "Go to the English section";
+  return '<div class="lang-switch lang-switch--vi" role="group" aria-label="Ngôn ngữ">' +
+    '<span class="cur" aria-current="true">VI</span>' +
+    '<a href="' + doi + '" hreflang="en" lang="en" title="' + nhan + '">EN</a>' +
   "</div>";
 }
 

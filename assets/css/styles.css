@@ -1070,3 +1070,40 @@ h1, h2, h3, h4 { font-family: var(--head); font-weight: 700; line-height: 1.12; 
 .pl-faq summary::after { content: "+"; flex: none; font-size: 1.4rem; line-height: 1; color: var(--red); transition: transform 0.25s var(--ease); }
 .pl-faq details[open] summary::after { transform: rotate(45deg); }
 .pl-faq details > div { padding: 0 2rem 1.15rem 0; font-size: 0.95rem; line-height: 1.75; color: var(--ink-soft); }
+
+/* ---------- nút chuyển ngôn ngữ ---------- */
+.lang-switch {
+  display: inline-flex;
+  align-items: stretch;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  overflow: hidden;
+  font-size: .78rem;
+  font-weight: 700;
+  letter-spacing: .04em;
+  line-height: 1;
+  flex: none;
+}
+.lang-switch > * {
+  padding: .45rem .62rem;
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+}
+.lang-switch .cur {
+  background: var(--ink);
+  color: var(--paper);
+}
+.lang-switch a {
+  color: var(--muted);
+  background: transparent;
+  transition: color .18s ease, background .18s ease;
+}
+.lang-switch a:hover,
+.lang-switch a:focus-visible {
+  color: var(--ink);
+  background: var(--cloud);
+}
+
+/* nút trên trang tiếng Việt: chữ VI đang sáng, EN là liên kết */
+.lang-switch--vi .cur { background: var(--ink); color: var(--paper); }

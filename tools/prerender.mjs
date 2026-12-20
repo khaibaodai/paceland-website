@@ -18,6 +18,7 @@ import path from "node:path";
 import vm from "node:vm";
 import { fileURLToPath } from "node:url";
 import { createHash } from "node:crypto";
+import { buildEn, CAP_NGON_NGU } from "./build-en.mjs";
 import { buildContext, openJobs, renderCareersHub, renderJobPage, jobPostingLd, faqLd, itemListLd } from "./careers-render.mjs";
 import { loadInventories, renderInventoryBody, inventoryHubCards, khoangGia, khoangDt, fmtTy } from "./gio-hang-render.mjs";
 
@@ -1009,6 +1010,8 @@ const urls = [
   { loc: "/solina-signature.html", pri: "0.9", mod: today },
   { loc: "/masteri-ct2.html", pri: "0.9", mod: today },
   { loc: "/3d/the-global-city.html", pri: "0.8", mod: today },
+  /* Bản tiếng Anh: chỉ các trang khách nước ngoài thật sự cần */
+  ...CAP_NGON_NGU.map((c) => ({ loc: c.en, pri: c.en === "/en/index.html" ? "0.8" : "0.7", mod: today })),
   { loc: "/chung-nhan-doi-tac.html", pri: "0.8", mod: today },
   { loc: "/gioi-thieu.html", pri: "0.7", mod: today },
   { loc: "/doi-tac.html", pri: "0.7", mod: today },
@@ -1073,9 +1076,39 @@ fs.writeFileSync(path.join(ROOT, "sitemap.xml"), sitemap);
   }
 }
 
+/* ---------- 6. trang tiếng Anh ---------- */
+const en = buildEn(ROOT);
+
+/* Gắn hreflang vào các trang tiếng Việt CÓ bản tiếng Anh đối ứng.
+   Không gắn cho trang chỉ có một bản: khai báo hreflang trỏ tới trang
+   không tồn tại bản dịch sẽ bị Google bỏ qua cả cụm. x-default trỏ về
+   bản tiếng Việt vì đó là bản đầy đủ của site. */
+let nHref = 0;
+for (const cap of CAP_NGON_NGU) {
+  if (!cap.vi) continue;
+  const file = path.join(ROOT, cap.vi.replace(/^\//, ""));
+  if (!fs.existsSync(file)) continue;
+  let h = fs.readFileSync(file, "utf8");
+  const before = h;
+  h = h.replace(/\n?[ \t]*<link rel="alternate" hreflang="[^"]*"[^>]*>/g, "");
+  const khoi =
+    `\n<link rel="alternate" hreflang="vi" href="${SITE_URL}${cap.vi}">` +
+    `\n<link rel="alternate" hreflang="en" href="${SITE_URL}${cap.en}">` +
+    `\n<link rel="alternate" hreflang="x-default" href="${SITE_URL}${cap.vi}">`;
+  if (/<link rel="canonical"[^>]*>/.test(h)) {
+    h = h.replace(/(<link rel="canonical"[^>]*>)/, "$1" + khoi);
+  } else {
+    h = h.replace(/(<\/title>)/, "$1" + khoi);
+  }
+  if (h !== before) { fs.writeFileSync(file, h); nHref++; }
+}
+console.log(`  ✓ hreflang trên trang tiếng Việt (${nHref} file cập nhật)`);
+console.log(`  ✓ /en/: ${en.tong} trang tiếng Anh (${en.capNhat} file cập nhật)`);
+
 console.log(`\nHoàn tất:
   • ${postPages} trang bài viết  -> /bai-viet/
   • ${projectPages} trang dự án    -> /du-an/
   • ${profilePages} trang chuyên viên -> /chuyen-vien/
   • 4 trang danh sách đã có nội dung tĩnh + schema
+  • ${en.tong} trang tiếng Anh -> /en/
   • sitemap.xml: ${urls.length} URL`);
