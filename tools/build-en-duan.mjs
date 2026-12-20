@@ -312,7 +312,7 @@ const DU_AN = [
     keywords:
       "Gladia Heights, Keppel Land Vietnam, Khang Dien, Vo Chi Cong apartment, Singapore developer Ho Chi Minh City, low density apartment Thu Duc",
     h1: "A Singapore partner, and two years before you hold anything",
-    sub: "Keppel Land is listed in Singapore and is developing Gladia Heights with Khang Dien. Three towers, fifteen floors, 616 apartments. Handover is expected in Q4 2027 and certificates in 2028.",
+    sub: "Gladia Heights is a joint venture between Khang Dien and Keppel Land, the property arm of Singapore-listed Keppel Ltd. Three towers, fifteen floors, 616 apartments. Handover is expected in Q4 2027 and certificates in 2028.",
     chips: [
       { n: "3", t: "towers, 15 floors" },
       { n: "616", t: "apartments" },
@@ -321,7 +321,7 @@ const DU_AN = [
     quyetDinh: {
       tieuDe: "Who you are trusting, and for how long",
       doan: [
-        "Buying off-plan is an act of trust in a company, stretched over years. Gladia Heights is a joint venture between Khang Dien and Keppel Land, and Keppel is listed in Singapore. For a buyer sitting outside Vietnam, that is a different proposition from a developer whose filings they cannot read: there is a regulator, a reporting calendar and a share price that respond if a project goes wrong.",
+        "Buying off-plan is an act of trust in a company, stretched over years. Gladia Heights is a joint venture between Khang Dien and Keppel Land. Keppel Land itself was taken private in 2015 and is not listed; it is the property arm of Keppel Ltd, which is listed in Singapore and reports there. For a buyer sitting outside Vietnam that still matters, because it puts a regulator, a reporting calendar and a share price behind the name, one level up. It is worth knowing which of the two you are actually contracting with, and the answer is on the contract.",
         "The length of the trust is the thing to be clear-eyed about. The project launched on 1 August 2026; handover is expected in the fourth quarter of 2027 and certificates in 2028. That is roughly two years of paying into a building you do not yet own, and the certificate, the document that actually proves ownership, arrives later still. None of that is unusual here. It is simply the part that a rendering never shows, and it is the reason the payment schedule deserves as much attention as the floor plan.",
         "What you get in exchange is unusual density, or rather the lack of it. Three towers of fifteen floors holding 616 apartments is low for this segment, where the normal shape is a thousand units stacked thirty floors up. Three sides of the site face the Rach Chiec river. Phase one occupies 1.26 hectares inside an integrated cluster of about 60 hectares the two developers are building out.",
         "Three towers means three quotas. Ask which of them still has foreign room before you choose a view."
