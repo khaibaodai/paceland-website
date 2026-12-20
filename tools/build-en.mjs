@@ -12,6 +12,8 @@
    ============================================================ */
 import fs from "node:fs";
 import path from "node:path";
+import { duAnPages, CAP_DU_AN } from "./build-en-duan.mjs";
+import { fileURLToPath } from "node:url";
 
 const SITE_URL = "https://paceland.vn";
 const PHONE = "0903983737";
@@ -25,7 +27,8 @@ export const CAP_NGON_NGU = [
   { vi: "/masteri-ct2.html", en: "/en/masteri-ct2.html" },
   { vi: "/du-an/the-global-city.html", en: "/en/the-global-city.html" },
   { vi: "/lien-he.html", en: "/en/contact.html" },
-  { vi: null, en: "/en/foreign-ownership-vietnam.html" }
+  { vi: null, en: "/en/foreign-ownership-vietnam.html" },
+  ...CAP_DU_AN
 ];
 
 const NAV_EN = [
@@ -494,17 +497,17 @@ const PAGES = [
     slug: "projects.html",
     title: "Ho Chi Minh City Projects Open to Foreign Buyers | PaceLand",
     description:
-      "The Ho Chi Minh City developments PaceLand tracks for international buyers, with what the developer has actually published separated from what has not been published yet.",
+      "Apartment projects in Ho Chi Minh City where foreign buyers can purchase, ranked by how much of the building is already delivered, with the published facts separated from what has not been published.",
     keywords:
-      "Ho Chi Minh City apartments for foreigners, Thu Thiem apartment project, The Global City, Masteri CT2, new launch Ho Chi Minh City",
+      "Ho Chi Minh City apartments for foreigners, buy apartment Vietnam foreigner, Thao Dien apartment, Thu Duc apartment project, ready to move in apartment HCMC",
     image: "/assets/img/media/the-global-city-1.jpg",
     body: `
 <section class="en-hero en-hero--slim">
   <div class="container">
     <div>
       <span class="eyebrow">Updated ${NGAY_CAP_NHAT}</span>
-      <h1>Projects we track, and what is actually confirmed about them</h1>
-      <p class="sub">A new launch generates a great deal of published material and rather little confirmed fact. The table below separates the two. Where a developer has not released a figure, we leave it blank instead of repeating a number from a listing site.</p>
+      <h1>Ranked by how much of it already exists</h1>
+      <p class="sub">Most comparisons of this kind are sorted by price. For someone buying from another country, the more useful order is how much of the building is finished, because that decides how long your money sits with a developer before you hold anything.</p>
     </div>
   </div>
 </section>
@@ -513,54 +516,77 @@ const PAGES = [
   <div class="container">
     <div class="post-table-wrap">
       <table class="post-table">
-        <caption class="sr-only">Ho Chi Minh City projects tracked by PaceLand</caption>
-        <thead><tr><th scope="col">Project</th><th scope="col">Developer</th><th scope="col">Status</th><th scope="col">Notes</th></tr></thead>
+        <caption class="sr-only">Ho Chi Minh City apartment projects open to foreign buyers, ordered by delivery status</caption>
+        <thead><tr><th scope="col">Project</th><th scope="col">Entry price</th><th scope="col">Where it stands</th><th scope="col">What that means for you</th></tr></thead>
         <tbody>
           <tr>
-            <td><b><a href="/en/masteri-ct2.html">Masteri CT2</a></b><br><small>The Global City</small></td>
-            <td>Masterise Homes</td>
-            <td>Launched 11 Dec 2026</td>
-            <td>Studio to 4 bedrooms, the first high-rise subzone at The Global City to offer studios. Three payment options published. Tower count, unit count and handover date <i>not yet published</i>.</td>
+            <td><b><a href="/en/the-berkley.html">The Berkley</a></b><br><small>Thao Dien &middot; SonKim Land</small></td>
+            <td>&asymp; VND 250m per m&sup2;<br><small>reference, Sep 2026</small></td>
+            <td><b>Finished</b><br><small>launched Mar 2026, built</small></td>
+            <td>You can stand in the actual apartment. No multi-year instalment schedule. But only 85 units, so the foreign ceiling is 25.</td>
           </tr>
           <tr>
-            <td><b><a href="/en/the-global-city.html">The Global City</a></b><br><small>Master plan</small></td>
-            <td>Masterise Homes<br><small>SDI Corp named on the project</small></td>
-            <td>Under development</td>
-            <td>117.4 hectare township, master plan by Foster + Partners, landscape by WATG. SOHO commercial street handed over with certificates since 30 Nov 2024.</td>
+            <td><b><a href="/en/vinhomes-grand-park.html">Vinhomes Grand Park</a></b><br><small>Long Binh &middot; Vinhomes</small></td>
+            <td>From VND 2.1bn<br><small>reference, Dec 2025</small></td>
+            <td><b>Largely delivered</b><br><small>70,000+ residents</small></td>
+            <td>More than 11,000 certificates issued by end 2024, so the paperwork is proven here. The trade-off is distance from the centre.</td>
           </tr>
           <tr>
-            <td><b>Masteri Grand View</b></td>
-            <td>Masterise Homes</td>
-            <td>Selling</td>
-            <td>Two towers, 25 floors, 616 units from 57 to 181 m². Topped out 29 Jan 2026.</td>
+            <td><b><a href="/en/eaton-park.html">Eaton Park</a></b><br><small>Mai Chi Tho &middot; Gamuda Land</small></td>
+            <td>From VND 9.5bn<br><small>phase 3, Jul 2026</small></td>
+            <td><b>Handover started</b><br><small>all 6 towers topped out</small></td>
+            <td>Short remaining payment runway. Malaysian listed developer, and the city's densest expatriate rental corridor at the door.</td>
           </tr>
           <tr>
-            <td><b>LUMIÈRE Midtown</b></td>
-            <td>Masterise Homes</td>
-            <td>Under construction</td>
-            <td>Two towers, 808 units. Handover expected 2027 per developer material.</td>
+            <td><b><a href="/en/masteri-ct2.html">Masteri CT2</a></b><br><small>The Global City &middot; Masterise Homes</small></td>
+            <td>Three payment routes published</td>
+            <td><b>Just launched</b><br><small>11 Dec 2026</small></td>
+            <td>Studio to 4 bedrooms. Tower count, unit count and handover date <i>not yet published</i>. The payment comparison is where the money is.</td>
           </tr>
           <tr>
-            <td><b>Masteri Park Place</b></td>
-            <td>Masterise Homes</td>
-            <td>Next phase</td>
-            <td>3.12 hectares, four towers of 24 to 27 floors plus an office tower.</td>
+            <td><b><a href="/en/gladia-heights.html">Gladia Heights</a></b><br><small>Vo Chi Cong &middot; Khang Dien &times; Keppel Land</small></td>
+            <td>From VND 4.4bn<br><small>reference, Sep 2026</small></td>
+            <td><b>Under construction</b><br><small>handover expected Q4 2027</small></td>
+            <td>Roughly two years of paying before handover, certificates expected 2028. A Singapore-listed partner on the other side of the contract.</td>
           </tr>
           <tr>
-            <td><b>Masteri Cosmo Central</b></td>
-            <td>Masterise Homes</td>
-            <td>Launched 15 Jan 2026</td>
-            <td>Six towers of 19 to 29 floors with an office tower.</td>
+            <td><b><a href="/en/the-prive.html">The Priv&eacute;</a></b><br><small>Nam Rach Chiec &middot; Bluemarq Group</small></td>
+            <td>&asymp; VND 133m per m&sup2;<br><small>ex-VAT, Jul 2026</small></td>
+            <td><b>Advanced, date open</b><br><small>handover not published</small></td>
+            <td>Construction is verifiable tower by tower, but the handover date has not been released. Settle it in the contract before paying.</td>
           </tr>
         </tbody>
       </table>
     </div>
-    <div class="en-prose mt-3">
-      <p>PaceLand covers a wider set of developments across Thu Thiem, the Eastern districts and District 1 than the ones listed here. This English list is limited to projects where we hold current developer documentation and where the position for foreign buyers is reasonably clear. If you are looking at something not on it, ask and we will tell you what we know and what we do not.</p>
-      <p class="mt-2"><a class="link-more" href="/du-an.html" hreflang="vi" lang="vi">See the full portfolio on the Vietnamese site</a></p>
+  </div>
+</section>
+
+<section class="section section--ink">
+  <div class="container">
+    <div class="en-prose en-prose--dark">
+      <span class="eyebrow">Read this before the table</span>
+      <h2>Finished and unfinished are two different purchases</h2>
+      <p>A completed building and a drawing of one are sold on the same page, at similar prices per square metre, using the same photographs. They are not the same transaction, and the difference falls hardest on a buyer who is not in the country.</p>
+      <p>On a finished building you can verify what you are buying: the actual light at four in the afternoon, the actual noise, the actual view from that floor rather than from the floor in the rendering. The money moves once. The ownership certificate is a question with an answer today.</p>
+      <p>On an unbuilt one you are extending credit to a developer for two or three years, in instalments, against a building that does not exist, with a handover date that may move. That can be an entirely sensible thing to do, and it is how most of this market works. But it should be a decision you made, not one you drifted into because the brochure looked the same.</p>
+      <p>The question that separates them is simple and worth asking out loud: <b>if this developer stopped work tomorrow, what would I be holding?</b></p>
+    </div>
+  </div>
+</section>
+
+<section class="section section--tight section--paper">
+  <div class="container">
+    <div class="en-prose">
+      <h2>The master plan behind two of these</h2>
+      <p>Masteri CT2 sits inside <a href="/en/the-global-city.html">The Global City</a>, a 117.4 hectare township by Masterise Homes with a master plan by Foster + Partners. If you are looking at CT2, the township page is worth reading first: the stage each subzone has reached differs sharply, and the SOHO commercial street has been handed over with certificates since 30 November 2024, which tells you something about the delivery record there.</p>
+      <h2>What is deliberately not on this list</h2>
+      <p><b>Resort and beach projects.</b> We advise on several, and they are absent here on purpose. Condotels and most beach-resort apartments are built on commercial-service land and are not classified as housing under the Law on Housing, so the foreign ownership route described in <a href="/en/foreign-ownership-vietnam.html">our guide</a> does not apply to them at all. Selling one to a foreign buyer on the strength of that guide would be selling into a legal dead end. If a resort product interests you, ask and we will tell you exactly what you would and would not own.</p>
+      <p><b>Landed housing.</b> Villas, townhouses and shophouses fall under a separate and much tighter cap: 250 houses in an area of ward-sized population, rather than 30% of a building. It is workable, but it is a different conversation.</p>
+      <p><b>Off-market transactions.</b> Part of what PaceLand handles is not published anywhere, in either language. If nothing here fits, that does not mean nothing exists.</p>
+      <p><a href="/du-an.html" hreflang="vi" lang="vi">See the full portfolio on the Vietnamese site</a></p>
     </div>
     <div class="mt-3" style="max-width:640px;margin-inline:auto">
-      ${formLead("en-projects", "Ask about availability", "Tell us the project and unit type. We will come back with the remaining foreign quota and the developer's current price sheet.")}
+      ${formLead("en-projects", "Ask about availability", "Tell us the project and unit type. We come back with the remaining foreign quota for that specific building and the developer's current price sheet.")}
     </div>
   </div>
 </section>
@@ -655,7 +681,7 @@ const PAGES = [
     <div class="en-prose">
       <p>The developer's price sheet includes separate schedules for foreign buyers, so the subzone does sell to them. The instalment percentages and dates match the standard Vietnamese schedule; what differs is the paperwork, not the cash flow.</p>
       <p>What matters more is the ceiling. No more than thirty per cent of the apartments in any one building may be foreign-owned, and quota goes in order of registration. On a subzone that launched days ago this is the first question to settle, before you choose a layout or a floor. Ask for the remaining quota in the specific building, in writing, with the date it was last updated.</p>
-      <p class="mt-2"><a class="link-more" href="/en/foreign-ownership-vietnam.html">How the thirty per cent cap and the fifty-year term work</a></p>
+      <p class="mt-2"><a href="/en/foreign-ownership-vietnam.html">How the thirty per cent cap and the fifty-year term work</a></p>
     </div>
   </div>
 </section>
@@ -784,7 +810,7 @@ const PAGES = [
       <p>The detailed 1/500 plan, as adjusted, was approved in November 2015. The township is planned for around 40,000 residents and 20,400 people working on site, with a two kilometre water feature canal, a City Park of 13 hectares and 123,000 m² of planned retail.</p>
       <p>Ownership is indefinite for Vietnamese buyers and runs for 50 years for foreign individuals, which is the ordinary position under the Law on Housing 2023 rather than anything specific to this project. The thirty per cent per building cap applies here as everywhere.</p>
       <p>The point worth making about the location is that it is no longer a drawing. SOHO is handed over with certificates issued and trading, which tells you more about delivery risk than any rendering of a future phase.</p>
-      <p class="mt-2"><a class="link-more" href="/du-an/the-global-city.html" hreflang="vi" lang="vi">Full project file, legal status and progress (Vietnamese)</a></p>
+      <p class="mt-2"><a href="/du-an/the-global-city.html" hreflang="vi" lang="vi">Full project file, legal status and progress (Vietnamese)</a></p>
     </div>
     <div class="mt-3" style="max-width:640px;margin-inline:auto">
       ${formLead("en-the-global-city", "Ask about The Global City", "Tell us which subzone and unit type interests you. We will come back with availability, remaining foreign quota and the current price sheet.")}
@@ -841,11 +867,15 @@ const PAGES = [
 
 /* ---------- chạy ---------- */
 
+/* Trang dự án nằm ở build-en-duan.mjs; gọi ở đây vì chúng cần
+   formLead và NGAY_CAP_NHAT của file này. */
+const TAT_CA_TRANG = [...PAGES, ...duAnPages({ formLead, NGAY_CAP_NHAT })];
+
 export function buildEn(ROOT) {
   const dir = path.join(ROOT, "en");
   fs.mkdirSync(dir, { recursive: true });
   let n = 0;
-  for (const p of PAGES) {
+  for (const p of TAT_CA_TRANG) {
     const html = trang(p);
     const file = path.join(dir, p.slug);
     const before = fs.existsSync(file) ? fs.readFileSync(file, "utf8") : "";
@@ -854,12 +884,12 @@ export function buildEn(ROOT) {
       n++;
     }
   }
-  return { tong: PAGES.length, capNhat: n, duongDan: PAGES.map((p) => "/en/" + p.slug) };
+  return { tong: TAT_CA_TRANG.length, capNhat: n, duongDan: TAT_CA_TRANG.map((p) => "/en/" + p.slug) };
 }
 
 /* Chạy trực tiếp: node tools/build-en.mjs */
 if (import.meta.url === `file://${process.argv[1]}` || process.argv[1]?.endsWith("build-en.mjs")) {
-  const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname.replace(/^\/([A-Za-z]:)/, "$1")), "..");
+  const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
   const r = buildEn(ROOT);
   console.log(`  ✓ /en/: ${r.tong} trang (${r.capNhat} file cập nhật)`);
 }

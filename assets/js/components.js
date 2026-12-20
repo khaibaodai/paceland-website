@@ -177,7 +177,12 @@ var CAP_EN = {
   "/du-an.html": "/en/projects.html",
   "/masteri-ct2.html": "/en/masteri-ct2.html",
   "/du-an/the-global-city.html": "/en/the-global-city.html",
-  "/lien-he.html": "/en/contact.html"
+  "/lien-he.html": "/en/contact.html",
+  "/du-an/the-berkley.html": "/en/the-berkley.html",
+  "/du-an/eaton-park.html": "/en/eaton-park.html",
+  "/du-an/gladia-heights.html": "/en/gladia-heights.html",
+  "/du-an/the-prive.html": "/en/the-prive.html",
+  "/du-an/vinhomes-grand-park.html": "/en/vinhomes-grand-park.html"
 };
 
 function nutNgonNgu() {

@@ -1108,6 +1108,27 @@ for (const cap of CAP_NGON_NGU) {
   }
   if (h !== before) { fs.writeFileSync(file, h); nHref++; }
 }
+/* Nút chuyển ngôn ngữ ở header tiếng Việt đọc bản đồ CAP_EN trong
+   components.js. Sinh lại từ CAP_NGON_NGU để hai nơi không lệch nhau:
+   chép tay thì thêm trang tiếng Anh mới là quên, và trang Việt sẽ mất
+   nút EN mà không ai thấy. CI chạy prerender nên sẽ bắt được lệch. */
+{
+  const fileCp = path.join(ROOT, "assets/js/components.js");
+  let cp = fs.readFileSync(fileCp, "utf8");
+  const dong = ['  "/": "/en/index.html"'];
+  for (const cap of CAP_NGON_NGU) {
+    if (cap.vi) dong.push(`  "${cap.vi}": "${cap.en}"`);
+  }
+  const khoiMoi = "var CAP_EN = {\n" + dong.join(",\n") + "\n};";
+  const cpMoi = cp.replace(/var CAP_EN = \{[\s\S]*?\n\};/, khoiMoi);
+  if (cpMoi !== cp) {
+    fs.writeFileSync(fileCp, cpMoi);
+    console.log(`  ✓ CAP_EN trong components.js (${dong.length} cặp trang)`);
+  } else {
+    console.log(`  ✓ CAP_EN trong components.js đã khớp (${dong.length} cặp trang)`);
+  }
+}
+
 console.log(`  ✓ hreflang trên trang tiếng Việt (${nHref} file cập nhật)`);
 console.log(`  ✓ /en/: ${en.tong} trang tiếng Anh (${en.capNhat} file cập nhật)`);
 
