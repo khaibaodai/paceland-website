@@ -30,6 +30,23 @@ html, body { margin: 0; height: 100%; background: #15110d; color: #d9cbb4; font:
 .tai { position: fixed; inset: 0; display: flex; align-items: center; justify-content: center; padding: 24px; text-align: center; }
 .tai a { color: #e8c98a; }
 #ban-do-3d { position: fixed; inset: 0; width: 100%; height: 100%; border: 0; display: block; }
+/* Nút gọi / Zalo nổi: cùng kiểu .float-contact của site (assets/css/styles.css), nội dung do prerender dựng từ
+   data.js. Đặt cao hơn trang thường (cách đáy 96px) để không đè thanh chọn tầng của bản đồ (đo 10 tòa: cao tối đa
+   83px từ đáy ở điện thoại và máy tính bảng) và dòng ghi nguồn ảnh vệ tinh; màn hình thấp thì xếp ngang để không
+   chạm khung Dự án. */
+.float-contact { position: fixed; right: 18px; bottom: 96px; z-index: 90; display: flex; flex-direction: column; gap: 12px; }
+.float-contact a { width: 54px; height: 54px; border-radius: 50%; display: grid; place-items: center; box-shadow: 0 10px 28px rgba(0, 0, 0, 0.35); color: #fff; transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1); position: relative; }
+.float-contact svg { width: 25px; height: 25px; }
+.float-contact a:hover { transform: translateY(-3px) scale(1.06); }
+.fc-zalo { background: #0068ff; }
+.fc-phone { background: #C70018; }
+.float-contact .pulse::before { content: ""; position: absolute; inset: 0; border-radius: 50%; background: inherit; animation: fc-pulse 2.2s ease-out infinite; z-index: -1; }
+@keyframes fc-pulse { 0% { transform: scale(1); opacity: 0.55; } 100% { transform: scale(1.8); opacity: 0; } }
+.float-label { position: absolute; right: 64px; top: 50%; transform: translateY(-50%); white-space: nowrap; background: #1B1510; color: #fff; font-size: 0.78rem; font-weight: 600; padding: 0.4rem 0.7rem; border-radius: 6px; opacity: 0; pointer-events: none; transition: opacity 0.3s; }
+.float-contact a:hover .float-label { opacity: 1; }
+@media (max-width: 560px) { .float-contact a { width: 48px; height: 48px; } .float-contact svg { width: 22px; height: 22px; } .float-label { display: none; } }
+@media (max-height: 500px) { .float-contact { flex-direction: row; } }
+@media (prefers-reduced-motion: reduce) { .float-contact .pulse::before { animation: none; } }
 </style>
 <noscript><style>#ban-do-3d { display: none; }</style></noscript>
 <!-- GA4: trang này không nạp data.js/main.js nên gắn gtag ngay tại đây. Mã đo do prerender chép từ
@@ -52,6 +69,7 @@ html, body { margin: 0; height: 100%; background: #15110d; color: #d9cbb4; font:
 <body>
 <div class="tai">Đang tải bản đồ 3D The Global City…</div>
 <iframe id="ban-do-3d" title="Bản đồ 3D toàn khu The Global City" allow="fullscreen; autoplay" allowfullscreen></iframe>
+<div class="float-contact"><!--pr:lien-he--><a class="fc-zalo pulse" href="https://zalo.me/0903983737" target="_blank" rel="noopener" aria-label="Chat Zalo"><span class="float-label">Chat Zalo</span><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 5.94 2 10.8c0 2.78 1.46 5.25 3.74 6.86-.13.94-.5 2.2-1.32 3.06-.2.21-.06.55.23.5 1.74-.27 3.2-1.02 4.04-1.56.74.16 1.52.24 2.31.24 5.52 0 10-3.94 10-8.8S17.52 2 12 2z"/></svg></a><a class="fc-phone" href="tel:0903983737" aria-label="Gọi điện thoại"><span class="float-label">Gọi 0903 983 737</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg></a><!--/pr:lien-he--></div>
 <script>
 /* Bản 3D nặng ~14 MB nên đặt trên GitHub Pages (repo khaibaodai/paceland-3d), không đưa vào gói Tinh Gọn
    (gói vượt ~20 MB là build hay hỏng). Chuyển tiếp ?du-an=... và #... để mở đúng dự án. */
@@ -70,6 +88,19 @@ html, body { margin: 0; height: 100%; background: #15110d; color: #d9cbb4; font:
       gtag("event", "map3d_interact", { page: location.pathname });
     }, 0);
   });
+
+  /* Bấm nút gọi / Zalo: gửi phone_click / zalo_click giống initClickTracking() của main.js ở các trang khác
+     (không gửi số điện thoại hay thông tin cá nhân). */
+  document.addEventListener("click", function (e) {
+    var a = e.target.closest ? e.target.closest("a[href]") : null;
+    if (!a) return;
+    var href = a.getAttribute("href") || "";
+    var evt = href.indexOf("tel:") === 0 ? "phone_click" : (href.indexOf("zalo.me") !== -1 ? "zalo_click" : "");
+    if (!evt) return;
+    var p = { page: location.pathname };
+    try { (window.dataLayer = window.dataLayer || []).push(Object.assign({ event: evt }, p)); } catch (err) {}
+    try { if (window.gtag) gtag("event", evt, p); } catch (err) {}
+  }, true);
 })();
 </script>
 <noscript><div class="tai"><p>Bản đồ 3D cần bật JavaScript. <a href="https://khaibaodai.github.io/paceland-3d/the-global-city/">Mở bản đồ 3D The Global City</a></p></div></noscript>

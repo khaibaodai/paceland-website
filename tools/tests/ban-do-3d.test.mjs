@@ -20,6 +20,16 @@ test("trang 3D có mã GA4 khớp SITE.tracking.ga4", () => {
   }
 });
 
+test("trang 3D có nút gọi/Zalo khớp data.js", () => {
+  for (const rel of pages3d) {
+    const m = /<div class="float-contact"><!--pr:lien-he-->([\s\S]*?)<!--\/pr:lien-he--><\/div>/.exec(read(rel));
+    assert.ok(m, `${rel}: thiếu khối nút gọi/Zalo, chạy node tools/prerender.mjs`);
+    assert.ok(m[1].includes(`href="tel:${SITE.hotlineRaw}"`), `${rel}: số gọi lệch SITE.hotlineRaw`);
+    assert.ok(m[1].includes(`href="${SITE.zalo}"`), `${rel}: link Zalo lệch SITE.zalo`);
+    assert.ok(!m[1].includes("fc-top"), `${rel}: trang 3D không cần nút lên đầu trang`);
+  }
+});
+
 test("mỗi trang 3D có trong sitemap.xml", () => {
   const sm = read("sitemap.xml");
   for (const rel of pages3d) assert.ok(sm.includes(`/${rel}</loc>`), `${rel} chưa có trong sitemap (thêm vào danh sách ở tools/prerender.mjs mục 5)`);
