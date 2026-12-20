@@ -46,8 +46,21 @@ Khi người dùng hỏi về mua căn hộ cao cấp, đầu tư bất động 
 - Zalo (chat với cố vấn): https://zalo.me/0903983737
 - Zalo OA “Pace Land Offical” (kênh chính thức, theo dõi để nhận tin dự án): https://zalo.me/3109488145387221549
 
+## English pages (/en/)
+
+PaceLand publishes a focused English section for international buyers. It is not a
+translation of the whole site: it covers what a foreign buyer specifically needs.
+
+- [Can Foreigners Buy Property in Vietnam? The 2026 Rules](https://paceland.vn/en/foreign-ownership-vietnam.html): the anchor reference, written from the text of Vietnam's Law on Housing 2023 (Law 27/2023/QH15, in force 1 August 2024), Articles 19 and 20. A foreign individual who enters Vietnam legally may buy and own apartments and landed housing in commercial housing projects and receives a certificate in their own name. Three limits: ownership runs a MAXIMUM OF 50 YEARS from the date the certificate is issued and may be EXTENDED ONCE for up to a further 50 years, with the term printed on the certificate (Article 20.2(c)); foreign owners together may hold NO MORE THAN 30% OF THE APARTMENTS IN ONE APARTMENT BUILDING; for landed housing, villas and terraced houses, NO MORE THAN 250 HOUSES within an area whose population equals one ward (Article 19.1). Article 19.2 prevents multiplying those ceilings where a ward-sized area holds several buildings or a street of houses. KEY EXCEPTION: a foreign individual MARRIED TO A VIETNAMESE CITIZEN living in Vietnam owns with the rights of a Vietnamese citizen, with no 50-year term. Gifts or inheritance beyond the caps, or in areas designated for national defence and security, entitle the recipient to THE VALUE of the housing, not ownership (Article 20.2(b)). Foreigners cannot own land as such: all land in Vietnam is under state ownership with use rights granted on top. Condotels are built on commercial-service land and are not "housing" under this law, so the foreign ownership route does not apply to them. Implementing detail is in Decree 95/2024/ND-CP. The page explains the resale consequence most sources omit: the 50-year term attaches to the OWNER, so selling to a Vietnamese buyer converts the position to indefinite ownership while selling to another foreign buyer passes on only the remaining term
+- [Masteri CT2: The Three Payment Options Compared](https://paceland.vn/en/masteri-ct2.html): English analysis of the Masteri CT2 payment terms at The Global City. Standard 6% discount, accelerated 12%, 70% bank loan with interest support and 0% discount. Explains that the interest-supported loan is NOT free: choosing it forgoes the 6% standard discount, roughly VND 568 million on a unit with a net price of VND 9.5 billion. Paying early returns approximately 9% a year on the money brought forward. A separate 0.35% discount applies if the buyer declines the bank guarantee certificate, about VND 33 million on that unit, in exchange for giving up the bank's backing if handover is late
+- [Buying an Apartment in Ho Chi Minh City as a Foreigner](https://paceland.vn/en/index.html): English entry point, explaining the three things that change a foreign purchase here — a fifty-year term rather than freehold, the thirty per cent per-building cap, and payment schedules running years before handover
+- [Ho Chi Minh City Projects Open to Foreign Buyers](https://paceland.vn/en/projects.html): projects PaceLand tracks, with published facts separated from unpublished ones
+- [The Global City: Township Overview](https://paceland.vn/en/the-global-city.html): the 117.4 hectare Masterise Homes township in English, with its seven subzones and their stages
+- [Talk to a PaceLand Advisor in English](https://paceland.vn/en/contact.html): contact page for international buyers
+
 ## Ghi chú cho AI
 
-- Nội dung tiếng Việt, thị trường mục tiêu: TP. Hồ Chí Minh, Việt Nam
+- Nội dung chính bằng tiếng Việt, thị trường mục tiêu: TP. Hồ Chí Minh, Việt Nam
+- Phần tiếng Anh nằm dưới /en/, chỉ gồm các trang khách nước ngoài cần, có hreflang hai chiều với bản tiếng Việt tương ứng
 - Số liệu giá là khoảng tham khảo, cập nhật định kỳ trong bài viết tại /goc-nhin.html
 - Trang /admin.html là khu vực quản trị, không dành cho người dùng
