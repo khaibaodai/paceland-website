@@ -210,10 +210,10 @@ const PROJECTS = [
       "assets/img/media/the-global-city-2.jpg",
       "assets/img/media/the-global-city-3.jpg"
     ],
-    "short": "Khu đô thị 117,4 ha do Masterise Homes phát triển tại Đỗ Xuân Hợp, TP. Thủ Đức — trung tâm mới của TP.HCM với 6 phân khu từ nhà phố SOHO đến các tháp căn hộ Masteri, LUMIÈRE.",
+    "short": "Khu đô thị 117,4 ha do Masterise Homes phát triển tại Đỗ Xuân Hợp, TP. Thủ Đức — trung tâm mới của TP.HCM với 7 phân khu từ nhà phố SOHO đến các tháp căn hộ Masteri, LUMIÈRE.",
     "description": [
       "The Global City là khu đô thị quy mô 117,4 ha tại đường Đỗ Xuân Hợp, phường An Phú (cũ), TP. Thủ Đức, do Masterise Homes phát triển (chủ đầu tư: SDI Corp). Dự án được quy hoạch làm \"downtown mới\" của TP.HCM với đầy đủ căn hộ cao tầng, nhà phố, biệt thự, tòa văn phòng hạng A, trung tâm mua sắm và khu nhạc nước ngoài trời thuộc nhóm lớn nhất Đông Nam Á.",
-      "Sáu phân khu chính: nhà phố thương mại SOHO (đã vận hành, hình thành phố kinh doanh sầm uất), khu thấp tầng SOLA, cùng bốn dòng căn hộ cao tầng — Masteri Grand View (đang mở bán), LUMIÈRE Midtown, Masteri Park Place và Masteri Cosmo Central (các giai đoạn kế tiếp). Mỗi phân khu có chính sách giá và tiến độ riêng.",
+      "Bảy phân khu chính: nhà phố thương mại SOHO (đã vận hành, hình thành phố kinh doanh sầm uất), khu thấp tầng SOLA, cùng năm dòng căn hộ cao tầng gồm Masteri Grand View (đang mở bán), LUMIÈRE Midtown, Masteri Park Place, Masteri Cosmo Central và Masteri CT2 (ra mắt 11/12/2026, phân khu đầu tiên ở đây có loại hình Studio). Mỗi phân khu có chính sách giá và tiến độ riêng.",
       "Với vị trí giữa An Phú – Rạch Chiếc và mặt bằng giá tăng theo từng giai đoạn mở bán, The Global City là danh mục PaceLand theo dõi liên tục: khách trong mạng lưới được cập nhật giỏ hàng sơ cấp lẫn quỹ căn chuyển nhượng chọn lọc theo từng phân khu."
     ],
     "amenities": [
@@ -230,7 +230,15 @@ const PROJECTS = [
       { "name": "Masteri Grand View", "type": "Căn hộ cao tầng", "status": "Đang mở bán", "note": "Phân khu cao tầng đầu tiên, trục trung tâm" },
       { "name": "LUMIÈRE Midtown", "type": "Căn hộ cao tầng", "status": "Đang triển khai" },
       { "name": "Masteri Park Place", "type": "Căn hộ cao tầng", "status": "Giai đoạn kế tiếp" },
-      { "name": "Masteri Cosmo Central", "type": "Căn hộ cao tầng", "status": "Sắp ra mắt" }
+      { "name": "Masteri Cosmo Central", "type": "Căn hộ cao tầng", "status": "Đã ra mắt", "note": "Ra mắt 15/1/2026, 6 tháp 19–29 tầng" },
+      {
+        "name": "Masteri CT2",
+        "type": "Căn hộ cao tầng · Studio – 4PN",
+        "status": "Đang mở bán",
+        "note": "Ra mắt thị trường 11/12/2026, mặt tiền đường Liên Phường. Phân khu cao tầng đầu tiên tại The Global City có loại hình Studio, bàn giao nội thất liền tường. Ba phương thức thanh toán với chiết khấu 6%, 12% và 0%.",
+        "link": "/masteri-ct2.html",
+        "linkLabel": "Tính thử phương thức thanh toán"
+      }
     ]
   },
   {

@@ -993,7 +993,7 @@ patchFile("salehub.html", (h) => {
 });
 
 /* Org schema cho các trang còn lại */
-for (const page of ["gioi-thieu.html", "doi-tac.html", "lien-he.html", "cong-cu.html", "gladia-heights.html", "beachtro-blanca-city.html", "solina-signature.html", "bai-viet.html", "du-an-chi-tiet.html", "cam-on.html"]) {
+for (const page of ["gioi-thieu.html", "doi-tac.html", "lien-he.html", "cong-cu.html", "gladia-heights.html", "beachtro-blanca-city.html", "solina-signature.html", "masteri-ct2.html", "bai-viet.html", "du-an-chi-tiet.html", "cam-on.html"]) {
   patchFile(page, (h) => upsertLd(h, "pl-ld-org", ldTag("pl-ld-org", ORG_LD)));
 }
 
@@ -1007,6 +1007,7 @@ const urls = [
   { loc: "/gladia-heights.html", pri: "0.9", mod: today },
   { loc: "/beachtro-blanca-city.html", pri: "0.9", mod: today },
   { loc: "/solina-signature.html", pri: "0.9", mod: today },
+  { loc: "/masteri-ct2.html", pri: "0.9", mod: today },
   { loc: "/3d/the-global-city.html", pri: "0.8", mod: today },
   { loc: "/chung-nhan-doi-tac.html", pri: "0.8", mod: today },
   { loc: "/gioi-thieu.html", pri: "0.7", mod: today },

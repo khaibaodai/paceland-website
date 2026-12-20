@@ -1,2 +1,10 @@
 tools/mcp/node_modules/
 tools/mcp/package-lock.json
+
+# KHONG dua package.json len repo: Tinh Gon thay package.json se build kieu Node
+# thay vi phuc vu site tinh (xem commit 00ea2b5). File nay chi dung o may.
+package.json
+
+# Cau hinh cuc bo cua Claude Code, khong thuoc ve site
+.claude/
+.impeccable/
