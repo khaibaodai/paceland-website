@@ -354,7 +354,7 @@ const DU_AN = [
   /* ============ 4. THE PRIVE ============ */
   {
     slug: "the-prive.html",
-    name: "The Priv&eacute;",
+    name: "The Privé",
     viPath: "/du-an/the-prive.html",
     leadSource: "en-the-prive",
     image: "/assets/img/media/the-prive-2.jpg",
@@ -363,9 +363,9 @@ const DU_AN = [
     motToa: false,
     diaChi: "Nam Rach Chiec",
     phuong: "An Phu Ward, Thu Duc City",
-    title: "The Priv&eacute;: Large, Well Priced, and Missing a Handover Date | PaceLand",
+    title: "The Privé: Large, Well Priced, and Missing a Handover Date | PaceLand",
     description:
-      "The Prive is a 6.7 hectare, twelve-tower project of 3,175 apartments at Nam Rach Chiec by Bluemarq Group. Construction is advanced, but the handover date has not been published.",
+      "The Privé is a 6.7 hectare, twelve-tower project of 3,175 apartments at Nam Rach Chiec by Bluemarq Group. Construction is advanced, but the handover date has not been published.",
     keywords:
       "The Prive Ho Chi Minh City, Nam Rach Chiec apartment, Bluemarq Group, Dat Xanh, luxury apartment Thu Duc foreigner",
     h1: "The open question here is the handover date",
