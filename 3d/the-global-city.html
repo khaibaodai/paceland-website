@@ -32,6 +32,22 @@ html, body { margin: 0; height: 100%; background: #15110d; color: #d9cbb4; font:
 #ban-do-3d { position: fixed; inset: 0; width: 100%; height: 100%; border: 0; display: block; }
 </style>
 <noscript><style>#ban-do-3d { display: none; }</style></noscript>
+<!-- GA4: trang này không nạp data.js/main.js nên gắn gtag ngay tại đây. Mã đo do prerender chép từ
+     SITE.tracking.ga4 (assets/js/data.js) vào data-ga4 mỗi lần chạy: muốn đổi mã thì đổi trong Admin, đừng sửa tay. -->
+<script data-ga4="G-HD404YWH17">
+(function () {
+  var id = document.currentScript.getAttribute("data-ga4");
+  if (!id) return;
+  var s = document.createElement("script");
+  s.async = true;
+  s.src = "https://www.googletagmanager.com/gtag/js?id=" + encodeURIComponent(id);
+  document.head.appendChild(s);
+  window.dataLayer = window.dataLayer || [];
+  window.gtag = function () { dataLayer.push(arguments); };
+  gtag("js", new Date());
+  gtag("config", id);
+})();
+</script>
 </head>
 <body>
 <div class="tai">Đang tải bản đồ 3D The Global City…</div>
@@ -42,6 +58,18 @@ html, body { margin: 0; height: 100%; background: #15110d; color: #d9cbb4; font:
 (function () {
   var khung = document.getElementById("ban-do-3d");
   khung.src = "https://khaibaodai.github.io/paceland-3d/the-global-city/" + location.search + location.hash;
+
+  /* Đo khách có thật sự dùng bản đồ: bấm/chạm vào khung 3D làm trang mất focus (window blur) và khung
+     iframe thành phần tử đang focus. Gửi một lần mỗi lượt xem. Thời gian khách xoay bản đồ nằm trong khung
+     nhúng nên GA4 có thể ghi "thời gian tương tác" thấp hơn thực tế; xem sự kiện này để biết ai thật sự dùng. */
+  var daDo = false;
+  window.addEventListener("blur", function () {
+    setTimeout(function () {
+      if (daDo || document.activeElement !== khung || !window.gtag) return;
+      daDo = true;
+      gtag("event", "map3d_interact", { page: location.pathname });
+    }, 0);
+  });
 })();
 </script>
 <noscript><div class="tai"><p>Bản đồ 3D cần bật JavaScript. <a href="https://khaibaodai.github.io/paceland-3d/the-global-city/">Mở bản đồ 3D The Global City</a></p></div></noscript>

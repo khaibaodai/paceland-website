@@ -1050,6 +1050,28 @@ fs.writeFileSync(path.join(ROOT, "sitemap.xml"), sitemap);
   console.log(`  ✓ footer tĩnh + băm asset (${touched} file cập nhật)`);
 }
 
+/* ---------- 6b. Mã GA4 cho trang bản đồ 3D (/3d/*.html) ----------
+   Các trang này chỉ nhúng bản 3D (repo paceland-3d), không nạp data.js/main.js, nên gtag gắn thẳng
+   trong trang ở <script data-ga4="...">. Chép mã từ SITE.tracking.ga4 để Admin đổi mã (hoặc xoá để
+   tắt đo) thì các trang 3D đổi theo ở lần prerender kế tiếp. */
+{
+  const dir3d = path.join(ROOT, "3d");
+  const ga4 = String((SITE.tracking && SITE.tracking.ga4) || "").trim();
+  let n3d = 0;
+  if (!/^(G-[A-Z0-9]+)?$/.test(ga4)) {
+    console.log(`  ! bỏ qua mã GA4 trang 3D: "${ga4}" không phải dạng G-XXXXXXX`);
+  } else if (fs.existsSync(dir3d)) {
+    for (const f of fs.readdirSync(dir3d)) {
+      if (!f.endsWith(".html")) continue;
+      const file = path.join(dir3d, f);
+      const before = fs.readFileSync(file, "utf8");
+      const h = before.replace(/(<script data-ga4=")[^"]*(">)/, (m, a, b) => a + ga4 + b);
+      if (h !== before) { fs.writeFileSync(file, h); n3d++; }
+    }
+    console.log(`  ✓ mã GA4 trang 3D (${n3d} file cập nhật)`);
+  }
+}
+
 console.log(`\nHoàn tất:
   • ${postPages} trang bài viết  -> /bai-viet/
   • ${projectPages} trang dự án    -> /du-an/
