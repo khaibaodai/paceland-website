@@ -218,6 +218,23 @@
    chừa biên an toàn: nó rộng ~154px kể cả khoảng cách, nhiều hơn mọi
    cách thu gọn khác cộng lại. Khách vẫn gọi được bằng nút CTA, chân
    trang và thanh dính đáy trên di động. */
+/* Menu điện thoại. Nút .burger và tấm .mobile-nav lấy nguyên kiểu từ
+   styles.css, nhưng styles.css cho nút hiện từ 1120px (hợp với thanh
+   điều hướng tiếng Việt) còn trang tiếng Anh giữ thanh tới 1024px,
+   nên ẩn lại và chỉ mở ở bậc 1023px bên dưới.
+   Hai chỗ phải chỉnh riêng:
+   - .mobile-nav có z-index 99, trong khi .en-topbar mới 60, nên tấm
+     menu sẽ phủ lên chính nút đóng. Nâng thanh đầu trang lên 100 cho
+     bằng .site-header của bản tiếng Việt.
+   - Khoảng đệm trên của tấm menu tính theo --header-h (84px) là chiều
+     cao header tiếng Việt; header tiếng Anh cao 69px. */
+body.en .burger { display: none; }
+body.en .en-topbar { z-index: 100; }
+body.en .mobile-nav { padding-top: calc(69px + 24px); }
+/* Trang đang xem: aria-current đủ cho trình đọc màn hình, nhưng người
+   nhìn bằng mắt cũng cần biết mình đang đứng ở đâu. */
+body.en .mobile-nav a[aria-current="page"] { color: var(--red); }
+
 @media (max-width: 1260px) {
   .en-topbar .tel { display: none; }
 }
@@ -233,6 +250,14 @@
 @media (max-width: 1023px) {
   .en-nav { display: none; }
   .en-topbar .acts { margin-inline-start: auto; }
+  body.en .burger { display: flex; }
+}
+/* Từ 760px trở xuống landing.css bật thanh dính đáy, trong đó đã có
+   nút "Talk to an advisor". Giữ thêm nút CTA trên thanh đầu trang vừa
+   thừa vừa đẩy nút mở menu ra ngoài màn hình (đo ở 375px: nút mở menu
+   nằm ngoài khung). Bản landing tiếng Việt bỏ nút này ở đúng mốc đó. */
+@media (max-width: 760px) {
+  .en-topbar .btn { display: none; }
 }
 
 /* ---------- điện thoại ---------- */

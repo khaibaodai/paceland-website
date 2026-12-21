@@ -100,10 +100,21 @@ function nutNgonNgu(enPath) {
   );
 }
 
+/* Nút mở menu và tấm menu dùng ĐÚNG id #burger / #mobileNav và đúng
+   lớp .burger / .mobile-nav của bản tiếng Việt, nên initMobileMenu()
+   sẵn có trong main.js nhận luôn và CSS trong styles.css dùng lại
+   được — không phải viết thêm JS cho riêng phần tiếng Anh.
+   Dưới 1024px thanh điều hướng ngang bị ẩn (xem en.css), trước đây
+   khách dùng điện thoại không còn đường nào ngoài chân trang. */
 function header(enPath) {
   const links = NAV_EN.map(
     (n) => `<a class="${n.href === enPath ? "active" : ""}" href="${n.href}">${n.label}</a>`
   ).join("");
+  const cap = CAP_NGON_NGU.find((c) => c.en === enPath);
+  const viHref = cap && cap.vi ? cap.vi : "/index.html";
+  const mLinks = NAV_EN.map(
+    (n) => `<a href="${n.href}"${n.href === enPath ? ' aria-current="page"' : ""}>${n.label}</a>`
+  ).join("\n    ");
   return `<header class="en-topbar">
   <div class="container">
     <a class="brand" href="/en/index.html" aria-label="PaceLand"><img src="/assets/img/logo.png" alt="PaceLand" width="150" height="40"></a>
@@ -113,8 +124,14 @@ function header(enPath) {
       <a class="tel" href="tel:${PHONE}">${PHONE_TEXT}</a>
       <a class="btn" href="/en/contact.html">Talk to an advisor</a>
     </div>
+    <button class="burger" id="burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobileNav"><span></span><span></span><span></span></button>
   </div>
-</header>`;
+</header>
+<div class="mobile-nav" id="mobileNav" aria-label="Menu">
+    ${mLinks}
+    <a href="${viHref}" hreflang="vi" lang="vi">Tiếng Việt</a>
+  <div class="m-foot"><a href="tel:${PHONE}" style="color:var(--red);font-weight:700">${PHONE_TEXT}</a><br>contact@paceland.vn</div>
+</div>`;
 }
 
 function footer() {

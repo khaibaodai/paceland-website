@@ -193,6 +193,22 @@
     };
     burger.addEventListener("click", function () { toggle(!nav.classList.contains("open")); });
     nav.querySelectorAll("a").forEach(function (a) { a.addEventListener("click", function () { toggle(false); }); });
+
+    /* Esc đóng menu rồi trả con trỏ về nút mở, nếu không người dùng
+       bàn phím bị kẹt lại giữa trang. */
+    document.addEventListener("keydown", function (e) {
+      if (e.key !== "Escape" || !nav.classList.contains("open")) return;
+      toggle(false);
+      burger.focus();
+    });
+
+    /* Xoay ngang máy tính bảng là nút mở menu biến mất theo CSS, mà
+       body vẫn còn khoá cuộn và tấm menu vẫn phủ màn hình. Hỏi thẳng
+       CSS xem nút còn hiện không, khỏi phải chép lại mốc bề rộng ở
+       hai nơi (bản tiếng Việt 1120px, bản tiếng Anh 1023px). */
+    window.addEventListener("resize", function () {
+      if (nav.classList.contains("open") && getComputedStyle(burger).display === "none") toggle(false);
+    });
   }
 
   /* ---------- Favorites ---------- */
