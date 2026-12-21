@@ -25,30 +25,42 @@
 <meta name="twitter:title" content="Bản đồ 3D The Global City | PaceLand">
 <meta name="twitter:description" content="Xoay xem toàn khu The Global City: vị trí từng dự án, tiện ích, mặt bằng tầng và danh sách căn.">
 <meta name="twitter:image" content="https://paceland.vn/assets/img/og-image.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400;1,600;1,700;1,800&family=Inter:wght@300;400;500;600;700&display=swap" media="print" onload="this.media='all'">
 <style>
-html, body { margin: 0; height: 100%; background: #15110d; color: #d9cbb4; font: 15px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
-.tai { position: fixed; inset: 0; display: flex; align-items: center; justify-content: center; padding: 24px; text-align: center; }
-.tai a { color: #e8c98a; }
+/* Màu, font theo assets/css/styles.css. Màn hình chờ .tai giống hệt #__boot trong bản đồ (repo paceland-3d)
+   để khách chỉ thấy một màn hình chờ liền mạch: sửa bên này thì sửa cả bên kia. */
+html, body { margin: 0; height: 100%; background: #F6F2EA; color: #1B1510; font: 500 15px/1.55 Inter, "Segoe UI", Roboto, Arial, sans-serif; -webkit-font-smoothing: antialiased; }
+.tai { position: fixed; inset: 0; box-sizing: border-box; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 24px; text-align: center; }
+.tai img { display: block; width: auto; height: 60px; }
+.tai[hidden] { display: none; }
+.tai p { margin: 18px 0 0; }
+.tai small { display: block; font-size: 13px; font-weight: 400; color: #4B4138; }
+.tai a { color: #C70018; }
+.tai .chay { width: 180px; height: 2px; margin-top: 16px; background: rgba(27, 21, 16, 0.12); overflow: hidden; }
+.tai .chay::after { content: ""; display: block; width: 40%; height: 100%; background: #C70018; animation: chay 1.3s linear infinite; }
+@keyframes chay { from { transform: translateX(-100%); } to { transform: translateX(250%); } }
 #ban-do-3d { position: fixed; inset: 0; width: 100%; height: 100%; border: 0; display: block; }
 /* Nút gọi / Zalo nổi: cùng kiểu .float-contact của site (assets/css/styles.css), nội dung do prerender dựng từ
    data.js. Đặt cao hơn trang thường (cách đáy 96px) để không đè thanh chọn tầng của bản đồ (đo 10 tòa: cao tối đa
    83px từ đáy ở điện thoại và máy tính bảng) và dòng ghi nguồn ảnh vệ tinh; màn hình thấp thì xếp ngang để không
    chạm khung Dự án. */
 .float-contact { position: fixed; right: 18px; bottom: 96px; z-index: 90; display: flex; flex-direction: column; gap: 12px; }
-.float-contact a { width: 54px; height: 54px; border-radius: 50%; display: grid; place-items: center; box-shadow: 0 10px 28px rgba(0, 0, 0, 0.35); color: #fff; transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1); position: relative; }
+.float-contact a { width: 54px; height: 54px; border-radius: 50%; display: grid; place-items: center; box-shadow: 0 10px 30px rgba(27, 21, 16, 0.28); color: #fff; transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1); position: relative; }
 .float-contact svg { width: 25px; height: 25px; }
 .float-contact a:hover { transform: translateY(-3px) scale(1.06); }
 .fc-zalo { background: #0068ff; }
 .fc-phone { background: #C70018; }
 .float-contact .pulse::before { content: ""; position: absolute; inset: 0; border-radius: 50%; background: inherit; animation: fc-pulse 2.2s ease-out infinite; z-index: -1; }
 @keyframes fc-pulse { 0% { transform: scale(1); opacity: 0.55; } 100% { transform: scale(1.8); opacity: 0; } }
-.float-label { position: absolute; right: 64px; top: 50%; transform: translateY(-50%); white-space: nowrap; background: #1B1510; color: #fff; font-size: 0.78rem; font-weight: 600; padding: 0.4rem 0.7rem; border-radius: 6px; opacity: 0; pointer-events: none; transition: opacity 0.3s; }
+.float-label { position: absolute; right: 64px; top: 50%; transform: translateY(-50%); white-space: nowrap; background: #1B1510; color: #fff; font: 600 0.78rem/1.3 "Plus Jakarta Sans", "Segoe UI", Roboto, Arial, sans-serif; padding: 0.4rem 0.7rem; border-radius: 6px; opacity: 0; pointer-events: none; transition: opacity 0.3s; }
 .float-contact a:hover .float-label { opacity: 1; }
 @media (max-width: 560px) { .float-contact a { width: 48px; height: 48px; } .float-contact svg { width: 22px; height: 22px; } .float-label { display: none; } }
 @media (max-height: 500px) { .float-contact { flex-direction: row; } }
-@media (prefers-reduced-motion: reduce) { .float-contact .pulse::before { animation: none; } }
+@media (prefers-reduced-motion: reduce) { .float-contact .pulse::before { animation: none; } .tai .chay::after { animation: none; width: 100%; opacity: 0.45; } }
 </style>
-<noscript><style>#ban-do-3d { display: none; }</style></noscript>
+<noscript><style>#ban-do-3d, #cho { display: none; }</style></noscript>
 <!-- GA4: trang này không nạp data.js/main.js nên gắn gtag ngay tại đây. Mã đo do prerender chép từ
      SITE.tracking.ga4 (assets/js/data.js) vào data-ga4 mỗi lần chạy: muốn đổi mã thì đổi trong Admin, đừng sửa tay. -->
 <script data-ga4="G-HD404YWH17">
@@ -67,7 +79,7 @@ html, body { margin: 0; height: 100%; background: #15110d; color: #d9cbb4; font:
 </script>
 </head>
 <body>
-<div class="tai">Đang tải bản đồ 3D The Global City…</div>
+<div class="tai" id="cho"><img src="/assets/img/logo.png" width="179" height="60" alt="PaceLand"><p>Đang tải bản đồ 3D The Global City…<small>Lần đầu mở có thể mất 10–20 giây</small></p><div class="chay"></div></div>
 <iframe id="ban-do-3d" title="Bản đồ 3D toàn khu The Global City" allow="fullscreen; autoplay" allowfullscreen></iframe>
 <div class="float-contact"><!--pr:lien-he--><a class="fc-zalo pulse" href="https://zalo.me/0903983737" target="_blank" rel="noopener" aria-label="Chat Zalo"><span class="float-label">Chat Zalo</span><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 5.94 2 10.8c0 2.78 1.46 5.25 3.74 6.86-.13.94-.5 2.2-1.32 3.06-.2.21-.06.55.23.5 1.74-.27 3.2-1.02 4.04-1.56.74.16 1.52.24 2.31.24 5.52 0 10-3.94 10-8.8S17.52 2 12 2z"/></svg></a><a class="fc-phone" href="tel:0903983737" aria-label="Gọi điện thoại"><span class="float-label">Gọi 0903 983 737</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg></a><!--/pr:lien-he--></div>
 <script>
@@ -75,6 +87,7 @@ html, body { margin: 0; height: 100%; background: #15110d; color: #d9cbb4; font:
    (gói vượt ~20 MB là build hay hỏng). Chuyển tiếp ?du-an=... và #... để mở đúng dự án. */
 (function () {
   var khung = document.getElementById("ban-do-3d");
+  khung.addEventListener("load", function () { if (!khung.contentDocument) document.getElementById("cho").hidden = true; });   /* bản đồ đã phủ kín: thôi chạy vạch chờ bên dưới */
   khung.src = "https://khaibaodai.github.io/paceland-3d/the-global-city/" + location.search + location.hash;
 
   /* Đo khách có thật sự dùng bản đồ: bấm/chạm vào khung 3D làm trang mất focus (window blur) và khung
