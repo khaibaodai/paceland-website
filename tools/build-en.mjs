@@ -28,12 +28,14 @@ export const CAP_NGON_NGU = [
   { vi: "/du-an/the-global-city.html", en: "/en/the-global-city.html" },
   { vi: "/lien-he.html", en: "/en/contact.html" },
   { vi: null, en: "/en/foreign-ownership-vietnam.html" },
+  { vi: null, en: "/en/thao-dien.html" },
   ...CAP_DU_AN
 ];
 
 const NAV_EN = [
   { href: "/en/index.html", label: "Home" },
   { href: "/en/projects.html", label: "Projects" },
+  { href: "/en/thao-dien.html", label: "Thao Dien" },
   { href: "/en/foreign-ownership-vietnam.html", label: "Foreign ownership" },
   { href: "/en/contact.html", label: "Contact" }
 ];
@@ -216,7 +218,7 @@ function formLead(source, tieuDe, moTa) {
 
 /* ---------- nội dung từng trang ---------- */
 
-const NGAY_CAP_NHAT = "20 December 2026";
+const NGAY_CAP_NHAT = "21 December 2026";
 
 const PAGES = [
   /* ====================== 1. TRANG CHU ====================== */
@@ -268,7 +270,7 @@ const PAGES = [
   <div class="container">
     <div class="section-head">
       <span class="eyebrow">Where to start</span>
-      <h2 class="section-title mt-1">Three pages, in order</h2>
+      <h2 class="section-title mt-1">Four pages, in order</h2>
     </div>
     <div class="en-cards">
       <a class="en-card" href="/en/foreign-ownership-vietnam.html">
@@ -276,13 +278,18 @@ const PAGES = [
         <p>The rules straight from the 2023 Housing Law: who qualifies, the fifty-year term and its renewal, the thirty per cent cap, the exception for anyone married to a Vietnamese citizen, and what happens if you inherit beyond the cap.</p>
         <span class="more">Read the rules</span>
       </a>
+      <a class="en-card" href="/en/thao-dien.html">
+        <h3>2. Where people like you live</h3>
+        <p>Thao Dien is where most foreign buyers are taken first. The ward of that name was abolished in July 2025, four of its streets are the subject of an active anti-flood project, and prices inside it vary by more than two to one.</p>
+        <span class="more">Read the area guide</span>
+      </a>
       <a class="en-card" href="/en/projects.html">
-        <h3>2. Which projects are open to you</h3>
+        <h3>3. Which projects are open to you</h3>
         <p>The developments we track in Ho Chi Minh City, with what is confirmed and what is still unpublished marked separately, so you can tell a fact from a sales line.</p>
         <span class="more">See the projects</span>
       </a>
       <a class="en-card" href="/en/masteri-ct2.html">
-        <h3>3. What the payments really look like</h3>
+        <h3>4. What the payments really look like</h3>
         <p>Masteri CT2 launched in December 2026 with three payment options. We worked out what each one costs you in full, including the one that looks free and is not.</p>
         <span class="more">See the worked example</span>
       </a>
@@ -579,6 +586,8 @@ const PAGES = [
     <div class="en-prose">
       <h2>The master plan behind two of these</h2>
       <p>Masteri CT2 sits inside <a href="/en/the-global-city.html">The Global City</a>, a 117.4 hectare township by Masterise Homes with a master plan by Foster + Partners. If you are looking at CT2, the township page is worth reading first: the stage each subzone has reached differs sharply, and the SOHO commercial street has been handed over with certificates since 30 November 2024, which tells you something about the delivery record there.</p>
+      <h2>Three of these are in the same neighbourhood</h2>
+      <p>The Berkley, Eaton Park and The Privé all sit in or beside <a href="/en/thao-dien.html">Thao Dien</a>, the riverside area where most of the city's foreign community lives and where the international schools and two Metro Line 1 stations are. If that is where you are being steered, read the area page first. It covers the ward renaming that took effect in July 2025, the streets that still flood and the work underway to fix them, and why the price per square metre inside that one neighbourhood varies by more than two to one.</p>
       <h2>What is deliberately not on this list</h2>
       <p><b>Resort and beach projects.</b> We advise on several, and they are absent here on purpose. Condotels and most beach-resort apartments are built on commercial-service land and are not classified as housing under the Law on Housing, so the foreign ownership route described in <a href="/en/foreign-ownership-vietnam.html">our guide</a> does not apply to them at all. Selling one to a foreign buyer on the strength of that guide would be selling into a legal dead end. If a resort product interests you, ask and we will tell you exactly what you would and would not own.</p>
       <p><b>Landed housing.</b> Villas, townhouses and shophouses fall under a separate and much tighter cap: 250 houses in an area of ward-sized population, rather than 30% of a building. It is workable, but it is a different conversation.</p>
@@ -855,6 +864,7 @@ const PAGES = [
       <h2 class="mt-3">Before you call, these may answer it</h2>
       <ul>
         <li><a href="/en/foreign-ownership-vietnam.html">What foreigners may own, for how long, and the thirty per cent cap</a></li>
+        <li><a href="/en/thao-dien.html">Thao Dien: the ward renaming, the flooding, and the price spread</a></li>
         <li><a href="/en/masteri-ct2.html">Masteri CT2: the three payment options worked out in full</a></li>
         <li><a href="/en/projects.html">Projects we track, with the unpublished parts marked</a></li>
       </ul>
@@ -862,6 +872,208 @@ const PAGES = [
   </div>
 </section>
 `
+  },
+
+  /* ====================== 7. KHU THAO DIEN ====================== */
+  /* Trang hướng dẫn khu vực, cùng loại với mục 2. Khách nước ngoài
+     không tìm theo tên dự án mà tìm theo tên khu ("where do expats
+     live in Ho Chi Minh City"), nên đây là cửa vào cho 5 trang dự án.
+     Không ghép hreflang với bài /bai-viet/thao-dien-an-phu-... vì hai
+     trang không phải bản dịch của nhau; chỉ dẫn link trong nội dung. */
+  {
+    slug: "thao-dien.html",
+    title: "Thao Dien, Ho Chi Minh City: An Honest Guide for Foreign Buyers | PaceLand",
+    description:
+      "Thao Dien is where much of Ho Chi Minh City's foreign community has settled. The ward of that name was dissolved in July 2025, several of its streets still flood, and prices inside it vary by more than two to one. The published facts, and what a listing leaves out.",
+    keywords:
+      "Thao Dien, Thao Dien apartments, where do expats live in Ho Chi Minh City, Thao Dien Ho Chi Minh City, An Khanh ward, District 2 Saigon, Thao Dien international schools, Thao Dien flooding",
+    image: "/assets/img/media/the-berkley.jpg",
+    ogType: "article",
+    body: `
+<section class="en-hero en-hero--slim">
+  <div class="container">
+    <div>
+      <span class="eyebrow">Updated ${NGAY_CAP_NHAT}</span>
+      <h1>Thao Dien: what you are actually buying into</h1>
+      <p class="sub">Almost every foreign buyer in this city is shown Thao Dien within the first week. Very few are told that the ward of that name was abolished in 2025, that four of its streets are the subject of an active anti-flood project, or that prices inside this one neighbourhood vary by more than two to one. All three are on the public record.</p>
+      <div class="lp-chips">
+        <span class="chip"><b>An Khanh</b> ward since 1 Jul 2025</span>
+        <span class="chip"><b>2</b> Metro Line 1 stations</span>
+        <span class="chip"><b>85&ndash;250</b>m VND per m&sup2;</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section--ink">
+  <div class="container">
+    <div class="en-prose en-prose--dark">
+      <span class="eyebrow">Start here</span>
+      <h2>The ward called Thao Dien no longer exists</h2>
+      <p>On 1 July 2025, Resolution 1685/NQ-UBTVQH15 of the National Assembly Standing Committee took effect and redrew Ho Chi Minh City's wards. Thao Dien ward was merged, together with Thu Thiem, An Loi Dong, An Khanh and part of An Phu, into a single new ward named <b>An Khanh</b>.</p>
+      <p>This matters to you on paper rather than on the ground. Your sale and purchase agreement, your ownership certificate, your residence registration and your utility accounts will all say An Khanh ward. That is correct. It is not an error, and it does not mean you are looking at a different property.</p>
+      <p>Two things follow that are worth acting on. First, a listing that still describes a property as "Thao Dien ward, District 2" is quoting an address that is out of date twice over: District 2 was absorbed into Thu Duc City in 2021, and Thu Duc City's wards were redrawn in 2025. It tells you something about how recently that listing was checked. Second, contracts get drafted from old templates. Before you sign, read the ward name on the document and ask whether it matches the current one.</p>
+      <p>Thao Dien itself survives as what it always was in practice: the name of a neighbourhood, a street, and a Metro station. Nobody is going to stop calling it that.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section section--tight section--ivory">
+  <div class="container">
+    <div class="en-prose">
+      <h2>The facts, as published</h2>
+    </div>
+    <div class="post-table-wrap mt-2">
+      <table class="post-table">
+        <caption class="sr-only">Published facts about the Thao Dien neighbourhood, Ho Chi Minh City</caption>
+        <tbody>
+          <tr><th scope="row">Where it is</th><td>On the Saigon River, across the water from the city centre. Administratively part of An Khanh ward, Ho Chi Minh City. Formerly Thao Dien ward of District 2, then of Thu Duc City.</td></tr>
+          <tr><th scope="row">Metro</th><td>Two stations on Line 1 (Ben Thanh &ndash; Suoi Tien) serve the area: <b>Thao Dien</b>, the sixth stop from Ben Thanh, and <b>An Phu</b>, the seventh. Both are elevated. The line has run commercially since 22 December 2024.</td></tr>
+          <tr><th scope="row">International schools</th><td>Three groups operate campuses in or immediately beside the neighbourhood: <b>BIS HCMC</b> (Nord Anglia Education), on Thao Dien and Nguyen Van Huong streets; <b>ISHCMC</b> (Cognita), secondary on Xuan Thuy and primary on Vo Truong Toan in An Phu; and <b>EIS</b> (Inspired Education Group), on Le Van Mien. Campuses have moved before. Confirm the current address and admissions directly with the school.</td></tr>
+          <tr><th scope="row">Apartment prices</th><td>Reference band for Thao Dien and An Phu together: <b>VND 85&ndash;140m per m&sup2;</b> (2026). The Berkley, which is inside Thao Dien, is quoted at around <b>VND 250m per m&sup2;</b> (September 2026).</td></tr>
+          <tr><th scope="row">Gross rental yield</th><td>Commonly <b>3&ndash;5% a year</b> on apartment value across this market, with this area typically at the upper end of that range because the tenant pool is deep.</td></tr>
+          <tr><th scope="row">The known problem</th><td>Local flooding on several internal streets, at high tide as well as after heavy rain. Covered in full below.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="en-prose mt-3">
+      <h2>Nobody publishes a headcount</h2>
+      <p>Ho Chi Minh City does not break its foreign-resident statistics down by neighbourhood. So when a listing tells you that some precise number of expatriates live in Thao Dien, that figure was invented. We are not going to give you one either.</p>
+      <p>What can be verified is the infrastructure a foreign community builds around itself once it is large enough, and here that is substantial: three international school groups, international-standard clinics, a dense riverside restaurant and grocery trade, and a rental market that prices and advertises in English. The Vietnamese side of this site makes the investment case for that in more depth, if you read Vietnamese: <a href="/bai-viet/thao-dien-an-phu-khu-lifestyle-giu-gia.html" hreflang="vi" lang="vi">Thao Dien &ndash; An Phu: why the lifestyle district holds its price best</a>.</p>
+      <p>The honest version of the argument is this. A community of that size is slow to assemble and slow to leave, which is why the rental demand here has been more stable than in newer districts through soft patches in the sales market. It is also the single assumption your yield rests on. If you are buying principally to rent to foreign tenants, you are making a bet that this neighbourhood stays the default answer to the question of where to live. It has been the default for roughly two decades. That is evidence, not a guarantee.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section section--paper">
+  <div class="container">
+    <div class="en-prose">
+      <span class="eyebrow">The part agents skip</span>
+      <h2>Yes, it floods. Here is where, and what is being done</h2>
+      <p>Parts of Thao Dien sit on low ground beside a tidal river, with drainage laid out for a much smaller neighbourhood than the one that grew on top of it. The streets named repeatedly in Vietnamese press coverage are <b>Quoc Huong</b>, <b>Nguyen Van Huong</b>, <b>Thao Dien</b> and <b>Xuan Thuy</b>. Nguyen Van Huong appears on published lists of city streets that go under water at high tide alone, without any rain at all.</p>
+      <p>There is an active fix. A drainage upgrade covering exactly those four streets is among the city's notable anti-flood works for 2026, with completion targeted for December 2026. On Nguyen Van Huong the roadway and pavements are being raised to a minimum elevation of 1.9 metres.</p>
+      <p>A target is not a completion. We are writing this in December 2026 and we are not going to tell you the work is finished, because we have not seen it signed off. Ask, street by street, whether it has been.</p>
+      <h2>What to ask, if you are looking here</h2>
+      <ul>
+        <li><b>Which street, not which neighbourhood.</b> Two towers a few hundred metres apart can have completely different experiences of a wet October. The name Thao Dien tells you nothing about this.</li>
+        <li><b>What is the ground-floor level, and where are the basement pumps.</b> A well-built tower can stay dry while the road to it does not. You will still be driving on that road every day.</li>
+        <li><b>Ask a resident, not the sales desk.</b> People who have lived through two rainy seasons in a building will tell you plainly. Management will show you a drainage drawing.</li>
+        <li><b>Go in the rain.</b> If you are in the country between roughly May and November, view the apartment on a day when it is actually raining. Nothing else substitutes for it.</li>
+      </ul>
+      <p>None of this is a reason to avoid the area. It is a reason to choose the street carefully, and to hold the price down when the street is one of the bad ones.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section section--tight section--ivory">
+  <div class="container">
+    <div class="en-prose">
+      <h2>What you can actually buy here</h2>
+      <p>Buildable land in Thao Dien proper has very nearly run out, which is why new supply is scarce and expensive, and why most of what gets marketed as "Thao Dien" is in fact in An Phu next door. That is not dishonest, the two run together and share the schools and the Metro stations, but you should know which one you are being shown.</p>
+      <ul>
+        <li><b><a href="/en/the-berkley.html">The Berkley</a></b> is in Thao Dien itself, on Vo Nguyen Giap, a few minutes' walk from An Phu station. Twenty-one floors and only <b>85 apartments</b>, already built, launched March 2026. The one in this area you can walk into before you buy. It is also the tightest foreign quota in the city at 25 units.</li>
+        <li><b><a href="/en/eaton-park.html">Eaton Park</a></b> is on Mai Chi Tho in An Phu: six towers, 1,980 apartments by Gamuda Land, all topped out, handover already running. Built for the landlord case, in the corridor where that case is strongest.</li>
+        <li><b><a href="/en/the-prive.html">The Privé</a></b> is further out at Nam Rach Chiec in An Phu, 3,175 apartments across twelve towers, at a materially lower price per square metre. Construction is well advanced, but the handover date has not been published, which is the open question on that one.</li>
+      </ul>
+      <h2>The spread inside one neighbourhood</h2>
+      <p>The reference band for Thao Dien and An Phu together is VND 85&ndash;140m per square metre. The Berkley, inside Thao Dien, is quoted at around VND 250m. So the top of this one small area is roughly double the bottom of it, and the newest luxury tower sits above both.</p>
+      <p>The conclusion to draw is that the name on the envelope does not set the price. The building does: how many units it has, whether it is finished, who built it, which street it is on, and how it drains. Paying a Thao Dien premium for a building that happens to be nearby is the most common way to overpay in this market, and it is easy to do from abroad, because from abroad every one of these looks like the same dot on the same map.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section section--paper">
+  <div class="container">
+    <div class="en-prose">
+      <h2>The thirty per cent cap, applied here</h2>
+      <p>Foreign buyers may own no more than <b>30% of the apartments in one apartment building</b>. The cap is per building, not per project and not per neighbourhood, and the ceilings are not pooled across several buildings. Our <a href="/en/foreign-ownership-vietnam.html">guide to foreign ownership in Vietnam</a> sets out the statute, the fifty-year term, and what happens when you resell.</p>
+      <p>In a neighbourhood this popular with foreign buyers, that quota binds more often than price does. A single building such as The Berkley has a hard arithmetic ceiling of 25 units, and once those are gone they are gone regardless of what you are willing to pay. In a multi-tower project such as Eaton Park the 30% runs tower by tower, so one tower can be closed to foreign buyers while the tower beside it, at the same price, is open.</p>
+      <p>This is the first question to ask about any building here, before the price sheet and before the layouts: <b>how much of the foreign quota in this specific tower is left?</b> Ask for it in writing.</p>
+    </div>
+    <div class="mt-3" style="max-width:640px;margin-inline:auto">
+      ${formLead("en-thao-dien", "Ask about a building in Thao Dien", "Tell us which building you are looking at. We come back with the remaining foreign quota in that specific tower, the current price sheet, and what we know about how that street handles rain.")}
+    </div>
+  </div>
+</section>
+`,
+    schema: [
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        itemListElement: [
+          { "@type": "ListItem", position: 1, name: "PaceLand English", item: SITE_URL + "/en/index.html" },
+          { "@type": "ListItem", position: 2, name: "Thao Dien", item: SITE_URL + "/en/thao-dien.html" }
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "Place",
+        name: "Thao Dien",
+        alternateName: "Thảo Điền",
+        description:
+          "A riverside neighbourhood of Ho Chi Minh City, part of An Khanh ward since 1 July 2025, where much of the city's foreign community has settled. Served by the Thao Dien and An Phu stations of Metro Line 1.",
+        url: SITE_URL + "/en/thao-dien.html",
+        containedInPlace: {
+          "@type": "City",
+          name: "Ho Chi Minh City",
+          address: { "@type": "PostalAddress", addressLocality: "An Khanh Ward", addressRegion: "Ho Chi Minh City", addressCountry: "VN" }
+        }
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        mainEntity: [
+          {
+            "@type": "Question",
+            name: "Is Thao Dien still a ward of Ho Chi Minh City?",
+            acceptedAnswer: {
+              "@type": "Answer",
+              text: "No. Resolution 1685/NQ-UBTVQH15 took effect on 1 July 2025 and merged Thao Dien ward, together with Thu Thiem, An Loi Dong, An Khanh and part of An Phu, into a single new ward named An Khanh. Thao Dien remains in use as a neighbourhood name, a street name and the name of a Metro Line 1 station, but contracts, ownership certificates and residence paperwork now show An Khanh ward."
+            }
+          },
+          {
+            "@type": "Question",
+            name: "Can a foreigner buy an apartment in Thao Dien?",
+            acceptedAnswer: {
+              "@type": "Answer",
+              text: "Yes, within the statutory cap. Foreign buyers may own no more than 30% of the apartments in any one apartment building, and the limit applies per building rather than per project or per neighbourhood. In a single building such as The Berkley, with 85 apartments, that is a hard ceiling of 25 units. In a multi-tower project the 30% is counted tower by tower, so one tower can be closed to foreign buyers while another at the same price is open. Ask for the remaining quota in the specific tower, in writing."
+            }
+          },
+          {
+            "@type": "Question",
+            name: "Does Thao Dien flood?",
+            acceptedAnswer: {
+              "@type": "Answer",
+              text: "Parts of it do. Quoc Huong, Nguyen Van Huong, Thao Dien and Xuan Thuy streets are named repeatedly in Vietnamese press coverage of local flooding, and Nguyen Van Huong appears on published lists of streets that flood at high tide without rain. A drainage upgrade covering those four streets is among Ho Chi Minh City's notable anti-flood works for 2026, with completion targeted for December 2026; on Nguyen Van Huong the road and pavements are being raised to a minimum elevation of 1.9 metres. Flooding varies street by street, so ask about the specific street rather than the neighbourhood."
+            }
+          },
+          {
+            "@type": "Question",
+            name: "Which international schools are in Thao Dien?",
+            acceptedAnswer: {
+              "@type": "Answer",
+              text: "Three groups operate campuses in or immediately beside the neighbourhood: BIS HCMC, part of Nord Anglia Education, on Thao Dien and Nguyen Van Huong streets; ISHCMC, part of Cognita, with its secondary campus on Xuan Thuy and its primary campus on Vo Truong Toan in An Phu; and the European International School, part of Inspired Education Group, on Le Van Mien. Campuses have relocated in the past, so confirm the current address and admissions directly with the school."
+            }
+          },
+          {
+            "@type": "Question",
+            name: "How do you get from Thao Dien to the centre of Ho Chi Minh City?",
+            acceptedAnswer: {
+              "@type": "Answer",
+              text: "Two stations on Metro Line 1, Ben Thanh to Suoi Tien, serve the area: Thao Dien, the sixth stop from Ben Thanh, and An Phu, the seventh. Both are elevated stations and the line has operated commercially since 22 December 2024. By road the neighbourhood connects to the centre across the Saigon River."
+            }
+          },
+          {
+            "@type": "Question",
+            name: "What do apartments cost in Thao Dien?",
+            acceptedAnswer: {
+              "@type": "Answer",
+              text: "The 2026 reference band for Thao Dien and An Phu together is VND 85 to 140 million per square metre. The Berkley, a 21-floor building of 85 apartments inside Thao Dien itself, was quoted at around VND 250 million per square metre in September 2026. The spread inside this one neighbourhood is therefore more than two to one, which means the area name does not set the price. The individual building does."
+            }
+          }
+        ]
+      }
+    ]
   }
 ];
 

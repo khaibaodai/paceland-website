@@ -8,3 +8,7 @@ package.json
 # Cau hinh cuc bo cua Claude Code, khong thuoc ve site
 .claude/
 .impeccable/
+
+# Bo nho dem cua Netlify CLI tren may: chua duong dan tuyet doi cua may nay
+# va mot ban netlify.toml da giai nghia. Khong thuoc ve repo.
+.netlify/

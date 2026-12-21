@@ -191,6 +191,22 @@
   border-top: 1px solid rgba(255, 255, 255, .1);
 }
 
+/* ---------- màn hình hẹp vừa ----------
+   Thanh đầu trang có 5 mục điều hướng, nút ngôn ngữ, số điện thoại và
+   nút CTA. Dưới khoảng 1120px chúng rộng hơn khung và đẩy cả trang tràn
+   ngang (đã đo: 1033px nội dung trong khung 1024px). Thu gọn theo hai
+   bậc trước khi tới bậc 900px vốn ẩn hẳn thanh điều hướng. */
+@media (max-width: 1120px) {
+  .en-topbar > .container { gap: 1rem; }
+  .en-nav { gap: .95rem; font-size: .88rem; }
+  .en-topbar .acts { gap: .7rem; }
+}
+@media (max-width: 1010px) {
+  /* Số điện thoại đi trước: thanh điều hướng còn giữ được thì giữ, vì
+     khách vẫn gọi được bằng nút CTA và thanh dính đáy trên di động. */
+  .en-topbar .tel { display: none; }
+}
+
 /* ---------- điện thoại ---------- */
 @media (max-width: 900px) {
   .en-hero > .container { grid-template-columns: minmax(0, 1fr); }

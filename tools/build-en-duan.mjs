@@ -138,7 +138,12 @@ function khungDuAn(d, ctx) {
       )}
     </div>
     <div class="en-prose mt-3">
-      <p><a href="${d.viPath}" hreflang="vi" lang="vi">Read the full Vietnamese page for ${d.name}</a> &middot; <a href="/en/projects.html">Compare with the other projects</a></p>
+      <p><a href="${d.viPath}" hreflang="vi" lang="vi">Read the full Vietnamese page for ${d.name}</a> &middot; <a href="/en/projects.html">Compare with the other projects</a>${
+        /* Chỉ dự án nằm trong khu Thảo Điền – An Phú mới dẫn sang trang khu,
+           để không gửi khách Vinhomes Grand Park đi đọc về một khu cách
+           đó hơn mười cây số. */
+        d.khuThaoDien ? ' &middot; <a href="/en/thao-dien.html">What living in Thao Dien is actually like</a>' : ""
+      }</p>
     </div>
   </div>
 </section>
@@ -192,6 +197,7 @@ const DU_AN = [
   /* ============ 1. THE BERKLEY ============ */
   {
     slug: "the-berkley.html",
+    khuThaoDien: true,
     name: "The Berkley",
     viPath: "/du-an/the-berkley.html",
     leadSource: "en-the-berkley",
@@ -219,7 +225,7 @@ const DU_AN = [
         "When you buy an apartment that has not been built, you are buying a drawing and a promise, and you pay for both over several years. From another country that is a hard thing to check. The Berkley was launched on 16 March 2026 with the building already complete, so the apartment you are deciding on is one you can stand in. The light, the ceiling height, the view from that specific floor, the noise from the road: all of it is observable rather than rendered.",
         "That also compresses the money. There is no three-year schedule of instalments on a building that is already up, which means the gap between paying and holding something is short.",
         "The second fact cuts the other way. Eighty-five apartments is tiny for this segment, where towers usually count in the thousands, and the foreign ownership cap is thirty per cent <i>of the building</i>. Twenty-five apartments is the entire foreign allocation for The Berkley, forever. On a tower of two thousand, the quota is rarely the binding constraint. Here it is the first question, and it can close while you are still thinking about it.",
-        "SonKim Land is the developer behind The Metropole Thu Thiem, so this is not an unknown name. Thao Dien, where it sits, is the district with the longest-established international community in the city: the international schools, the riverside restaurants and the walkable blocks are already there rather than promised. An Phu station on Metro Line 1 is a few minutes away on foot."
+        "SonKim Land is the developer behind The Metropole Thu Thiem, so this is not an unknown name. <a href=\"/en/thao-dien.html\">Thao Dien</a>, where it sits, is the district with the longest-established international community in the city: the international schools, the riverside restaurants and the walkable blocks are already there rather than promised. An Phu station on Metro Line 1 is a few minutes away on foot. Read the area page before the building page if you have not lived here, because the streets in this neighbourhood do not all behave the same way in the rainy season."
       ]
     },
     thongSo: [
@@ -242,6 +248,7 @@ const DU_AN = [
   /* ============ 2. EATON PARK ============ */
   {
     slug: "eaton-park.html",
+    khuThaoDien: true,
     name: "Eaton Park",
     viPath: "/du-an/eaton-park.html",
     leadSource: "en-eaton-park",
@@ -354,6 +361,7 @@ const DU_AN = [
   /* ============ 4. THE PRIVE ============ */
   {
     slug: "the-prive.html",
+    khuThaoDien: true,
     name: "The Privé",
     viPath: "/du-an/the-prive.html",
     leadSource: "en-the-prive",
