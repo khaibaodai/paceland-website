@@ -546,17 +546,43 @@
 
   /* ---------- Lightbox ---------- */
   var lb = { items: [], idx: 0, el: null };
+
+  /* Ba biểu tượng của lightbox để SẴN ở đây thay vì lấy từ ICONS.
+     ICONS nằm trong components.js, mà trang tiếng Anh KHÔNG nạp file
+     đó (components.js dựng header/chân trang bản tiếng Việt). Trước
+     đây không lộ ra vì trang /en/ chưa có ảnh nào phóng to được, nên
+     initLightbox thoát ngay ở dòng kiểm tra triggers rỗng phía trên.
+     Từ lúc trang dự án tiếng Anh có ảnh (21/12/2026) thì hàm chạy
+     tiếp và ném ReferenceError — hỏng cả lightbox LẪN scanReveal()
+     đứng ngay sau nó trong khối khởi động.
+     Vẫn ưu tiên ICONS khi có, để không lệch nét với phần còn lại. */
+  function bieuTuongLb(ten, duPhong) {
+    return (typeof ICONS !== "undefined" && ICONS && ICONS[ten]) || duPhong;
+  }
+  var SVG_LB = {
+    x: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>',
+    chevronLeft: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg>',
+    chevronRight: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>'
+  };
+
   function initLightbox() {
     var triggers = Array.prototype.slice.call(document.querySelectorAll("[data-lightbox]"));
     if (!triggers.length) return;
     lb.items = triggers.map(function (t) { return t.getAttribute("href") || t.getAttribute("data-src"); });
+    /* Nhãn theo ngôn ngữ của trang: ba nút này là chữ duy nhất trong
+       lightbox, để tiếng Việt trên trang /en/ thì trình đọc màn hình
+       đọc sai thứ tiếng. */
+    var en = (document.documentElement.getAttribute("lang") || "").toLowerCase().indexOf("en") === 0;
+    var nhan = en
+      ? { dong: "Close", truoc: "Previous image", sau: "Next image" }
+      : { dong: "Đóng", truoc: "Trước", sau: "Sau" };
     var el = document.createElement("div");
     el.className = "lightbox";
     el.innerHTML =
-      '<button class="lb-close" aria-label="Đóng">' + ICONS.x + "</button>" +
-      '<button class="lb-nav lb-prev" aria-label="Trước">' + ICONS.chevronLeft + "</button>" +
+      '<button class="lb-close" type="button" aria-label="' + nhan.dong + '">' + bieuTuongLb("x", SVG_LB.x) + "</button>" +
+      '<button class="lb-nav lb-prev" type="button" aria-label="' + nhan.truoc + '">' + bieuTuongLb("chevronLeft", SVG_LB.chevronLeft) + "</button>" +
       '<img src="data:," alt="">' +
-      '<button class="lb-nav lb-next" aria-label="Sau">' + ICONS.chevronRight + "</button>";
+      '<button class="lb-nav lb-next" type="button" aria-label="' + nhan.sau + '">' + bieuTuongLb("chevronRight", SVG_LB.chevronRight) + "</button>";
     document.body.appendChild(el);
     lb.el = el;
     var img = el.querySelector("img");

@@ -276,3 +276,140 @@ body.en .mobile-nav a[aria-current="page"] { color: var(--red); }
 @media (max-width: 760px) {
   body.en .en-footer { padding-bottom: calc(clamp(2.2rem, 5vw, 3.4rem) + 68px); }
 }
+
+/* ============================================================
+   Ảnh trên trang dự án (thêm 21/12/2026)
+
+   Trước đây phần tiếng Anh không có ảnh nào trong thân trang, nên
+   không có kiểu nào cho ảnh cả. Các lớp .lp-gallery, .lp-amens,
+   .lp-units, .lp-loc lấy nguyên từ landing.css — trang tiếng Anh
+   đã nạp sẵn file đó — nên ở đây chỉ còn ba việc landing.css
+   không lo hộ được.
+   ============================================================ */
+
+/* 1. Khung ảnh có chú thích. Ảnh bấm được để phóng to (lightbox
+      dùng chung với bản tiếng Việt, nhận qua [data-lightbox]). */
+.en-figure { margin: 0; }
+.en-figure > a {
+  display: block;
+  border-radius: 12px;
+  overflow: hidden;
+  background: var(--cloud);
+}
+.en-figure img {
+  width: 100%;
+  height: auto;
+  display: block;
+  cursor: zoom-in;
+  transition: transform .9s var(--ease), filter .4s;
+}
+.en-figure > a:hover img { transform: scale(1.02); filter: brightness(.95); }
+.en-figure figcaption {
+  margin-top: .8rem;
+  font-size: .88rem;
+  line-height: 1.65;
+  color: var(--muted);
+  max-width: 70ch;
+}
+/* Bản đồ và mặt bằng là ảnh để ĐỌC, không phải ảnh để ngắm: nền
+   trắng và không cắt xén, vì cắt mất một góc bản đồ là mất thông
+   tin chứ không chỉ mất bố cục. */
+.en-figure--doc > a { background: #fff; border: 1px solid var(--line); }
+
+/* Nhiều khung ảnh liền nhau thì tự giãn cách, khỏi phải nhớ thêm
+   lớp mt-3 ở từng chỗ gọi. */
+.en-figure + .en-figure { margin-top: clamp(20px, 3vw, 32px); }
+
+/* 2. Tiêu đề h2 nằm trên nền tối (khối vị trí dùng section--ink).
+      .en-prose--dark chỉ phủ trong phạm vi .en-prose, mà khối vị
+      trí dựng bằng .lp-loc nên nằm ngoài đó. */
+.en-dark-h2 {
+  font-size: clamp(1.7rem, 3.4vw, 2.4rem);
+  line-height: 1.15;
+  color: #fff;
+  margin-top: .35rem;
+}
+/* Ghi chú dưới khối vị trí, vẫn trên nền tối. */
+.section--ink .lp-note { color: rgba(255, 255, 255, .6); }
+
+/* 3. Bảng loại căn: landing.css đặt 4 cột cố định, chật trên điện
+      thoại. Xuống 1 cột kèm nhãn trước mỗi ô, nếu không thì đọc
+      được con số mà không biết nó là diện tích hay giá. */
+@media (max-width: 720px) {
+  .lp-units .row { grid-template-columns: 1fr; gap: .3rem; }
+  .lp-units .row.head { display: none; }
+  .lp-units .row > span + span::before {
+    content: attr(data-nhan) ": ";
+    color: var(--muted);
+    font-family: var(--head);
+    font-weight: 700;
+    font-size: .74rem;
+    text-transform: uppercase;
+    letter-spacing: .06em;
+  }
+  .lp-units .row > span + span:empty::before { content: none; }
+}
+
+/* ---------- thẻ dự án có ảnh (trang chủ + trang danh sách) ---------- */
+.en-pcards {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 1.1rem;
+}
+.en-pcard {
+  display: flex;
+  flex-direction: column;
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  overflow: hidden;
+  text-decoration: none;
+  color: inherit;
+  box-shadow: var(--shadow-sm);
+  transition: transform .2s ease, box-shadow .2s ease, border-color .2s ease;
+}
+.en-pcard:hover { transform: translateY(-3px); box-shadow: var(--shadow); border-color: var(--line); }
+.en-pcard__anh { display: block; background: var(--cloud); }
+/* aspect-ratio giữ mọi thẻ cao bằng nhau dù ảnh gốc mỗi cái một tỉ lệ
+   (đo trong kho: từ 16:8,5 tới 1400×1152), khỏi vỡ hàng lưới. */
+.en-pcard__anh img {
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  display: block;
+  transition: transform .9s var(--ease);
+}
+.en-pcard:hover .en-pcard__anh img { transform: scale(1.04); }
+.en-pcard__noi { display: block; padding: 1.05rem 1.15rem 1.2rem; }
+.en-pcard__noi b {
+  display: block;
+  font-family: var(--head);
+  font-weight: 800;
+  font-size: 1.05rem;
+  line-height: 1.25;
+}
+.en-pcard__phu { display: block; margin-top: .3rem; font-size: .83rem; color: var(--muted); }
+.en-pcard__moc {
+  display: block;
+  margin-top: .6rem;
+  font-family: var(--head);
+  font-weight: 700;
+  font-size: .76rem;
+  text-transform: uppercase;
+  letter-spacing: .07em;
+  color: var(--red);
+}
+
+/* Ảnh nhỏ đầu thẻ điều hướng ở trang chủ (.en-card có sẵn padding,
+   nên ảnh phải kéo ngược ra mép bằng margin âm). */
+.en-card__anh {
+  display: block;
+  margin: -1.5rem -1.4rem 1.1rem;
+  background: var(--cloud);
+}
+.en-card__anh img {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  display: block;
+}

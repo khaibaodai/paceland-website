@@ -18,7 +18,7 @@ import { createHash } from "node:crypto";
    (prerender.mjs), nhung ham bam asset chay o tang module nen can
    moc rieng, khong phu thuoc thu muc dang dung. */
 const GOC = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
-import { duAnPages, CAP_DU_AN } from "./build-en-duan.mjs";
+import { duAnPages, CAP_DU_AN, docCo, anhTag, khungAnh, thuVienAnh } from "./build-en-duan.mjs";
 import { fileURLToPath } from "node:url";
 
 const SITE_URL = "https://paceland.vn";
@@ -234,6 +234,37 @@ ${footer()}
 
 /* ---------- mảnh dùng lại ---------- */
 
+/* Thẻ dự án có ảnh, dùng ở trang chủ và trang danh sách.
+
+   Trang danh sách vốn chỉ có một bảng so sánh: đọc thì tốt, nhưng
+   khách mở trang lần đầu không thấy dự án trông ra sao, mà mua nhà
+   ở nước khác thì nhìn vẫn là bước đầu tiên. Thẻ đặt TRÊN bảng để
+   nhìn trước rồi so sau; bảng vẫn giữ nguyên vì nó mới là chỗ đọc
+   kỹ được.
+
+   Mỗi thẻ là MỘT thẻ <a> bọc cả ảnh lẫn chữ, không phải ảnh một
+   link và tiêu đề một link nữa: hai link cùng đích cạnh nhau bắt
+   người dùng bàn phím bấm Tab hai lần cho cùng một chỗ, và trình
+   đọc màn hình đọc trùng. Ảnh để alt="" vì tiêu đề ngay bên dưới
+   đã nói đúng cái tên đó rồi. */
+function theDuAn(ds) {
+  return `<div class="en-pcards">
+      ${ds
+        .filter((d) => docCo(d.anh))
+        .map(
+          (d) => `<a class="en-pcard" href="${d.href}">
+        <span class="en-pcard__anh">${anhTag(d.anh, "")}</span>
+        <span class="en-pcard__noi">
+          <b>${d.ten}</b>
+          <span class="en-pcard__phu">${d.phu}</span>
+          <span class="en-pcard__moc">${d.moc}</span>
+        </span>
+      </a>`
+        )
+        .join("\n      ")}
+    </div>`;
+}
+
 function formLead(source, tieuDe, moTa) {
   return `<div class="lp-form-card">
   <h2>${tieuDe}</h2>
@@ -317,26 +348,31 @@ const PAGES = [
     </div>
     <div class="en-cards en-cards--five">
       <a class="en-card" href="/en/foreign-ownership-vietnam.html">
+        <span class="en-card__anh">${anhTag("/assets/img/media/post-10-percent.jpg", "A tower of grey apartments with a single one lit red, standing for the share of a building foreign buyers may own")}</span>
         <h3>1. What you are allowed to own</h3>
         <p>The rules straight from the 2023 Housing Law: who qualifies, the fifty-year term and its renewal, the thirty per cent cap, the exception for anyone married to a Vietnamese citizen, and what happens if you inherit beyond the cap.</p>
         <span class="more">Read the rules</span>
       </a>
       <a class="en-card" href="/en/thao-dien.html">
+        <span class="en-card__anh">${anhTag("/assets/img/media/the-berkley.jpg", "A completed apartment tower in Thao Dien with a Metro Line 1 train passing in front of it")}</span>
         <h3>2. Where people like you live</h3>
         <p>Thao Dien is where most foreign buyers are taken first. The ward of that name was abolished in July 2025, four of its streets are the subject of an active anti-flood project, and prices inside it vary by more than two to one.</p>
         <span class="more">Read the area guide</span>
       </a>
       <a class="en-card" href="/en/thu-thiem.html">
+        <span class="en-card__anh">${anhTag("/assets/img/media/gioi-thieu-visual.jpg", "Aerial view of Thu Thiem at dawn: a handful of towers among large empty plots, with the District 1 skyline across the river")}</span>
         <h3>3. The one everybody asks about</h3>
         <p>Thu Thiem was approved in 1996 and is still largely empty. Eight of its plots went back to auction this year because the last winners walked away, and there is very little in it you can actually buy.</p>
         <span class="more">Read the area guide</span>
       </a>
       <a class="en-card" href="/en/projects.html">
+        <span class="en-card__anh">${anhTag("/assets/img/media/eaton-park-2.jpg", "Aerial render of six apartment towers above a lake at dusk with the city skyline behind")}</span>
         <h3>4. Which projects are open to you</h3>
         <p>The developments we track in Ho Chi Minh City, with what is confirmed and what is still unpublished marked separately, so you can tell a fact from a sales line.</p>
         <span class="more">See the projects</span>
       </a>
       <a class="en-card" href="/en/masteri-ct2.html">
+        <span class="en-card__anh">${anhTag("/assets/img/media/the-global-city-1.jpg", "Render of The Global City township: apartment towers and low-rise blocks beside a lake with fountains")}</span>
         <h3>5. What the payments really look like</h3>
         <p>Masteri CT2 launched in December 2026 with three payment options. We worked out what each one costs you in full, including the one that looks free and is not.</p>
         <span class="more">See the worked example</span>
@@ -351,7 +387,14 @@ const PAGES = [
       <span class="eyebrow">How we work</span>
       <h2 class="section-title mt-1">We are paid by the developer, and you should know that</h2>
     </div>
-    <div class="en-prose">
+    <div class="mt-3">
+      ${khungAnh(
+        "/assets/img/media/post-co-van-tai-san.jpg",
+        "On the left, hundreds of near-identical property listings fading into the distance; on the right, a single PaceLand investment report",
+        "The difference we are trying to be worth: not another wall of listings, but the handful that fit what you actually asked for, with the figures checked."
+      )}
+    </div>
+    <div class="en-prose mt-3">
       <p>PaceLand is a brokerage. When you buy through us the developer pays our commission, which is why our advice costs you nothing and why you should weigh it accordingly. We think the honest response to that is to be useful enough that the arrangement does not matter: to show you the schedule that costs you least rather than the one that pays us most, and to say plainly when a project is not right for you.</p>
       <p>What we will do: send you the developer's own price sheet for the specific unit, translate the terms that matter, tell you how much foreign quota is left in a building before you get attached to it, and work out each payment option in full.</p>
       <p>What we will not do: tell you a figure we cannot source, promise a rental yield, or push you to transfer a booking deposit before you have read what you are signing.</p>
@@ -386,6 +429,12 @@ const PAGES = [
     <div class="en-prose">
       <h2>The short answer</h2>
       <p>A foreign individual who enters Vietnam legally may buy and own <b>apartments and landed housing in commercial housing projects</b>. You get a certificate in your own name. You may sell, lease, gift and bequeath it. Three limits apply, and they are the whole of the difference between your position and a Vietnamese buyer's.</p>
+      ${khungAnh(
+        "/assets/img/media/post-10-percent.jpg",
+        "A grey apartment tower of many identical flats with a single one lit in red, standing for the limited share of any building that foreign buyers may own at one time",
+        "The second of those limits, as a picture. Every apartment building in Vietnam has a ceiling on how many of its flats may be in foreign hands at once; when it is reached the answer is no, however much you want that particular flat."
+      )}
+
       <div class="post-table-wrap mt-3">
         <table class="post-table">
           <caption class="sr-only">The three limits on foreign property ownership in Vietnam</caption>
@@ -474,6 +523,12 @@ const PAGES = [
         <li><b>If I choose the loan option, what happens when the interest support ends?</b> The margin, the reset formula, and the early repayment penalty are in the credit contract, not the price sheet.</li>
       </ol>
       <p class="mt-3">We can get you the first four. The fifth comes from the bank, and it should be read before you sign the deposit agreement rather than after.</p>
+      ${khungAnh(
+        "/assets/img/du-an/the-berkley-mat-bang.webp",
+        "A developer floor plan published in English, showing five apartments on a typical floor, each labelled with its unit type, floor area and useable area",
+        "What a good answer to the second question looks like. This floor plan, from The Berkley, gives <b>FA</b> (floor area, measured to the centre of the wall) and <b>UA</b> (useable area) separately for every apartment. Most price-per-square-metre figures you are quoted use the larger of the two, so ask which one your contract uses.",
+        { doc: true }
+      )}
     </div>
     <div class="mt-3" style="max-width:640px;margin-inline:auto">
       ${formLead("en-ownership-guide", "Ask about a specific building", "Tell us which project you are looking at and we will come back with the remaining foreign quota and the current price sheet.")}
@@ -567,9 +622,62 @@ const PAGES = [
   </div>
 </section>
 
+<section class="section section--tight section--paper">
+  <div class="container">
+    ${theDuAn([
+      {
+        href: "/en/the-berkley.html",
+        anh: "/assets/img/media/the-berkley.jpg",
+        ten: "The Berkley",
+        phu: "Thao Dien &middot; SonKim Land &middot; 85 apartments",
+        moc: "Finished &mdash; you can walk in"
+      },
+      {
+        href: "/en/vinhomes-grand-park.html",
+        anh: "/assets/img/media/vinhomes-grand-park-1.jpg",
+        ten: "Vinhomes Grand Park",
+        phu: "Long Binh &middot; Vinhomes &middot; 271 hectares",
+        moc: "Largely delivered"
+      },
+      {
+        href: "/en/eaton-park.html",
+        anh: "/assets/img/media/eaton-park-2.jpg",
+        ten: "Eaton Park",
+        phu: "Mai Chi Tho &middot; Gamuda Land &middot; 1,980 apartments",
+        moc: "Handover started"
+      },
+      {
+        href: "/en/masteri-ct2.html",
+        anh: "/assets/img/media/the-global-city-1.jpg",
+        ten: "Masteri CT2",
+        phu: "The Global City &middot; Masterise Homes",
+        moc: "Just launched"
+      },
+      {
+        href: "/en/gladia-heights.html",
+        anh: "/assets/img/media/gladia-heights-2.jpg",
+        ten: "Gladia Heights",
+        phu: "Vo Chi Cong &middot; Khang Dien &times; Keppel &middot; 616 apartments",
+        moc: "Under construction"
+      },
+      {
+        href: "/en/the-prive.html",
+        anh: "/assets/img/media/the-prive-2.jpg",
+        ten: "The Priv&eacute;",
+        phu: "Nam Rach Chiec &middot; Bluemarq &middot; 3,175 apartments",
+        moc: "Advanced, date open"
+      }
+    ])}
+  </div>
+</section>
+
 <section class="section section--tight section--ivory">
   <div class="container">
-    <div class="post-table-wrap">
+    <div class="en-prose">
+      <h2>The same six, with the figures</h2>
+      <p>The cards above are there so you can see what each one looks like. This table is the one to read: it sets the entry price against how much of the building actually exists, which is the comparison that matters when you are buying from abroad.</p>
+    </div>
+    <div class="post-table-wrap mt-3">
       <table class="post-table">
         <caption class="sr-only">Ho Chi Minh City apartment projects open to foreign buyers, ordered by delivery status</caption>
         <thead><tr><th scope="col">Project</th><th scope="col">Entry price</th><th scope="col">Where it stands</th><th scope="col">What that means for you</th></tr></thead>
@@ -679,7 +787,14 @@ const PAGES = [
       <span class="eyebrow">Confirmed and unconfirmed</span>
       <h2 class="section-title mt-1">What the developer has actually published</h2>
     </div>
-    <div class="post-table-wrap">
+    <div class="mt-3">
+      ${khungAnh(
+        "/assets/img/media/the-global-city-1.jpg",
+        "Render of The Global City township, where Masteri CT2 is being built: apartment towers and low-rise blocks beside a lake with fountains",
+        "Masteri CT2 sits inside <a href=\"/en/the-global-city.html\">The Global City</a>, shown here. No render of CT2 itself has been released yet, which is of a piece with how little else about it has been published."
+      )}
+    </div>
+    <div class="post-table-wrap mt-3">
       <table class="post-table">
         <caption class="sr-only">Masteri CT2: published and unpublished information</caption>
         <thead><tr><th scope="col">Item</th><th scope="col">Position</th></tr></thead>
@@ -832,6 +947,62 @@ const PAGES = [
       <h1>The Global City</h1>
       <p class="sub">A 117.4 hectare township on Do Xuan Hop and Lien Phuong streets in Binh Trung Ward, eastern Ho Chi Minh City. Developed by Masterise Homes, with SDI Corp named on the project, which was allocated the land in January 2001. Master plan by Foster + Partners, signed in London on 22 February 2022; landscape by WATG.</p>
     </div>
+  </div>
+</section>
+
+<section class="section section--tight section--paper">
+  <div class="container">
+    <div class="en-prose">
+      <span class="eyebrow">What it looks like</span>
+      <h2>A township, not a tower</h2>
+      <p>Renders from the developer. The scale is what to take from them: this is 117.4 hectares of streets, canal and park being built out over years, and the subzone you buy in decides almost everything else about your purchase.</p>
+    </div>
+    <div class="mt-3">
+      ${thuVienAnh([
+        {
+          src: "/assets/img/media/the-global-city-1.jpg",
+          alt: "Render of The Global City: apartment towers and low-rise blocks along a lake with fountains, the Landmark 81 tower on the horizon",
+          cap: "The township as planned, looking along the water feature. Landmark 81, in District 1, is the needle on the right horizon &mdash; useful for judging the distance."
+        },
+        {
+          src: "/assets/img/du-an/the-global-city-tien-do.webp",
+          alt: "Render of an apartment tower at The Global City above a lit retail podium, with the fountain lake alongside",
+          cap: "An apartment tower over the retail podium. The 123,000 m&sup2; of planned retail sits at this level, below the flats."
+        },
+        {
+          src: "/assets/img/media/the-global-city-2.jpg",
+          alt: "Render of SOLA townhouses at The Global City: four-storey homes with deep balconies and mature planting",
+          cap: "The SOLA low-rise subzone. Landed homes like these fall under a far tighter foreign cap than apartments &mdash; 250 houses in an area of ward-sized population."
+        }
+      ])}
+    </div>
+    <div class="mt-3">
+      ${khungAnh(
+        "/assets/img/du-an/the-global-city-mat-bang.webp",
+        "Aerial masterplan render of the whole Global City township showing apartment clusters, rows of shophouses, the canal and the river around it",
+        "The whole 117.4 hectare masterplan from the air. The long rows left of centre are the SOHO shophouses &mdash; the only subzone handed over with certificates so far.",
+        { doc: true }
+      )}
+    </div>
+  </div>
+</section>
+
+<section class="section section--ink">
+  <div class="container">
+    <div class="lp-loc">
+      <div>
+        <span class="eyebrow">Location &amp; connections</span>
+        <h2 class="en-dark-h2">Where the township sits</h2>
+        <div class="lp-loc-list">
+          <div class="it"><div><b>Do Xuan Hop and Lien Phuong</b><span>The township fronts both. Lien Phuong is the street Masteri CT2 faces.</span></div></div>
+          <div class="it"><div><b>Metro Line 1</b><span>Runs along Xa Lo Ha Noi to the north of the site, carrying passengers since December 2024.</span></div></div>
+          <div class="it"><div><b>International schools</b><span>The developer&rsquo;s map marks ISHCMC, the Australian International School and TAS in the surrounding area.</span></div></div>
+          <div class="it"><div><b>Two airports</b><span>Tan Son Nhat to the west, and the Long Thanh international airport under construction to the east.</span></div></div>
+        </div>
+      </div>
+      <div class="media">${anhTag("/assets/img/du-an/the-global-city-vi-tri.webp", "Developer road map showing The Global City between District 1, Thao Dien, Tan Son Nhat airport and the future Long Thanh airport, with schools and hospitals marked")}</div>
+    </div>
+    <p class="lp-note mt-3">Developer location map, labelled in Vietnamese. <i>S&acirc;n Bay Qu&ocirc;c T&ecirc;</i> is an international airport, <i>Tr&#432;&#7901;ng Qu&#7889;c T&#7871;</i> an international school, <i>B&#7879;nh Vi&#7879;n</i> a hospital and <i>C&acirc;u</i> a bridge. The green dots along the northern road are Metro Line 1 stations.</p>
   </div>
 </section>
 
@@ -1021,6 +1192,12 @@ const PAGES = [
     <div class="en-prose">
       <h2>What you can actually buy here</h2>
       <p>Buildable land in Thao Dien proper has very nearly run out, which is why new supply is scarce and expensive, and why most of what gets marketed as "Thao Dien" is in fact in An Phu next door. That is not dishonest, the two run together and share the schools and the Metro stations, but you should know which one you are being shown.</p>
+      ${khungAnh(
+        "/assets/img/media/the-berkley.jpg",
+        "A completed white apartment tower in Thao Dien at dusk, hemmed in by older and taller towers, with a Metro Line 1 train crossing the elevated viaduct in front of it",
+        "Thao Dien in one photograph: a new building squeezed in between older ones, with Metro Line 1 running past the door. Land here ran out years ago, which is why new towers are small, why they cost what they do, and why the price per square metre changes so much from street to street."
+      )}
+
       <ul>
         <li><b><a href="/en/the-berkley.html">The Berkley</a></b> is in Thao Dien itself, on Vo Nguyen Giap, a few minutes' walk from An Phu station. Twenty-one floors and only <b>85 apartments</b>, already built, launched March 2026. The one in this area you can walk into before you buy. It is also the tightest foreign quota in the city at 25 units.</li>
         <li><b><a href="/en/eaton-park.html">Eaton Park</a></b> is on Mai Chi Tho in An Phu: six towers, 1,980 apartments by Gamuda Land, all topped out, handover already running. Built for the landlord case, in the corridor where that case is strongest.</li>
@@ -1201,6 +1378,12 @@ const PAGES = [
       <p>The case for Thu Thiem is a case about location, and the location is genuinely exceptional: a large, contiguous, planned site immediately opposite a crowded old centre that cannot expand. Hard planning boundaries mean the residential land here is finite, and finite supply facing a growing city is the most durable argument in property. That argument is sound, and the Vietnamese side of this site makes it at length if you read Vietnamese: <a href="/bai-viet/thu-thiem-2026-nguon-cung.html" hreflang="vi" lang="vi">Thu Thiem 2026: the supply race between the big names</a>.</p>
       <p>What the argument does not tell you is how long it takes. The master plan was approved when Bill Clinton was in his first term. The first residents of the delivered towers moved in less than a decade ago. Large parts of the peninsula are, today, grass and hoarding. Anyone who bought here on a five-year view at any point in the past three decades has been wrong about the timing, and in several cases spectacularly so.</p>
       <p>That is not an argument against buying. It is an argument for buying only what is built, or for accepting honestly that you are making a ten- to twenty-year commitment in a market where the published completion target has moved repeatedly. If your horizon is shorter than that, the relevant question is not whether Thu Thiem will work. It probably will. The question is whether it will work inside the time you have.</p>
+      ${khungAnh(
+        "/assets/img/media/gioi-thieu-visual.jpg",
+        "Aerial photograph of Thu Thiem at dawn: a cluster of towers beside large areas of bare ground, the Ba Son cable-stayed bridge, and the District 1 skyline across the Saigon river in mist",
+        "Thu Thiem from the air, and the clearest answer to the question this page asks. The towers in the middle are the built part; most of what surrounds them is still bare ground, three decades after the plan was approved. The skyline across the river is District 1, a few hundred metres away."
+      )}
+
     </div>
   </div>
 </section>
