@@ -12,6 +12,12 @@
    ============================================================ */
 import fs from "node:fs";
 import path from "node:path";
+import { createHash } from "node:crypto";
+
+/* Goc du an, tinh tu vi tri file nay. buildEn() nhan ROOT tu ben goi
+   (prerender.mjs), nhung ham bam asset chay o tang module nen can
+   moc rieng, khong phu thuoc thu muc dang dung. */
+const GOC = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 import { duAnPages, CAP_DU_AN } from "./build-en-duan.mjs";
 import { fileURLToPath } from "node:url";
 
@@ -157,6 +163,22 @@ function trang({ slug, title, description, keywords, image, body, schema, ogType
     .map((s) => `<script type="application/ld+json">${JSON.stringify(s)}</script>`)
     .join("\n");
 
+/* Bam noi dung CSS/JS de gan ?v=, giong buoc 6 cua prerender.mjs.
+   Truoc day trang tieng Anh goi asset tran: may chu khong gui
+   Cache-Control nen trinh duyet tu doan thoi han theo Last-Modified,
+   khach quay lai co the giu ban cu ca ngay va khong thay thay doi. */
+const bamAsset = (rel) => {
+  try {
+    return createHash("md5").update(fs.readFileSync(path.join(GOC, rel))).digest("hex").slice(0, 8);
+  } catch {
+    return null;
+  }
+};
+const v = (rel) => {
+  const h = bamAsset(rel);
+  return h ? `/${rel}?v=${h}` : `/${rel}`;
+};
+
   return `<!doctype html>
 <html lang="en">
 <head>
@@ -168,9 +190,9 @@ function trang({ slug, title, description, keywords, image, body, schema, ogType
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400;1,600;1,700;1,800&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/css/styles.css">
-<link rel="stylesheet" href="/assets/css/landing.css">
-<link rel="stylesheet" href="/assets/css/en.css">
+<link rel="stylesheet" href="${v("assets/css/styles.css")}">
+<link rel="stylesheet" href="${v("assets/css/landing.css")}">
+<link rel="stylesheet" href="${v("assets/css/en.css")}">
 <link rel="canonical" href="${url}">
 ${khoiHreflang(enPath)}
 <meta name="keywords" content="${keywords}">
@@ -203,8 +225,8 @@ ${footer()}
   <a href="https://zalo.me/${PHONE}" target="_blank" rel="noopener">Zalo</a>
   <a class="reg" href="/en/contact.html">Talk to an advisor</a>
 </div>
-<script src="/assets/js/data.js"></script>
-<script src="/assets/js/main.js"></script>
+<script src="${v("assets/js/data.js")}"></script>
+<script src="${v("assets/js/main.js")}"></script>
 </body>
 </html>
 `;
