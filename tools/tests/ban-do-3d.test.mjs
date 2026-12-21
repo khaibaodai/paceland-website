@@ -30,6 +30,36 @@ test("trang 3D có nút gọi/Zalo khớp data.js", () => {
   }
 });
 
+test("trang 3D gửi yêu cầu khách về đúng SITE.formEndpoint", () => {
+  for (const rel of pages3d) {
+    const m = /<script data-form="([^"]*)">/.exec(read(rel));
+    assert.ok(m, `${rel}: thiếu <script data-form="...">`);
+    assert.equal(m[1], String(SITE.formEndpoint || "").trim(), `${rel}: nơi nhận khách lệch data.js, chạy lại node tools/prerender.mjs`);
+  }
+});
+
+test("trang 3D đủ mô tả, ảnh chia sẻ và dữ liệu cấu trúc khớp chữ trên trang", () => {
+  const thuong = (s) => s.replace(/<[^>]+>/g, " ").replace(/&amp;/g, "&").replace(/&quot;/g, '"').replace(/&#x27;/g, "'").replace(/\s+/g, " ").trim();
+  for (const rel of pages3d) {
+    const h = read(rel), url = "https://paceland.vn/" + rel;
+    const meta = (re) => (re.exec(h) || [])[1] || "";
+    const moTa = meta(/<meta name="description" content="([^"]+)">/);
+    assert.ok(moTa.length >= 110 && moTa.length <= 170, `${rel}: mô tả dài ${moTa.length} ký tự`);
+    assert.equal(meta(/<link rel="canonical" href="([^"]+)">/), url, `${rel}: canonical sai`);
+    assert.match(meta(/<meta property="og:image" content="([^"]+)">/), /^https:\/\/.+\.jpg$/, `${rel}: thiếu ảnh chia sẻ`);
+    assert.equal((h.match(/<h1[\s>]/g) || []).length, 1, `${rel}: phải có đúng một thẻ h1`);
+    const ld = [...h.matchAll(/<script type="application\/ld\+json"[^>]*>([\s\S]*?)<\/script>/g)].map((m) => JSON.parse(m[1]));
+    const loai = (t) => ld.find((x) => x["@type"] === t);
+    for (const t of ["WebPage", "BreadcrumbList", "FAQPage"]) assert.ok(loai(t), `${rel}: thiếu JSON-LD ${t}`);
+    assert.equal(loai("WebPage").url, url);
+    const chu = thuong(h.replace(/<script[\s\S]*?<\/script>/g, " "));
+    for (const q of loai("FAQPage").mainEntity) {
+      assert.ok(chu.includes(thuong(q.name)), `${rel}: câu hỏi "${q.name}" không có trên trang`);
+      assert.ok(chu.includes(thuong(q.acceptedAnswer.text)), `${rel}: câu trả lời của "${q.name}" lệch với chữ trên trang`);
+    }
+  }
+});
+
 test("mỗi trang 3D có trong sitemap.xml", () => {
   const sm = read("sitemap.xml");
   for (const rel of pages3d) assert.ok(sm.includes(`/${rel}</loc>`), `${rel} chưa có trong sitemap (thêm vào danh sách ở tools/prerender.mjs mục 5)`);

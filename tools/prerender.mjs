@@ -1054,16 +1054,20 @@ fs.writeFileSync(path.join(ROOT, "sitemap.xml"), sitemap);
   console.log(`  ✓ footer tĩnh + băm asset (${touched} file cập nhật)`);
 }
 
-/* ---------- 6b. Trang bản đồ 3D (/3d/*.html): mã GA4 + nút gọi/Zalo theo data.js ----------
+/* ---------- 6b. Trang bản đồ 3D (/3d/*.html): mã GA4 + nút gọi/Zalo + nơi nhận khách theo data.js ----------
    Các trang này chỉ nhúng bản 3D (repo paceland-3d), không nạp data.js/main.js/styles.css, nên gắn thẳng
    trong trang: mã GA4 ở <script data-ga4="...">, nút gọi/Zalo nổi dựng bằng buildFloatContact() của
-   components.js (bỏ nút lên đầu trang) vào <div class="float-contact">. Admin đổi mã GA4 (xoá = tắt đo),
-   hotline hoặc Zalo thì các trang 3D đổi theo ở lần prerender kế tiếp. */
+   components.js (bỏ nút lên đầu trang) vào <div class="float-contact">, địa chỉ nhận yêu cầu "Check căn còn
+   không?" (SITE.formEndpoint) ở <script data-form="...">. Admin đổi mã GA4 (xoá = tắt đo), hotline, Zalo
+   hoặc địa chỉ nhận khách thì các trang 3D đổi theo ở lần prerender kế tiếp. */
 {
   const dir3d = path.join(ROOT, "3d");
   const ga4 = String((SITE.tracking && SITE.tracking.ga4) || "").trim();
   const ga4Ok = /^(G-[A-Z0-9]+)?$/.test(ga4);
   if (!ga4Ok) console.log(`  ! bỏ qua mã GA4 trang 3D: "${ga4}" không phải dạng G-XXXXXXX`);
+  const form = String(SITE.formEndpoint || "").trim();
+  const formOk = /^(https:\/\/[^\s"<>]+)?$/.test(form);
+  if (!formOk) console.log(`  ! bỏ qua formEndpoint trang 3D: "${form}" không phải địa chỉ https`);
   const floatHtml = typeof sandbox.buildFloatContact === "function"
     ? sandbox.buildFloatContact().replace(/<button class="fc-top"[\s\S]*?<\/button>/, "")
     : "";
@@ -1075,11 +1079,12 @@ fs.writeFileSync(path.join(ROOT, "sitemap.xml"), sitemap);
       const before = fs.readFileSync(file, "utf8");
       let h = before;
       if (ga4Ok) h = h.replace(/(<script data-ga4=")[^"]*(">)/, (m, a, b) => a + ga4 + b);
+      if (formOk) h = h.replace(/(<script data-form=")[^"]*(">)/, (m, a, b) => a + form + b);
       if (floatHtml && h.includes('<div class="float-contact">')) h = inject(h, "lien-he", '<div class="float-contact"></div>', floatHtml);
       if (h !== before) { fs.writeFileSync(file, h); n3d++; }
     }
   }
-  console.log(`  ✓ trang 3D: mã GA4 + nút gọi/Zalo (${n3d} file cập nhật)`);
+  console.log(`  ✓ trang 3D: mã GA4 + nút gọi/Zalo + nơi nhận khách (${n3d} file cập nhật)`);
 }
 
 /* ---------- 6. trang tiếng Anh ---------- */
