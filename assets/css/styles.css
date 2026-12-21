@@ -285,10 +285,15 @@ h1, h2, h3, h4 { font-family: var(--head); font-weight: 700; line-height: 1.12; 
   background: var(--paper);
   padding: calc(var(--header-h) + 24px) var(--gutter) 40px;
   display: flex; flex-direction: column; gap: 0.4rem;
-  transform: translateX(100%); transition: transform 0.5s var(--ease);
+  transform: translateX(100%); transition: transform 0.5s var(--ease), visibility 0.5s;
   overflow-y: auto;
+  /* Day ra ngoai man hinh thoi la chua du: link ben trong van bam Tab toi
+     duoc va trinh doc man hinh van doc, nen tren may tinh khach dung ban
+     phim lac vao 8 link vo hinh. visibility bo han khoi thu tu Tab; de
+     trong transition thi no chi tat sau khi truot xong, khong cat hinh. */
+  visibility: hidden;
 }
-.mobile-nav.open { transform: translateX(0); }
+.mobile-nav.open { transform: translateX(0); visibility: visible; }
 .mobile-nav a { font-family: var(--head); font-size: 1.5rem; font-weight: 700; padding: 0.7rem 0; border-bottom: 1px solid var(--line-soft); display: flex; justify-content: space-between; align-items: center; opacity: 0; transform: translateY(14px); transition: opacity 0.35s var(--ease-snap), transform 0.35s var(--ease-snap), color 0.3s; }
 .mobile-nav a span { color: var(--gold); font-size: 0.8rem; }
 .mobile-nav.open a { opacity: 1; transform: none; }
