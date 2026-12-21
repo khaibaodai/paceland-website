@@ -134,6 +134,21 @@
   grid-template-columns: repeat(auto-fit, minmax(255px, 1fr));
   gap: 1.1rem;
 }
+/* Lưới 5 thẻ. Để auto-fit tự chia thì có dải bề rộng cho ra 4 thẻ hàng
+   trên và 1 thẻ lạc lõng hàng dưới, nên đặt số cột rõ ràng theo bậc:
+   5 cột (thẻ ~212px) · 3 cột (246–360px) · 2 cột (248–377px) · 1 cột. */
+.en-cards--five { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+@media (max-width: 1230px) { .en-cards--five { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (max-width: 900px)  { .en-cards--five { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 640px)  { .en-cards--five { grid-template-columns: minmax(0, 1fr); } }
+
+/* Ô nhập trong form ở khối hero có bề rộng tối thiểu theo thuộc tính
+   size mặc định của <input>, nên ở khung hẹp nó đẩy cả trang tràn
+   ngang (đo trên /en/index.html ở 1024px: nội dung 1101 trong 1009).
+   Lỗi có sẵn từ trước, không liên quan trang Thủ Thiêm. */
+.en-hero .form-field,
+.en-hero .form-field input,
+.en-hero .form-field select { min-width: 0; }
 .en-card {
   display: block;
   background: var(--white);
@@ -192,19 +207,32 @@
 }
 
 /* ---------- màn hình hẹp vừa ----------
-   Thanh đầu trang có 5 mục điều hướng, nút ngôn ngữ, số điện thoại và
-   nút CTA. Dưới khoảng 1120px chúng rộng hơn khung và đẩy cả trang tràn
-   ngang (đã đo: 1033px nội dung trong khung 1024px). Thu gọn theo hai
-   bậc trước khi tới bậc 900px vốn ẩn hẳn thanh điều hướng. */
+   Thanh đầu trang có 6 mục điều hướng, nút ngôn ngữ, số điện thoại và
+   nút CTA. Đã đo bề rộng cần thiết so với lòng khung:
+     1280px → thừa 49px   (đủ)
+     1201px → thiếu 5px
+     1180px → thiếu 26px
+     1120px → thiếu 19px  (sau khi đã thu gọn)
+     1024px → thiếu 105px, cả trang tràn ngang 1063/1024
+   Hết dư từ khoảng 1231px. Nên bỏ số điện thoại từ 1260px trở xuống,
+   chừa biên an toàn: nó rộng ~154px kể cả khoảng cách, nhiều hơn mọi
+   cách thu gọn khác cộng lại. Khách vẫn gọi được bằng nút CTA, chân
+   trang và thanh dính đáy trên di động. */
+@media (max-width: 1260px) {
+  .en-topbar .tel { display: none; }
+}
 @media (max-width: 1120px) {
   .en-topbar > .container { gap: 1rem; }
   .en-nav { gap: .95rem; font-size: .88rem; }
   .en-topbar .acts { gap: .7rem; }
 }
-@media (max-width: 1010px) {
-  /* Số điện thoại đi trước: thanh điều hướng còn giữ được thì giữ, vì
-     khách vẫn gọi được bằng nút CTA và thanh dính đáy trên di động. */
-  .en-topbar .tel { display: none; }
+/* Dưới 1024px thì sáu mục không còn chỗ kể cả khi đã bỏ số điện thoại
+   (đo ở 905px: thiếu 77px, nút CTA tràn ra ngoài khung). Ẩn hẳn thanh
+   điều hướng từ đây thay vì thu chữ nhỏ thêm nữa; đúng 1024px vẫn còn
+   dư 31px nên giữ được. Chân trang có đủ liên kết. */
+@media (max-width: 1023px) {
+  .en-nav { display: none; }
+  .en-topbar .acts { margin-inline-start: auto; }
 }
 
 /* ---------- điện thoại ---------- */
