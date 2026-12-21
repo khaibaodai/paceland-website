@@ -12,7 +12,16 @@ on:
       - "assets/css/**"
       - "tools/prerender.mjs"
       - "tools/careers-render.mjs"
+      # Khung trang tiếng Anh. Thiếu hai dòng này thì sửa build-en*.mjs
+      # xong CI không chạy, 13 trang /en/ không được sinh lại và thay
+      # đổi lặng lẽ không lên web (gặp 21/12/2026).
+      - "tools/build-en.mjs"
+      - "tools/build-en-duan.mjs"
       - "tools/tests/**"
+
+  # Chạy tay khi cần sinh lại toàn bộ (nút Run workflow trên GitHub,
+  # hoặc: gh workflow run "Auto prerender" --ref main).
+  workflow_dispatch:
 
 permissions:
   contents: write
