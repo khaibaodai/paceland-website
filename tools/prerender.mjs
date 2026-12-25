@@ -1011,6 +1011,7 @@ const urls = [
   { loc: "/masteri-ct2.html", pri: "0.9", mod: today },
   { loc: "/3d/the-global-city.html", pri: "0.8", mod: today },
   { loc: "/3d/palm-river.html", pri: "0.8", mod: today },
+  { loc: "/3d/noxh-vinhomes-ba-diem.html", pri: "0.8", mod: today },
   /* Bản tiếng Anh: chỉ các trang khách nước ngoài thật sự cần */
   ...CAP_NGON_NGU.map((c) => ({ loc: c.en, pri: c.en === "/en/index.html" ? "0.8" : "0.7", mod: today })),
   { loc: "/chung-nhan-doi-tac.html", pri: "0.8", mod: today },
