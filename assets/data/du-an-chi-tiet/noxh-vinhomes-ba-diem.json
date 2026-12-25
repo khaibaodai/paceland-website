@@ -1,0 +1,265 @@
+{
+  "capNhat": "2026-12-25",
+  "tenHien": "NOXH Vinhomes Bà Điểm",
+  "seo": {
+    "title": "NOXH Vinhomes Bà Điểm: vị trí, giá, điều kiện mua | PaceLand",
+    "desc": "Khu nhà ở xã hội 191,6 ha tại xã Bà Điểm, TP.HCM: 37.620 căn theo quy hoạch 1/500. Chưa mở bán, chưa có giá. Xem điều kiện mua, vị trí và bản đồ 3D.",
+    "anhAlt": "Mô hình 3D khu nhà ở xã hội xã Bà Điểm nhìn từ trên cao, các tòa nhà nằm quanh hồ trung tâm",
+    "anhCo": [1600, 900]
+  },
+  "banDo3D": { "url": "/3d/noxh-vinhomes-ba-diem.html", "label": "Xem bản đồ 3D 21 lô nhà ở" },
+  "diaDiem": {
+    "ten": "Khu nhà ở xã hội xã Bà Điểm",
+    "tenKhac": ["NOXH Vinhomes Bà Điểm", "Vinhomes Bà Điểm", "Happy Home Bà Điểm"],
+    "duong": "110 đường Đặng Công Bỉnh, ấp 6, xã Bà Điểm",
+    "lat": 10.85054,
+    "lon": 106.53892,
+    "soCan": 37620
+  },
+  "mucLuc": [
+    { "ten": "Giá", "id": "gia" },
+    { "ten": "Điều kiện mua, thuê", "id": "dieu-kien" },
+    { "ten": "Cách nộp hồ sơ", "id": "ho-so" },
+    { "ten": "Vị trí", "id": "vi-tri" },
+    { "ten": "Hỏi nhanh", "id": "hoi-nhanh" }
+  ],
+  "tongQuan": {
+    "thongSo": [
+      { "label": "Tên trong quyết định", "value": "Khu nhà ở xã hội xã Bà Điểm" },
+      { "label": "Tên hay gọi", "value": "NOXH Vinhomes Bà Điểm, Vinhomes Bà Điểm, Happy Home Bà Điểm", "note": "PaceLand chưa thấy văn bản nào dùng các tên này" },
+      { "label": "Chủ đầu tư", "value": "Công ty Cổ phần Delta", "note": "Công ty con của Vinhomes" },
+      { "label": "Địa chỉ", "value": "Số 110 đường Đặng Công Bỉnh, ấp 6, xã Bà Điểm, TP.HCM", "note": "Trước đây là xã Xuân Thới Thượng, huyện Hóc Môn" },
+      { "label": "Diện tích", "value": "191,6 ha" },
+      { "label": "Số căn", "value": "37.620 căn ở 21 lô", "note": "Theo quy hoạch 1/500. Khi khởi công, Vingroup nêu khoảng 45.000 căn" },
+      { "label": "Dân số quy hoạch", "value": "67.465 người" },
+      { "label": "Tầng cao nhà ở", "value": "Tối đa 18 tầng ở 6 lô phía đông bắc, 30 tầng ở 15 lô còn lại" },
+      { "label": "Tổng vốn sơ bộ", "value": "Khoảng 64.054 tỷ đồng" }
+    ]
+  },
+  "tienDo": {
+    "capNhat": "Đến 25/12/2026",
+    "moc": [
+      { "label": "19/11/2026", "value": "Khởi công" },
+      { "label": "Năm 2028", "value": "Mục tiêu xong phần nhà ở xã hội", "note": "Theo Sở Xây dựng TP.HCM" },
+      { "label": "Hết năm 2030", "value": "Hạn hoàn thành cả dự án", "note": "Theo Quyết định 6749/QĐ-UBND" },
+      { "label": "Nhận hồ sơ, bàn giao", "value": "Chưa công bố ngày" }
+    ]
+  },
+  "viTri": {
+    "intro": "Khu đất giáp kênh An Hạ ở phía tây, kênh Liên Vùng ở phía đông và kênh T7 ở phía nam. Đường Vành đai 3 chạy qua khu đất. Bốn khu công nghiệp nằm trong vòng 10 km, còn chợ Bến Thành cách 19 km.",
+    "image": {
+      "src": "https://khaibaodai.github.io/paceland-3d/noxh-vinhomes-ba-diem/vi-tri-noxh-vinhomes-ba-diem.webp",
+      "w": 1600,
+      "h": 1160,
+      "srcNho": "https://khaibaodai.github.io/paceland-3d/noxh-vinhomes-ba-diem/vi-tri-noxh-vinhomes-ba-diem-dien-thoai.webp",
+      "wNho": 1000,
+      "hNho": 940,
+      "alt": "Bản đồ vị trí NOXH Vinhomes Bà Điểm: Vành đai 3 chạy qua khu đất, Quốc lộ 22 và bến xe An Sương ở phía đông, chợ Bến Thành cách 19 km"
+    },
+    "khoangCach": [
+      { "label": "Khu công nghiệp Xuyên Á", "value": "4,5 km" },
+      { "label": "Khu công nghiệp Vĩnh Lộc", "value": "6,4 km" },
+      { "label": "Bệnh viện đa khoa khu vực Hóc Môn", "value": "6,9 km" },
+      { "label": "Bến xe An Sương", "value": "8,2 km" },
+      { "label": "Khu công nghiệp Tân Phú Trung", "value": "8,2 km" },
+      { "label": "Khu công nghiệp Tân Bình", "value": "9,2 km" },
+      { "label": "Công viên phần mềm Quang Trung", "value": "9,8 km" },
+      { "label": "Sân bay Tân Sơn Nhất", "value": "14 km" },
+      { "label": "Chợ Bến Thành", "value": "19 km" }
+    ],
+    "note": "Khoảng cách là đường chim bay đo từ giữa khu đất, đi thực tế sẽ xa hơn.",
+    "diem": [
+      { "title": "Vành đai 3", "text": "PaceLand chưa thấy nguồn chính thức nào xác nhận đoạn qua khu đất đã thông xe. Báo Lao Động đưa tin mốc thông xe toàn tuyến lùi đến cuối năm 2026." },
+      { "title": "Metro số 9", "text": "Vingroup giới thiệu khu này kết nối với ga metro số 9. Tuyến này mới được nêu trong quy hoạch." }
+    ]
+  },
+  "tienIch": {
+    "tieuDe": "Tiện ích theo quy hoạch 1/500",
+    "intro": "Mặt nước và cây xanh công cộng chiếm khoảng 39% khu đất. Đây là quy hoạch đã duyệt, chưa phải công trình đã xây.",
+    "items": [
+      "**13 trường học**: 4 mầm non, 4 tiểu học, 4 THCS, 1 THPT, cho 14.174 học sinh",
+      "**1 bệnh viện** trên 3,5 ha, cao tối đa 10 tầng, và 4 trạm y tế",
+      "**Hồ trung tâm 39,5 ha**, cả khu có 45,1 ha mặt nước",
+      "**29,4 ha cây xanh** công cộng",
+      "**4 chợ** và 17,1 ha đất thương mại dịch vụ",
+      "**4 trung tâm văn hóa** và 6,9 ha đất thể thao"
+    ]
+  },
+  "matBang": {
+    "tieuDe": "Mặt bằng quy hoạch 1/500",
+    "intro": "Mở [bản đồ 3D](/3d/noxh-vinhomes-ba-diem.html) rồi bấm từng lô để xem loại nhà, diện tích đất, tầng cao, trường và chợ gần nhất.",
+    "image": {
+      "src": "https://khaibaodai.github.io/paceland-3d/noxh-vinhomes-ba-diem/quy-hoach.webp",
+      "w": 1698,
+      "h": 1374,
+      "alt": "Bản vẽ quy hoạch sử dụng đất tỷ lệ 1/500 Khu nhà ở xã hội xã Bà Điểm",
+      "note": "Bản vẽ kèm Quyết định 7336/QĐ-UBND ngày 14/10/2026 của UBND xã Bà Điểm. [Mở ảnh lớn](https://khaibaodai.github.io/paceland-3d/noxh-vinhomes-ba-diem/quy-hoach.webp)"
+    }
+  },
+  "loaiCan": [
+    {
+      "name": "Nhà ở xã hội để bán",
+      "dienTich": "26.004 căn",
+      "text": "14 lô, 26,4 ha đất. Sáu lô phía đông bắc cao tối đa 18 tầng, tám lô còn lại cao tối đa 30 tầng. Người mua phải đạt [điều kiện nhà ở xã hội](#dieu-kien). [Xem các lô này](/3d/noxh-vinhomes-ba-diem.html?lop=ban)"
+    },
+    {
+      "name": "Nhà ở xã hội cho thuê",
+      "dienTich": "3.960 căn",
+      "text": "3 lô, 3,8 ha đất, ở bờ đông hồ trung tâm, cao tối đa 30 tầng. [Xem các lô này](/3d/noxh-vinhomes-ba-diem.html?lop=thue)"
+    },
+    {
+      "name": "Căn hộ thương mại",
+      "dienTich": "7.656 căn",
+      "text": "4 lô, 7,5 ha đất, trên bán đảo giữa hồ, cao tối đa 30 tầng. Loại này không áp điều kiện mua nhà ở xã hội. [Xem các lô này](/3d/noxh-vinhomes-ba-diem.html?lop=tm)"
+    }
+  ],
+  "mucRieng": [
+    {
+      "id": "gia",
+      "title": "Giá NOXH Vinhomes Bà Điểm",
+      "nhan": "Chưa công bố",
+      "intro": "Đến 25/12/2026, chủ đầu tư chưa công bố giá bán và giá thuê. Mức khoảng 20 triệu đồng/m² trên báo là ước tính của chuyên gia từ chi phí xây dựng. Bảng dưới là giá của **các dự án khác**, để anh/chị hình dung mặt bằng chung.",
+      "bang": [
+        { "label": "Happy Home Phố Hiến, Hưng Yên", "value": "20,4 đến 28,7 triệu đồng/m²", "note": "Cũng của Vinhomes. Giá dự kiến, trung bình 24,4 triệu đồng/m²" },
+        { "label": "Lý Thường Kiệt, phường Diên Hồng, TP.HCM", "value": "Khoảng 23,2 triệu đồng/m²", "note": "Giá niêm yết, theo Dân trí tháng 10/2026" },
+        { "label": "Phường Long Trường, TP.HCM", "value": "24,48 triệu đồng/m²", "note": "Giá dự kiến, công bố tháng 10/2026" },
+        { "label": "HUD Thủ Đức, phường Hiệp Bình, TP.HCM", "value": "30,7 triệu đồng/m²", "note": "Giá dự kiến, công bố tháng 10/2026" }
+      ],
+      "note": "Theo Nghị định 100/2024/NĐ-CP, sau 30 ngày từ khi khởi công, chủ đầu tư phải công bố giá bán tạm tính và ngày dự kiến nhận hồ sơ. Dự án khởi công ngày 19/11/2026 nên thông tin này có thể ra bất cứ lúc nào."
+    },
+    {
+      "id": "dieu-kien",
+      "rongThe": 300,
+      "title": "Điều kiện mua và thuê",
+      "nhan": "Quy định đang áp dụng tại TP.HCM",
+      "intro": "Mức dưới đây là **thu nhập thực nhận bình quân tháng tối đa**, tính trong 12 tháng gần nhất. Áp dụng cho người thu nhập thấp ở đô thị, công nhân, người lao động, cán bộ, công chức, viên chức.",
+      "bang": [
+        { "label": "Độc thân", "value": "27,5 triệu đồng", "note": "Có từ 3 người phụ thuộc: 30 triệu đồng" },
+        { "label": "Độc thân nuôi con chưa thành niên", "value": "38,5 triệu đồng", "note": "Có từ 3 người phụ thuộc: 42 triệu đồng" },
+        { "label": "Vợ chồng, cộng thu nhập cả hai", "value": "55 triệu đồng", "note": "Có từ 3 người phụ thuộc: 60 triệu đồng" }
+      ],
+      "the": [
+        { "title": "Thuộc nhóm được mua", "text": "Người thu nhập thấp ở đô thị, công nhân, người lao động, cán bộ, công chức, viên chức, lực lượng vũ trang, người có công, hộ nghèo và cận nghèo. Từ 1/7/2026 có thêm người có từ 2 con đẻ trở lên." },
+        { "title": "Chưa có nhà ở TP.HCM", "text": "Xét theo địa giới TP.HCM trước sáp nhập, tính cả vợ hoặc chồng. Có nhà nhưng bình quân dưới 15 m² sàn mỗi người vẫn được xét." },
+        { "title": "Có nhà nhưng xa chỗ làm", "text": "Nhà ở phường cách nơi làm việc từ 14,5 km, hoặc ở xã từ 20 km, vẫn được xét nếu dự án gần nơi làm việc hơn nhà đang ở." },
+        { "title": "Chưa từng được hỗ trợ", "text": "Chưa mua, thuê mua nhà ở xã hội và chưa hưởng hỗ trợ nhà ở nào tại TP.HCM. Mỗi người chỉ mua được một căn." },
+        { "title": "Hộ khẩu", "text": "Không cần hộ khẩu TP.HCM. Người tỉnh khác vẫn mua được nếu đạt các điều kiện còn lại." },
+        { "title": "Người thuê", "text": "Các nhóm trên và học sinh, sinh viên được thuê mà không xét thu nhập hay nhà ở." }
+      ],
+      "note": "Có hợp đồng lao động thì nơi làm việc xác nhận thu nhập, không có thì Công an cấp xã xác nhận. Từ 1/7/2027, Luật Nhà ở 2026 (số 56/2026/QH16) thay luật hiện nay, nên điều kiện có thể khác nếu dự án nhận hồ sơ sau ngày đó."
+    },
+    {
+      "id": "ho-so",
+      "title": "Cách nộp hồ sơ mua",
+      "nhan": "Dự án chưa nhận hồ sơ",
+      "intro": "Người mua nộp hồ sơ cho chủ đầu tư. PaceLand không nhận hồ sơ và không giữ chỗ. **Đừng chuyển tiền giữ chỗ cho bất kỳ ai**: chỉ chủ đầu tư được ký hợp đồng đặt cọc, mua bán, và chỉ khi nhà đủ điều kiện bán.",
+      "the": [
+        { "title": "1. Chờ thông báo", "text": "Ngày nhận hồ sơ, số căn, diện tích và giá bán phải được công khai trước ít nhất 30 ngày." },
+        { "title": "2. Nộp hồ sơ", "text": "Nộp trực tiếp, trực tuyến, qua bưu điện hoặc qua nơi làm việc. Thời gian nhận ít nhất 30 ngày. Cùng một lúc chỉ được đăng ký một dự án." },
+        { "title": "3. Xét duyệt, bốc thăm", "text": "Hồ sơ đạt nhiều hơn số căn thì bốc thăm, có Sở Xây dựng, UBND xã và Công an xã giám sát. Người có công, thân nhân liệt sĩ, người khuyết tật và một số nhóm khác được ưu tiên." },
+        { "title": "4. Ký hợp đồng, trả tiền", "text": "Lần đầu trả tối đa 30% giá trị hợp đồng, gồm cả tiền cọc. Trước khi nhận nhà trả tối đa 70%, trước khi có sổ hồng tối đa 95%." }
+      ],
+      "diem": [
+        "Đơn đăng ký theo Mẫu số 01 của Nghị định 136/2026/NĐ-CP",
+        "Giấy xác nhận đối tượng và thu nhập",
+        "Giấy xác nhận điều kiện nhà ở",
+        "Bản sao chứng thực giấy đăng ký kết hôn, hoặc giấy xác nhận tình trạng hôn nhân",
+        "Bản sao căn cước của người đứng đơn và vợ hoặc chồng"
+      ],
+      "note": "Giấy xác nhận chỉ có giá trị 12 tháng, nên chưa cần xin khi dự án chưa báo ngày nhận hồ sơ."
+    }
+  ],
+  "diemNoiBat": {
+    "items": [
+      { "title": "Gần khu công nghiệp, xa trung tâm", "text": "Hợp với người làm ở phía tây và tây bắc thành phố. Người làm ở trung tâm hoặc khu Đông nên đi thử vào giờ cao điểm trước khi quyết định." },
+      { "title": "Vành đai 3 chạy qua khu", "text": "Đi lại thuận tiện hơn khi đường thông xe, nhưng các lô sát đường có thể ồn. Xem lô nào gần đường trên [bản đồ 3D](/3d/noxh-vinhomes-ba-diem.html)." },
+      { "title": "Mới khởi công", "text": "Phần nhà ở xã hội đặt mục tiêu xong năm 2028. Người cần nhà sớm nên xem thêm dự án đang nhận hồ sơ." },
+      { "title": "Hạn chế bán lại", "text": "Luật giới hạn người được mua lại nhà ở xã hội, nên dự án hợp để ở lâu dài hơn là đầu tư." }
+    ]
+  },
+  "phapLy": {
+    "items": [
+      "**Quyết định 3062/QĐ-UBND** ngày 12/6/2026 của UBND xã Bà Điểm: duyệt quy hoạch phân khu 1/2000",
+      "**Quyết định 6749/QĐ-UBND** ngày 12/10/2026 của UBND TP.HCM: chấp thuận chủ trương đầu tư, giao Công ty Cổ phần Delta làm chủ đầu tư",
+      "**Quyết định 7336/QĐ-UBND** ngày 14/10/2026 của UBND xã Bà Điểm: duyệt quy hoạch chi tiết 1/500",
+      "**Quyết định 7589/QĐ-UBND** ngày 14/11/2026 của UBND TP.HCM: cho chuyển mục đích sử dụng đất để làm dự án"
+    ],
+    "note": "PaceLand chưa thấy thông báo nhà ở đủ điều kiện bán. Ngày 25/12/2026, mục Dự án nhà ở xã hội trên trang Sở Xây dựng TP.HCM chưa có tin nào về dự án này."
+  },
+  "chuDauTu": {
+    "ten": "Công ty Cổ phần Delta",
+    "text": "Delta là công ty con của Vinhomes, thuộc Tập đoàn Vingroup. Happy Home là thương hiệu nhà ở xã hội của Vinhomes. Khi khởi công Bà Điểm, Vingroup cho biết có gần 11.000 căn nhà ở xã hội đang xây hoặc đang bán tại Hải Phòng, Thanh Hóa, Quảng Trị và Khánh Hòa."
+  },
+  "faq": [
+    {
+      "q": "NOXH Vinhomes Bà Điểm khi nào nhận hồ sơ?",
+      "a": "Chưa có ngày. Đến 25/12/2026, chủ đầu tư và Sở Xây dựng TP.HCM chưa công bố lịch nhận hồ sơ. Theo quy định, ngày nhận hồ sơ, số căn, diện tích và giá bán phải được công khai trước ít nhất 30 ngày."
+    },
+    {
+      "q": "Giá NOXH Vinhomes Bà Điểm bao nhiêu một m²?",
+      "a": "Chưa công bố. Mức khoảng 20 triệu đồng/m² trên báo là ước tính của chuyên gia từ chi phí xây dựng, không phải giá của chủ đầu tư. Để tham khảo, Happy Home Phố Hiến của Vinhomes ở Hưng Yên có giá dự kiến trung bình 24,4 triệu đồng/m²."
+    },
+    {
+      "q": "Thu nhập bao nhiêu thì được mua?",
+      "a": "Tại TP.HCM, thu nhập thực nhận bình quân tháng tối đa là 27,5 triệu đồng với người độc thân, 38,5 triệu đồng với người độc thân nuôi con chưa thành niên và 55 triệu đồng với hai vợ chồng cộng lại. Nhà có từ 3 người phụ thuộc thì mức tối đa lần lượt là 30, 42 và 60 triệu đồng."
+    },
+    {
+      "q": "Có nhà ở Bình Dương, Vũng Tàu hay tỉnh khác thì mua được không?",
+      "a": "Vẫn được xét nếu đạt các điều kiện còn lại. Điều kiện nhà ở xét theo địa giới TP.HCM trước sáp nhập, nên nhà ở Bình Dương cũ, Bà Rịa - Vũng Tàu cũ hay tỉnh khác không bị tính. Người mua cũng không cần hộ khẩu TP.HCM."
+    },
+    {
+      "q": "Nộp hồ sơ ở đâu, có cần qua môi giới không?",
+      "a": "Nộp cho chủ đầu tư, không cần qua môi giới. Có thể nộp trực tiếp, trực tuyến, qua bưu điện hoặc qua nơi làm việc. PaceLand chỉ cập nhật thông tin, không nhận hồ sơ và không giữ chỗ."
+    },
+    {
+      "q": "Mua rồi có được bán lại không?",
+      "a": "Trong 5 năm kể từ ngày trả đủ tiền, chỉ được bán lại cho chủ đầu tư hoặc người đủ điều kiện mua nhà ở xã hội. Từ 1/7/2027, theo Luật Nhà ở 2026, sau 5 năm cũng chỉ được bán cho người đủ điều kiện."
+    },
+    {
+      "q": "Có được vay ưu đãi không?",
+      "a": "Có. Ngân hàng Chính sách xã hội cho vay tối đa 80% giá trị hợp đồng mua nhà, lãi suất 5,4%/năm, thời hạn tối đa 25 năm. Người vay phải có hợp đồng mua bán với chủ đầu tư và có khả năng trả nợ."
+    },
+    {
+      "q": "Bao giờ bàn giao nhà?",
+      "a": "Chủ đầu tư chưa công bố. Sở Xây dựng TP.HCM đặt mục tiêu xong phần nhà ở xã hội trong năm 2028, còn cả dự án có hạn đến hết năm 2030."
+    },
+    {
+      "q": "Căn hộ rộng bao nhiêu?",
+      "a": "Chủ đầu tư chưa công bố diện tích căn. Theo tiêu chuẩn chung, căn hộ nhà ở xã hội có diện tích sử dụng từ 25 đến 70 m². Tối đa 10% số căn được làm lớn hơn, đến 77 m²."
+    },
+    {
+      "q": "Căn hộ thương mại trong khu có cần điều kiện nhà ở xã hội không?",
+      "a": "Không. 7.656 căn hộ thương mại bán theo quy định của nhà ở thương mại, không xét thu nhập hay tình trạng nhà ở của người mua."
+    }
+  ],
+  "keuGoi": {
+    "tieuDe": "Nhận tin khi NOXH Vinhomes Bà Điểm nhận hồ sơ",
+    "moTa": "Anh/chị để lại số, PaceLand gọi khi chủ đầu tư công bố giá và ngày nhận hồ sơ. Miễn phí.",
+    "nut": "Nhận tin mở bán",
+    "form": {
+      "nhuCau": ["Mua nhà ở xã hội", "Thuê nhà ở xã hội", "Mua căn hộ thương mại", "Hỏi điều kiện, hồ sơ"],
+      "camOn": "Đã nhận thông tin. PaceLand gọi anh/chị khi chủ đầu tư công bố giá và ngày nhận hồ sơ.",
+      "note": "Bằng việc gửi, anh/chị đồng ý để PaceLand liên hệ về dự án này. PaceLand chỉ báo tin, không nhận hồ sơ, không giữ chỗ."
+    }
+  },
+  "lienQuan": { "tieuDe": "Dự án Vinhomes khác", "ids": ["vinhomes-saigon-park", "vinhomes-grand-park", "vinhomes-green-paradise"] },
+  "nguon": [
+    { "ten": "Quyết định 7336/QĐ-UBND và bản vẽ", "url": "https://xabadiem.gov.vn/thong-bao/64438" },
+    { "ten": "Quyết định 3062/QĐ-UBND", "url": "https://xabadiem.gov.vn/thong-bao/62182" },
+    { "ten": "Vingroup", "url": "https://vingroup.net/tin-tuc-su-kien/bai-viet/10128/vingroup-khoi-cong-du-an-khu-nha-o-xa-hoi-ba-diem-tai-tay-bac-thanh-pho-ho-chi-minh" },
+    { "ten": "Báo Đầu tư (Quyết định 6749)", "url": "https://baodautu.vn/tphcm-chap-thuan-dau-tu-khu-nha-o-xa-hoi-hon-64000-ty-dong-tai-xa-ba-diem-d721973.html" },
+    { "ten": "CafeLand (Quyết định 7589, số căn)", "url": "https://cafeland.vn/tin-tuc/tphcm-chuyen-hon-19-trieu-met-vuong-dat-nong-nghiep-de-lam-khu-noxh-lon-nhat-156841.html" },
+    { "ten": "Tiền Phong", "url": "https://tienphong.vn/tphcm-duyet-du-an-nha-o-xa-hoi-lon-nhat-tu-truoc-den-nay-gan-192-ha-post1885159.tpo" },
+    { "ten": "CafeF (metro số 9)", "url": "https://cafef.vn/6-xa-o-tphcm-sap-len-phuong-don-tuyen-metro-hon-100000-ty-dong-di-qua-188261214065820288.chn" },
+    { "ten": "Lao Động (Vành đai 3)", "url": "https://news.laodong.vn/xa-hoi/vanh-dai-3-tphcm-lui-moc-thong-xe-toan-tuyen-den-cuoi-nam-2026-1696200.ldo" },
+    { "ten": "mức giá ước tính", "url": "https://doanhnghiepkinhtexanh.vn/gia-nha-o-xa-hoi-ba-diem-tphcm-du-kien-khoang-20-trieu-dongm-a56325.html" },
+    { "ten": "VietTimes (giá Happy Home Phố Hiến)", "url": "https://viettimes.vn/nha-o-xa-hoi-cua-vinhomes-tai-hung-yen-co-gia-hon-20-trieu-dongm2-post209493.html" },
+    { "ten": "Dân trí (giá các dự án tại TP.HCM)", "url": "https://dantri.com.vn/bat-dong-san/hai-du-an-nha-o-xa-hoi-tai-tphcm-sap-nhan-ho-so-gia-tu-2448-trieu-dongm2-20261003095847907.htm" },
+    { "ten": "Công văn 21022 của Sở Xây dựng TP.HCM về điều kiện, hồ sơ", "url": "https://soxaydung.hochiminhcity.gov.vn/Tin-tuc/Chi-tiet-bai-viet/tin/0d45ff34-7a59-4154-ae23-061c9f2a9392" },
+    { "ten": "Báo Xây dựng (thu nhập tại TP.HCM)", "url": "https://batdongsan.baoxaydung.vn/tphcm-noi-dieu-kien-thu-nhap-uu-tien-can-ho-lon-hon-cho-ho-gia-dinh-mua-nha-o-xa-hoi-192261222205633316.htm" },
+    { "ten": "Nghị định 100/2024 hợp nhất", "url": "https://moc.gov.vn/Images/FileVanBan/BXD_24-VBHN-BXD_18052026.pdf" },
+    { "ten": "Luật Nhà ở 2023", "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2024/01/luat27.pdf" },
+    { "ten": "LuatVietnam (Luật Nhà ở 2026)", "url": "https://luatvietnam.vn/linh-vuc-khac/diem-moi-cua-luat-nha-o-2026-so-56-2026-qh16-883-116849-article.html" },
+    { "ten": "đường và sông © OpenStreetMap" }
+  ]
+}

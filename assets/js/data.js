@@ -89,7 +89,8 @@ const FILTERS = {
     "Siêu sang",
     "Hạng sang",
     "Cao cấp",
-    "Nghỉ dưỡng"
+    "Nghỉ dưỡng",
+    "Nhà ở xã hội"
   ],
   "type": [
     "Mọi loại hình",
@@ -1023,6 +1024,38 @@ const PROJECTS = [
       "Quy hoạch 135.000 cư dân",
       "Đón Vành đai 3 & cao tốc Mộc Bài",
       "Chuẩn vận hành Vinhomes"
+    ]
+  },
+  {
+    "id": "noxh-vinhomes-ba-diem",
+    "name": "NOXH Vinhomes Bà Điểm",
+    "developer": "Công ty Cổ phần Delta (Vinhomes)",
+    "location": "Xã Bà Điểm (Hóc Môn cũ), TP.HCM",
+    "area": "Vùng ven & nghỉ dưỡng",
+    "segment": "Nhà ở xã hội",
+    "type": "Căn hộ",
+    "status": "Chưa mở bán",
+    "offmarket": false,
+    "badge": "Nhà ở xã hội",
+    "priceText": "Chưa công bố giá",
+    "priceValue": 0,
+    "beds": "Căn để bán, cho thuê, thương mại",
+    "size": "191,6 ha",
+    "handover": "Chưa công bố",
+    "cover": "https://khaibaodai.github.io/paceland-3d/noxh-vinhomes-ba-diem/noxh-vinhomes-ba-diem.jpg",
+    "gallery": [
+      "https://khaibaodai.github.io/paceland-3d/noxh-vinhomes-ba-diem/noxh-vinhomes-ba-diem.jpg"
+    ],
+    "short": "Khu nhà ở xã hội 191,6 ha ở xã Bà Điểm, TP.HCM, 37.620 căn theo quy hoạch 1/500. Khởi công 19/11/2026, chưa mở bán, chưa có giá và ngày nhận hồ sơ.",
+    "description": [
+      "NOXH Vinhomes Bà Điểm là tên thị trường hay gọi của Khu nhà ở xã hội xã Bà Điểm, rộng 191,6 ha tại số 110 đường Đặng Công Bỉnh, ấp 6, xã Bà Điểm (Hóc Môn cũ), TP.HCM. Chủ đầu tư là Công ty Cổ phần Delta, công ty con của Vinhomes. Theo quy hoạch 1/500, khu có 21 lô nhà ở với 37.620 căn: 26.004 căn nhà ở xã hội để bán, 3.960 căn nhà ở xã hội cho thuê và 7.656 căn hộ thương mại.",
+      "Đến 25/12/2026, dự án chưa mở bán. Chủ đầu tư chưa công bố giá bán, giá thuê, diện tích căn và ngày nhận hồ sơ. PaceLand tổng hợp thông tin từ văn bản nhà nước và báo chí, không nhận hồ sơ và không giữ chỗ dự án này. Người mua, người thuê nộp hồ sơ cho chủ đầu tư."
+    ],
+    "amenities": [
+      "13 trường học theo quy hoạch",
+      "1 bệnh viện và 4 trạm y tế",
+      "Hồ trung tâm 39,5 ha",
+      "29,4 ha cây xanh công cộng"
     ]
   }
 ];

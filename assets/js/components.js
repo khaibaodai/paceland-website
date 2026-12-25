@@ -49,6 +49,10 @@ function unsplashImg(id, w, alt, cls) {
     ' onerror="this.onerror=null;this.src=\'' + fb + '\'">';
 }
 
+/* Nhà ở xã hội: PaceLand chỉ cập nhật thông tin, không phân phối. Trang dự án không mời "nhận giỏ hàng",
+   và dự án không nằm trong SaleHub hay số dự án đang phân phối. */
+function laDuAnThongTin(p) { return !!p && p.segment === "Nhà ở xã hội"; }
+
 function statusPill(p) {
   if (p.status === "Giao dịch kín") return '<span class="pill pill--red">' + ICONS.lock + ' Giao dịch kín</span>';
   if (p.status === "Sắp ra mắt") return '<span class="pill pill--gold">Sắp ra mắt</span>';
@@ -468,6 +472,6 @@ function mountChat() {
 
 if (typeof window !== "undefined") {
   window.ICONS = ICONS; window.unsplashImg = unsplashImg; window.resolveImg = resolveImg;
-  window.renderProjectCard = renderProjectCard; window.renderPostCard = renderPostCard; window.renderPartnerCard = renderPartnerCard;
+  window.laDuAnThongTin = laDuAnThongTin; window.renderProjectCard = renderProjectCard; window.renderPostCard = renderPostCard; window.renderPartnerCard = renderPartnerCard;
   window.mountChrome = mountChrome;
 }

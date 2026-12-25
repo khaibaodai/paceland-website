@@ -5,7 +5,7 @@
   "use strict";
 
   var PW_KEY = "pl_admin_pw", DEFAULT_PW = "paceland2026", STORE = "pl_cms";
-  var STATUS = ["Giao dịch kín", "Đang mở bán", "Sắp ra mắt"];
+  var STATUS = ["Giao dịch kín", "Đang mở bán", "Sắp ra mắt", "Chưa mở bán"];
   var PARTNER_LEVELS = ["Cộng tác viên", "Chuyên viên tư vấn", "Trưởng nhóm kinh doanh", "Đối tác đại lý", "Đối tác cổ phần", "Ban lãnh đạo"];
   var PARTNER_STATUSES = ["active", "inactive"];
   var PARTNER_STATUS_LABEL = { active: "Đang hợp tác", inactive: "Đã ngừng hợp tác" };

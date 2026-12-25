@@ -236,7 +236,7 @@
 (function () {
   var g = document.getElementById("salehubGrid");
   if (g && window.PROJECTS && window.renderProjectCard) {
-    g.innerHTML = window.PROJECTS.map(window.renderProjectCard).join("");
+    g.innerHTML = window.PROJECTS.filter(function (p) { return !(window.laDuAnThongTin && window.laDuAnThongTin(p)); }).map(window.renderProjectCard).join("");
   }
   if (typeof window.__plScanReveal === "function") window.__plScanReveal();
 })();

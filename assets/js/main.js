@@ -513,10 +513,12 @@
         if (err) err.hidden = true;
         var reset = function () { if (btn) { btn.disabled = false; btn.innerHTML = btn.getAttribute("data-label") || "Gửi"; } };
         var goTy = thankYouUrl(form);
+        var taiCho = form.getAttribute("data-thankyou") === "off"; /* cảm ơn ngay tại form: gửi được mới tính là một khách */
         var done = function (sent) {
           reset();
           if (sent) {
             if (goTy) { rememberLead(payload); location.replace(goTy); return; } /* replace: bấm Back không quay lại form vừa gửi */
+            if (taiCho && !kind) trackLead({ source: payload.source });
             if (ok) { ok.classList.add("show"); ok.scrollIntoView({ behavior: "smooth", block: "center" }); }
             form.reset();
             return;
@@ -536,7 +538,7 @@
         var payload = { source: form.getAttribute("data-lead-source") || "form" };
         new FormData(form).forEach(function (v, k) { if (k !== "website" && v) payload[k] = v; });
         var kind = form.getAttribute("data-lead-kind") || "";
-        var sendOpts = { deferTrack: !!goTy };
+        var sendOpts = { deferTrack: !!goTy || taiCho };
         if (kind) sendOpts.kind = kind;
         try { submitLead(payload, sendOpts).then(done, function () { done(false); }); }
         catch (x) { done(false); }

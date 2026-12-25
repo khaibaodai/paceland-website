@@ -37,6 +37,7 @@ const renderProjectCard = W.renderProjectCard;
 const renderPostCard = W.renderPostCard;
 const renderPartnerCard = W.renderPartnerCard;
 const resolveImg = W.resolveImg;
+const laDuAnThongTin = W.laDuAnThongTin;   // nhà ở xã hội: chỉ đưa thông tin, không phân phối
 
 /* ---------- Phiên bản asset = băm nội dung (8 ký tự md5) ----------
    Đổi nội dung file là đổi ?v= trên MỌI trang (bước cuối của script) — không còn phải tăng tay,
@@ -210,14 +211,15 @@ const breadcrumbLd = (items) => ({
   itemListElement: items.map((it, i) => ({ "@type": "ListItem", position: i + 1, name: stripTags(it.label), ...(it.href ? { item: SITE_URL + it.href } : {}) })),
 });
 
-const ctaBand = (msg) => `
+/* o (tùy chọn): moTa, nut, url thay cho câu mời và nút mặc định */
+const ctaBand = (msg, o = {}) => `
 <section class="section section--paper" style="padding-block:clamp(40px,6vw,72px)">
   <div class="container">
     <div class="cta-band"><div class="inner">
       <div><span class="eyebrow gold">PaceLand đồng hành</span><h2 class="mt-1">${msg}</h2>
-      <p>Tư vấn miễn phí, bảo mật, dựa trên dữ liệu — không áp lực.</p></div>
+      <p>${o.moTa ? esc(o.moTa) : "Tư vấn miễn phí, bảo mật, dựa trên dữ liệu — không áp lực."}</p></div>
       <div class="flex" style="flex-direction:column;gap:.8rem">
-        <a class="btn btn--light btn--lg" href="/lien-he.html">Nhận tư vấn riêng <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+        <a class="btn btn--light btn--lg" href="${esc(o.url || "/lien-he.html")}">${esc(o.nut || "Nhận tư vấn riêng")} <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
         <a class="btn btn--gold btn--lg" href="tel:${SITE.hotlineRaw}">Gọi ${SITE.hotline}</a>
       </div>
     </div></div>
@@ -292,34 +294,78 @@ function loadDetail(id) {
   if (!fs.existsSync(f)) return null;
   try { return JSON.parse(fs.readFileSync(f, "utf8")); } catch { return null; }
 }
+/* Ảnh trong trang dự án: đường dẫn trong repo thêm "/", link https giữ nguyên (ảnh đặt ở repo paceland-3d) */
+const srcGoc = (s) => (/^https:\/\//.test(String(s)) ? "" : "/") + esc(s);
 /* **đậm** và [chữ](link). Chỉ nhận link nội bộ (/ hoặc #) và https:// để
-   không cho javascript: lọt qua; chuỗi đã escape trước nên href an toàn. */
+   không cho javascript: lọt qua; chuỗi đã escape trước nên href an toàn. Link ngoài mở tab mới. */
 const mdB = (s) => esc(s)
   .replace(/\*\*([^*]+)\*\*/g, "<b>$1</b>")
   .replace(/\[([^\]]+)\]\(((?:\/|#|https:\/\/)[^\s)]*)\)/g, (m, text, href) =>
-    `<a href="${href}" style="color:var(--red);font-weight:600">${text}</a>`);
-const dSec = (title, cap) => `<h2 class="mt-4" style="font-size:1.35rem">${esc(title)}${cap ? ` <span class="pill" style="margin-left:.5rem;vertical-align:middle;font-size:.68rem">${esc(cap)}</span>` : ""}</h2>`;
+    `<a href="${href}" style="color:var(--red);font-weight:600"${href.startsWith("https:") ? ' target="_blank" rel="noopener"' : ""}>${text}</a>`);
+const dSec = (title, cap, id) => `<h2${id ? ` id="${esc(id)}"` : ""} class="mt-4" style="font-size:1.35rem${id ? ";scroll-margin-top:calc(var(--header-h) + 16px)" : ""}">${esc(title)}${cap ? ` <span class="pill" style="margin-left:.5rem;vertical-align:middle;font-size:.68rem">${esc(cap)}</span>` : ""}</h2>`;
 const dIntro = (s) => s ? `<p class="mt-2" style="max-width:78ch;line-height:1.8;color:var(--ink-soft)">${mdB(s)}</p>` : "";
-const dNote = (s) => s ? `<p class="mt-2" style="font-size:.88rem;color:var(--muted);max-width:78ch">${mdB(s)}</p>` : "";
-const dImg = (src, alt) => src ? `<figure class="mt-3" style="border-radius:12px;overflow:hidden;border:1px solid var(--line-soft)"><img src="/${esc(src)}" alt="${esc(alt)}" loading="lazy" style="width:100%"></figure>` : "";
+const dNote = (s, mau = "var(--muted)") => s ? `<p class="mt-2" style="font-size:.88rem;color:${mau};max-width:78ch">${mdB(s)}</p>` : "";
+/* Ảnh: chuỗi đường dẫn, hoặc {src, w, h, alt, note, srcNho, wNho, hNho}; srcNho là bản khổ đứng cho màn hình hẹp, note là chú thích dưới ảnh */
+const dImg = (anh, alt) => {
+  const o = typeof anh === "string" ? { src: anh } : anh;
+  if (!o || !o.src) return "";
+  const co = (w, h) => (w && h ? ` width="${+w}" height="${+h}"` : "");
+  const img = `<img src="${srcGoc(o.src)}"${co(o.w, o.h)} alt="${esc(o.alt || alt)}" loading="lazy" style="width:100%">`;
+  return `<figure class="mt-3" style="border-radius:12px;overflow:hidden;border:1px solid var(--line-soft)">` +
+    (o.srcNho ? `<picture><source media="(max-width:640px)" srcset="${srcGoc(o.srcNho)}"${co(o.wNho, o.hNho)}>${img}</picture>` : img) +
+    (o.note ? `<figcaption style="padding:.65rem 1rem;font-size:.82rem;line-height:1.6;color:var(--muted);background:var(--white);border-top:1px solid var(--line-soft)">${mdB(o.note)}</figcaption>` : "") + `</figure>`;
+};
 /* Bảng label/value(/note) — dùng cho thông số, khoảng cách, mốc tiến độ, chính sách */
-function dTable(rows) {
+function dTable(rows, mau = "var(--muted)") {
   if (!(rows || []).length) return "";
   return `<div class="mt-3" style="border:1px solid var(--line);border-radius:10px;overflow:hidden">${rows.map((r, i) =>
     `<div style="display:flex;gap:1rem;flex-wrap:wrap;justify-content:space-between;padding:.7rem 1rem;background:${i % 2 ? "var(--paper)" : "var(--white)"}">` +
     `<div style="font-weight:600;font-family:var(--head);font-size:.92rem">${esc(r.label || "")}</div>` +
-    `<div style="text-align:right;font-size:.92rem">${mdB(r.value || "")}${r.note ? `<div style="font-size:.78rem;color:var(--muted)">${esc(r.note)}</div>` : ""}</div></div>`
+    `<div style="margin-left:auto;text-align:right;font-size:.92rem">${mdB(r.value || "")}${r.note ? `<div style="font-size:.78rem;color:${mau}">${esc(r.note)}</div>` : ""}</div></div>`
   ).join("")}</div>`;
 }
-const dCards = (items) => `<div class="mt-3" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:.8rem">${(items || []).map((it) =>
+const dCards = (items, rong = 260) => `<div class="mt-3" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(${+rong}px,1fr));gap:.8rem">${(items || []).map((it) =>
   `<div style="background:var(--white);border:1px solid var(--line-soft);border-radius:12px;padding:1rem 1.1rem"><b style="font-family:var(--head)">${esc(it.title || "")}</b><p style="margin-top:.4rem;font-size:.9rem;line-height:1.7;color:var(--ink-soft)">${mdB(it.text || "")}</p></div>`).join("")}</div>`;
 const dGems = (items) => `<ul class="mt-3" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:.55rem 1.4rem;list-style:none">${(items || []).map((a) => `<li style="display:flex;gap:.55rem;align-items:baseline"><span class="gem gem--sm" style="flex:none"></span><span>${mdB(String(a))}</span></li>`).join("")}</ul>`;
 
+/* Hàng nút nhảy tới từng mục (detail.mucLuc: [{ten, id}]) */
+const dMucLuc = (ds) => (ds || []).length ? `<nav class="chip-row mt-3" aria-label="Các mục trong trang">${ds.map((m) =>
+  `<a class="chip" href="#${esc(m.id)}" style="font-size:.86rem;padding:.72rem 1.1rem">${esc(m.ten)}</a>`).join("")}</nav>` : "";
+
+/* Form nhận tin ngay trên trang dự án (detail.keuGoi.form), thay cho khối kêu gọi. initForms() trong main.js gửi đi như mọi form.
+   data-thankyou="off": trang cảm ơn chung nói về giỏ hàng, giá theo căn, không hợp dự án chưa mở bán. */
+const formNhanTin = (p, k) => `
+<section class="section section--tight section--paper" id="nhan-tin" style="scroll-margin-top:var(--header-h)">
+  <div class="container">
+    <div style="max-width:640px;margin-inline:auto;background:var(--white);border:1px solid var(--line-soft);border-radius:14px;padding:clamp(1.4rem,3vw,2.2rem)">
+      <h2 style="font-size:clamp(1.3rem,2.6vw,1.8rem);line-height:1.25;text-wrap:balance">${esc(k.tieuDe)}</h2>
+      <p class="mt-2" style="color:var(--ink-soft);font-size:.95rem">${esc(k.moTa)}</p>
+      <form data-pace-form data-thankyou="off" data-lead-source="ho-so-${esc(p.id)}" class="mt-3">
+        <input type="hidden" name="du_an" value="${esc(p.name)}">
+        <div class="field-row two">
+          <div class="form-field"><label for="nt-ten">Họ và tên</label><input id="nt-ten" name="name" autocomplete="name" maxlength="80" required></div>
+          <div class="form-field"><label for="nt-so">Số điện thoại</label><input id="nt-so" name="phone" type="tel" inputmode="tel" autocomplete="tel" maxlength="20" pattern="[ ]*([+]?84|0)([ .\\-]?[0-9]){9,10}[ ]*" title="Số điện thoại 10 số, ví dụ ${esc(SITE.hotline)}" required></div>
+        </div>
+        <div class="field-row" style="margin-top:.9rem">
+          <div class="form-field"><label for="nt-nhu">Nhu cầu</label>
+            <div class="select-wrap"><select id="nt-nhu" name="nhu_cau" style="-webkit-appearance:none;appearance:none;width:100%;height:50px;border:1px solid var(--line);border-radius:6px;padding:0 1rem;background:var(--white)">${(k.form.nhuCau || []).map((x) => `<option>${esc(x)}</option>`).join("")}</select></div>
+          </div>
+        </div>
+        <button class="btn btn--block mt-2" type="submit">${esc(k.nut || "Nhận tin")} <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></button>
+        <div class="form-success mt-2" role="status">${esc(k.form.camOn)}</div>
+        <p class="mt-2" style="font-size:.86rem;line-height:1.7;color:var(--ink-soft)">${esc(k.form.note)} Cần hỏi ngay, anh/chị gọi <a href="tel:${esc(SITE.hotlineRaw)}" style="font-weight:700;white-space:nowrap">${esc(SITE.hotline)}</a> hoặc <a href="${esc(SITE.zalo)}" target="_blank" rel="noopener" style="font-weight:700;white-space:nowrap">nhắn Zalo</a>.</p>
+      </form>
+    </div>
+  </div>
+</section>`;
+
 function renderProjectDetail(p, d) {
   let h = "";
+  const ten = d.tenHien || p.name;   // tenHien: tên ở tiêu đề, dùng khi cần dấu cách không ngắt dòng
+  const neo = (id) => ((d.mucLuc || []).some((m) => m.id === id) ? id : "");   // chỉ đặt id khi mục lục có trỏ tới
   const tq = d.tongQuan || {};
   if ((tq.thongSo || []).length || tq.intro) {
-    h += dSec("Thông số " + p.name, d.capNhat ? "Cập nhật " + d.capNhat.split("-").reverse().join("/") : "");
+    h += dSec("Thông số " + ten, d.capNhat ? "Cập nhật " + d.capNhat.split("-").reverse().join("/") : "");
     h += dIntro(tq.intro);
     if ((tq.chiSo || []).length) h += `<div class="grid mt-3" style="grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:10px;overflow:hidden">${tq.chiSo.map((c) => `<div style="background:var(--white);padding:1rem 1.15rem"><div style="font-size:.72rem;color:var(--muted)">${esc(c.label)}</div><div style="font-family:var(--head);font-weight:800;font-size:1.15rem;margin-top:2px">${esc(c.value)}</div>${c.note ? `<div style="font-size:.74rem;color:var(--muted);margin-top:2px">${esc(c.note)}</div>` : ""}</div>`).join("")}</div>`;
     h += dTable(tq.thongSo);
@@ -343,15 +389,16 @@ function renderProjectDetail(p, d) {
   }
   const vt = d.viTri;
   if (vt && (vt.intro || (vt.khoangCach || []).length)) {
-    h += dSec("Vị trí & kết nối");
+    h += dSec("Vị trí & kết nối", "", neo("vi-tri"));
     h += dIntro(vt.intro);
     h += dImg(vt.image, `Bản đồ vị trí ${p.name}`);
     h += dTable(vt.khoangCach);
+    h += dNote(vt.note);
     if ((vt.diem || []).length) h += dCards(vt.diem);
   }
   const ti = d.tienIch;
   if (ti && (ti.items || []).length) {
-    h += dSec("Tiện ích theo công bố của chủ đầu tư");
+    h += dSec(ti.tieuDe || "Tiện ích theo công bố của chủ đầu tư");
     h += dIntro(ti.intro);
     h += dGems(ti.items);
   }
@@ -364,7 +411,7 @@ function renderProjectDetail(p, d) {
   }
   const mbg = d.matBang;
   if (mbg && (mbg.intro || mbg.image)) {
-    h += dSec("Mặt bằng dự án");
+    h += dSec(mbg.tieuDe || "Mặt bằng dự án");
     h += dIntro(mbg.intro);
     h += dImg(mbg.image, `Mặt bằng ${p.name}`);
     if ((mbg.diem || []).length) h += dGems(mbg.diem);
@@ -372,6 +419,15 @@ function renderProjectDetail(p, d) {
   if ((d.loaiCan || []).length) {
     h += dSec("Các loại căn");
     h += `<div class="mt-3" style="display:grid;gap:.8rem">${d.loaiCan.map((l) => `<div style="background:var(--white);border:1px solid var(--line-soft);border-radius:12px;padding:1rem 1.15rem"><div style="display:flex;gap:.6rem;align-items:center;flex-wrap:wrap"><b style="font-family:var(--head)">${esc(l.name || "")}</b>${l.dienTich ? `<span class="pill">${esc(l.dienTich)}</span>` : ""}</div>${l.text ? `<p style="margin-top:.45rem;font-size:.92rem;line-height:1.7;color:var(--ink-soft)">${mdB(l.text)}</p>` : ""}</div>`).join("")}</div>`;
+  }
+  /* Mục riêng của từng dự án (giá, điều kiện mua, cách nộp hồ sơ…). id để đặt link nhảy: [giá](#gia) */
+  for (const m of d.mucRieng || []) {
+    h += dSec(m.title, m.nhan, m.id);
+    h += dIntro(m.intro);
+    h += dTable(m.bang, "var(--ink-soft)");
+    if ((m.the || []).length) h += dCards(m.the, m.rongThe);   // rongThe: bề rộng tối thiểu của thẻ (px), 300 thì máy tính xếp 3 cột
+    if ((m.diem || []).length) h += dGems(m.diem);
+    h += dNote(m.note, "var(--ink-soft)");
   }
   if (d.diemNoiBat && (d.diemNoiBat.items || []).length) {
     h += dSec("Điểm đáng cân nhắc");
@@ -398,8 +454,12 @@ function renderProjectDetail(p, d) {
     if ((cdt.daBanGiao || []).length) h += `<div class="mt-2" style="display:flex;gap:.45rem;flex-wrap:wrap">${cdt.daBanGiao.map((x) => `<span class="pill">Đã bàn giao: ${esc(x)}</span>`).join("")}</div>`;
   }
   if ((d.faq || []).length) {
-    h += dSec("Hỏi nhanh về " + p.name);
+    h += dSec("Hỏi nhanh về " + ten, "", neo("hoi-nhanh"));
     h += `<div class="mt-3" style="display:grid;gap:.6rem;max-width:82ch">${d.faq.map((f) => `<details style="background:var(--white);border:1px solid var(--line-soft);border-radius:12px;padding:.85rem 1.1rem"><summary style="font-family:var(--head);font-weight:700;cursor:pointer">${esc(f.q)}</summary><p style="margin-top:.55rem;line-height:1.75;color:var(--ink-soft);font-size:.94rem">${mdB(f.a)}</p></details>`).join("")}</div>`;
+  }
+  if ((d.nguon || []).length) {
+    h += `<p class="mt-3" style="font-size:.88rem;line-height:1.8;color:var(--ink-soft);max-width:90ch">Nguồn: ${d.nguon.map((n) => (/^https:\/\//.test(n.url || "")
+      ? `<a href="${esc(n.url)}" target="_blank" rel="noopener" style="text-decoration:underline;text-underline-offset:3px">${esc(n.ten)}</a>` : esc(n.ten))).join("; ")}.</p>`;
   }
   return h;
 }
@@ -410,9 +470,12 @@ for (const p of PROJECTS) {
   const canonical = SITE_URL + url;
   const cover = absUrl(resolveImg(p.cover, 1400));
   const crumbs = [{ label: "Trang chủ", href: "/index.html" }, { label: "Dự án", href: "/du-an.html" }, { label: p.name }];
-  const related = PROJECTS.filter((x) => x.id !== p.id && x.area === p.area).slice(0, 3);
-  const relatedFinal = related.length ? related : PROJECTS.filter((x) => x.id !== p.id).slice(0, 3);
   const detail = loadDetail(p.id);
+  const thongTin = laDuAnThongTin(p);
+  const lienQuan = (detail && detail.lienQuan) || {};   // {tieuDe, ids}: chọn tay dự án ở cuối trang
+  const chonTay = (lienQuan.ids || []).map((id) => PROJECTS.find((x) => x.id === id)).filter(Boolean);
+  const related = chonTay.length ? chonTay : PROJECTS.filter((x) => x.id !== p.id && x.area === p.area).slice(0, 3);
+  const relatedFinal = related.length ? related : PROJECTS.filter((x) => x.id !== p.id).slice(0, 3);
   const detailHtml = detail ? renderProjectDetail(p, detail) : "";
   /* Nút "Xem bản đồ 3D" ở đầu trang: bật khi <id>.json có banDo3D.url (chỉ nhận đường dẫn nội bộ /…).
      Bản 3D nặng nằm ở repo paceland-3d (GitHub Pages); trang /3d/<slug>.html trên site chỉ nhúng lại. */
@@ -436,9 +499,28 @@ for (const p of PROJECTS) {
       : {}),
   };
 
+  /* Dự án chỉ đưa thông tin: mô tả là một địa điểm, không phải món hàng PaceLand bán (Product có seller) */
+  const dd = (detail && detail.diaDiem) || {};
+  const placeLd = {
+    "@context": "https://schema.org",
+    "@type": "ApartmentComplex",
+    name: dd.ten || p.name,
+    ...((dd.tenKhac || []).length ? { alternateName: dd.tenKhac } : {}),
+    description: stripTags(p.short),
+    image: cover,
+    url: canonical,
+    ...(map3d ? { hasMap: SITE_URL + map3d.url } : {}),
+    ...(dd.soCan ? { numberOfAccommodationUnits: { "@type": "QuantitativeValue", value: dd.soCan } } : {}),
+    ...(dd.lat && dd.lon ? { geo: { "@type": "GeoCoordinates", latitude: dd.lat, longitude: dd.lon } } : {}),
+    address: { "@type": "PostalAddress", ...(dd.duong ? { streetAddress: dd.duong } : {}), addressLocality: "TP. Hồ Chí Minh", addressCountry: "VN" },
+  };
+  const seo = (detail && detail.seo) || {};
+  const keuGoi = (detail && detail.keuGoi) || (thongTin ? { tieuDe: `Theo dõi thông tin ${p.name}`, moTa: "PaceLand cập nhật khi chủ đầu tư công bố thông tin mới." } : null);
+  const coForm = !!(keuGoi && keuGoi.form);
+
   const specs = [
     ["Vị trí", p.location], ["Chủ đầu tư", p.developer], ["Loại hình", p.type + " · " + p.segment],
-    ["Giá", p.priceText], ["Diện tích", p.size], ["Phòng ngủ", p.beds], ["Bàn giao", p.handover], ["Trạng thái", p.status],
+    ["Giá", p.priceText], ["Diện tích", p.size], [thongTin ? "Sản phẩm" : "Phòng ngủ", p.beds], ["Bàn giao", p.handover], ["Trạng thái", p.status],
   ];
 
   const bodyMain = `
@@ -446,11 +528,11 @@ for (const p of PROJECTS) {
   <div class="container">
     ${breadcrumbNav(crumbs)}
     <span class="eyebrow">${esc(p.status)}${p.badge ? " · " + esc(p.badge) : ""}</span>
-    <h1 class="mt-1" style="font-size:clamp(2rem,4.5vw,3.2rem);line-height:1.1">${esc(p.name)}</h1>
+    <h1 class="mt-1" style="font-size:clamp(2rem,4.5vw,3.2rem);line-height:1.1">${esc((detail && detail.tenHien) || p.name)}</h1>
     <p class="lead mt-2" style="max-width:64ch">${esc(p.short)}</p>
-    ${map3d ? `<div class="mt-3"><a class="btn" href="${esc(map3d.url)}">${esc(map3d.label || "Xem bản đồ 3D")} <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a></div>` : ""}
-    <figure class="mt-3" style="border-radius:12px;overflow:hidden;box-shadow:var(--shadow)"><img src="/${esc(resolveImg(p.cover, 1600))}" alt="${esc(p.name)}" style="width:100%"></figure>
-
+    ${map3d ? `<div class="mt-3"${coForm ? ' style="display:flex;flex-wrap:wrap;gap:.7rem"' : ""}><a class="btn" href="${esc(map3d.url)}">${esc(map3d.label || "Xem bản đồ 3D")} <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>${coForm ? ` <a class="btn btn--ghost" href="#nhan-tin">${esc(keuGoi.nut || "Nhận tin")}</a>` : ""}</div>` : ""}
+    <figure class="mt-3" style="border-radius:12px;overflow:hidden;box-shadow:var(--shadow)"><img src="${srcGoc(resolveImg(p.cover, 1600))}" alt="${esc(seo.anhAlt || p.name)}" style="width:100%"></figure>
+${detail && detail.mucLuc ? "    " + dMucLuc(detail.mucLuc) + "\n" : ""}
     <div class="grid mt-4" style="grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:10px;overflow:hidden">
       ${specs.map(([l, v]) => `<div style="background:var(--paper);padding:1rem 1.15rem"><div style="font-size:.72rem;color:var(--muted)">${esc(l)}</div><div style="font-family:var(--head);font-weight:700;margin-top:2px">${esc(v)}</div></div>`).join("")}
     </div>
@@ -468,26 +550,28 @@ for (const p of PROJECTS) {
     <div class="zone-grid mt-2">${p.zones.map((z) => zoneCard(z, p.name, p.id)).join("")}</div>
     ${p.zonesNote ? `<p class="zone-note">${esc(p.zonesNote)}</p>` : ""}` : ""}
 
-    ${(p.gallery || []).length > 1 ? `<div class="grid cols-3 mt-4">${p.gallery.slice(0, 3).map((g) => `<img src="/${esc(resolveImg(g, 900))}" alt="${esc(p.name)}" loading="lazy" style="border-radius:10px;aspect-ratio:4/3;object-fit:cover;width:100%">`).join("")}</div>` : ""}
+    ${(p.gallery || []).length > 1 ? `<div class="grid cols-3 mt-4">${p.gallery.slice(0, 3).map((g) => `<img src="${srcGoc(resolveImg(g, 900))}" alt="${esc(p.name)}" loading="lazy" style="border-radius:10px;aspect-ratio:4/3;object-fit:cover;width:100%">`).join("")}</div>` : ""}
     ${detailHtml}
   </div>
 </article>
-${ctaBand(`Quan tâm ${esc(p.name)}? Nhận giỏ hàng & chính sách hôm nay`)}
+${coForm ? formNhanTin(p, keuGoi) : keuGoi ? ctaBand(esc(keuGoi.tieuDe), keuGoi) : ctaBand(`Quan tâm ${esc(p.name)}? Nhận giỏ hàng & chính sách hôm nay`)}
 <section class="section section--tight section--paper">
   <div class="container">
-    <div class="facet-rule" style="margin-bottom:clamp(20px,3vw,32px)">Dự án cùng khu vực</div>
+    <div class="facet-rule" style="margin-bottom:clamp(20px,3vw,32px)">${esc(lienQuan.tieuDe || "Dự án cùng khu vực")}</div>
     <div class="card-grid">${absolutize(relatedFinal.map(renderProjectCard).join(""))}</div>
   </div>
 </section>`;
 
   const html = pageShell({
-    title: `${p.name} — ${p.location} | ${p.priceText} | PaceLand`,
-    desc: stripTags(p.short) + ` ${p.type} ${p.segment.toLowerCase()}, ${p.size}, ${p.beds}, bàn giao ${p.handover}. Giá ${p.priceText.toLowerCase()}.`,
+    title: seo.title || `${p.name} — ${p.location} | ${p.priceText} | PaceLand`,
+    desc: seo.desc || stripTags(p.short) + ` ${p.type} ${p.segment.toLowerCase()}, ${p.size}, ${p.beds}, bàn giao ${p.handover}. Giá ${p.priceText.toLowerCase()}.`,
     canonical,
     ogImage: cover,
     ogType: "website",
-    ldTags: [ldTag("pl-ld-org", ORG_LD), ldTag("pl-ld-product", productLd), ldTag("pl-ld-breadcrumb", breadcrumbLd(crumbs)), ...(faqLd ? [ldTag("pl-ld-faq", faqLd)] : [])],
+    ldTags: [ldTag("pl-ld-org", ORG_LD), thongTin ? ldTag("pl-ld-place", placeLd) : ldTag("pl-ld-product", productLd), ldTag("pl-ld-breadcrumb", breadcrumbLd(crumbs)), ...(faqLd ? [ldTag("pl-ld-faq", faqLd)] : [])],
     bodyMain,
+    ogImageAlt: seo.anhAlt || "",
+    ogImageSize: seo.anhCo || null,
   });
   fs.writeFileSync(path.join(ROOT, "du-an", `${p.id}.html`), html);
   projectPages++;
@@ -620,7 +704,7 @@ patchFile("index.html", (h) => {
 
 patchFile("du-an.html", (h) => {
   h = upsertLd(h, "pl-ld-org", ldTag("pl-ld-org", ORG_LD));
-  const listLd = { "@context": "https://schema.org", "@type": "ItemList", name: "Dự án căn hộ cao cấp TP.HCM — PaceLand", itemListElement: PROJECTS.map((p, i) => ({ "@type": "ListItem", position: i + 1, name: p.name, url: `${SITE_URL}/du-an/${p.id}.html` })) };
+  const listLd = { "@context": "https://schema.org", "@type": "ItemList", name: "Dự án căn hộ cao cấp TP.HCM — PaceLand", itemListElement: PROJECTS.filter((p) => !laDuAnThongTin(p)).map((p, i) => ({ "@type": "ListItem", position: i + 1, name: p.name, url: `${SITE_URL}/du-an/${p.id}.html` })) };
   h = upsertLd(h, "pl-ld-projects", ldTag("pl-ld-projects", listLd));
   h = inject(h, "projects", '<div class="card-grid" id="projectGrid"></div>', absolutize(PROJECTS.map(renderProjectCard).join("")));
   return h;
@@ -988,7 +1072,7 @@ for (const j of [...JOBS, ...crOrphans]) {
 
 patchFile("salehub.html", (h) => {
   h = upsertLd(h, "pl-ld-org", ldTag("pl-ld-org", ORG_LD));
-  h = inject(h, "salehub", '<div class="card-grid" id="salehubGrid"></div>', absolutize(PROJECTS.map(renderProjectCard).join("")));
+  h = inject(h, "salehub", '<div class="card-grid" id="salehubGrid"></div>', absolutize(PROJECTS.filter((p) => !laDuAnThongTin(p)).map(renderProjectCard).join("")));
   h = inject(h, "giohang", '<div id="giohangRoot"></div>', inventoryHubCards(INVENTORIES, { resolveImg, soon: GH_SOON }));
   return h;
 });

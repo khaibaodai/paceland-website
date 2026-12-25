@@ -52,7 +52,7 @@ export function buildContext({ SITE, PROJECTS, POSTS, PARTNERS, JOBS, CAREERS })
   const active = (PARTNERS || []).filter((p) => p.status === "active");
   return {
     SITE,
-    projects: (PROJECTS || []).length,
+    projects: (PROJECTS || []).filter((p) => p.segment !== "Nhà ở xã hội").length,   // số dự án đang phân phối
     posts: (POSTS || []).length,
     partners: active.length,
     openings: open.reduce((n, j) => n + (parseInt(j.count, 10) || 0), 0),
