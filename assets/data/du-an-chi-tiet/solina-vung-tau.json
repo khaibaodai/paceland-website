@@ -1,5 +1,9 @@
 {
   "capNhat": "2026-11-27",
+  "banDo3D": {
+    "url": "/3d/solina-signature.html",
+    "label": "Xem bản đồ 3D, mặt bằng từng tầng"
+  },
   "tongQuan": {
     "intro": "Solina Vũng Tàu, tên thương mại chính thức **Solina Signature by Wyndham**, là tổ hợp căn hộ du lịch và căn hộ dịch vụ của C-Holdings, doanh nghiệp do ông Nguyễn Quốc Cường lập năm 2018. Tên pháp lý của dự án là **Khu khách sạn nghỉ dưỡng Đại Dương (C-Ocean View)**; chủ đầu tư đứng tên là Công ty CP Thủy Tiên Bà Rịa – Vũng Tàu. Khu đất 11.893,3 m² ở số 1 đường D4, phường Rạch Dừa (Phường 10, TP Vũng Tàu cũ), nằm ngay bãi tắm Thủy Tiên, cách bãi Long Cung khoảng 600 m.\n\nTài liệu bán hàng công bố ngày 27/11/2026 cho cấu trúc sản phẩm cụ thể: hai tháp Lumia 37 tầng (31 căn mỗi tầng, 8 thang máy) và The Sol 26 tầng (14 căn mỗi tầng, 5 thang máy), dùng chung 2 tầng hầm, tổng **1.181 căn** gồm 826 Condotel và 355 Service Apartment. Mật độ xây dựng khoảng 25%, mặt tiền biển trực diện 185 m, khoảng 90% căn có hướng biển nhờ thiết kế giật cấp. Căn giao full nội thất, bàn giao dự kiến tháng 12/2029, thương hiệu Wyndham quản lý vận hành.\n\nCon số 1.181 căn thay cho mức khoảng 914 phòng và căn mà thông tin tháng 9/2026 đưa ra (264 phòng khách sạn cộng 650 căn hộ du lịch), và vẫn nằm trong khoảng 1.000–1.382 sản phẩm ghi ở quyết định đầu tư. Tổng vốn đầu tư dự kiến khoảng 1.205 tỷ đồng. Đây là dự án nghỉ dưỡng đầu tiên của C-Holdings sau 3 dự án căn hộ ở Bình Dương cũ.",
     "thongSo": [
@@ -192,7 +196,7 @@
     "image": null
   },
   "tienIch": {
-    "intro": "Chủ đầu tư chưa công bố danh mục tiện ích bằng văn bản. Bộ phối cảnh phát hành đầu tháng 9/2026 cho thấy các hạng mục dưới đây; chúng tôi ghi đúng những gì nhìn thấy trong hình. Quyết định đầu tư ghi tổ hợp gồm khách sạn, căn hộ du lịch, biệt thự nghỉ dưỡng và thương mại dịch vụ.",
+    "intro": "Mặt bằng cảnh quan của chủ đầu tư ghi tên 15 tiện ích ở tầng 1; anh/chị xem vị trí từng tiện ích trên [bản đồ 3D](/3d/solina-signature.html). Danh sách dưới đây chúng tôi ghi theo bộ phối cảnh phát hành đầu tháng 9/2026. Quyết định đầu tư ghi tổ hợp gồm khách sạn, căn hộ du lịch, biệt thự nghỉ dưỡng và thương mại dịch vụ.",
     "items": [
       "Hồ bơi ngoài trời hướng biển",
       "Sân pickleball và khu tiện ích giữa 2 tháp",
@@ -204,12 +208,12 @@
     ]
   },
   "matBang": {
-    "intro": "Chủ đầu tư chưa phát hành mặt bằng tầng và mặt bằng căn. Theo quyết định chuyển mục đích sử dụng đất, khu đất 11.893,3 m² chia thành 2.973,3 m² đất xây dựng công trình (mật độ xây dựng **khoảng 25 %**), 3.791 m² cây xanh mặt nước và 5.129 m² giao thông, sân bãi nội bộ. Phối cảnh cho thấy 2 tháp đặt lệch nhau, khu hồ bơi và sân chơi nằm giữa, hướng ra bãi Thủy Tiên. Mặt bằng căn chúng tôi gửi bản PDF ngay khi có.",
+    "intro": "Chủ đầu tư đã có mặt bằng từng tầng của hai tháp; anh/chị mở từng tầng, đọc diện tích và hướng nhìn từng căn trên [bản đồ 3D Solina Signature by Wyndham](/3d/solina-signature.html). Theo quyết định chuyển mục đích sử dụng đất, khu đất 11.893,3 m² chia thành 2.973,3 m² đất xây dựng công trình (mật độ xây dựng **khoảng 25 %**), 3.791 m² cây xanh mặt nước và 5.129 m² giao thông, sân bãi nội bộ. 2 tháp đặt lệch nhau, hồ bơi và vườn nằm giữa, hướng ra bãi Thủy Tiên. Anh/chị cần bản PDF mặt bằng căn, chúng tôi gửi.",
     "diem": [
-      "2 khối tháp: khách sạn 26 tầng và căn hộ du lịch 37 tầng, dùng chung 2 tầng hầm liên thông",
+      "2 khối tháp: Lumia 37 tầng (873 căn) và The Sol 26 tầng (308 căn), dùng chung 2 tầng hầm liên thông",
       "Đất xây dựng công trình 2.973,3 m² trên tổng 11.893,3 m² — mật độ xây dựng khoảng 25 %",
       "Cây xanh, mặt nước 3.791 m²; giao thông, sân bãi nội bộ 5.129 m²",
-      "Mặt bằng tầng, mặt bằng căn và diện tích từng loại: chưa công bố (tháng 9/2026)"
+      "Mặt bằng từng tầng, diện tích tim tường và thông thủy từng căn: xem trên [bản đồ 3D](/3d/solina-signature.html), theo bản vẽ của chủ đầu tư"
     ],
     "image": "assets/img/du-an/solina-vung-tau-mat-bang.webp"
   },
@@ -401,8 +405,8 @@
     },
     {
       "name": "Sky Villa duplex",
-      "dienTich": "Chưa công bố",
-      "text": "Hai cụm duplex ở tầng 34–35 và 36–37."
+      "dienTich": "501 và 641,9 m²",
+      "text": "Hai căn hai tầng ở tháp Lumia, diện tích tim tường theo mặt bằng của chủ đầu tư, chưa gồm sân vườn: B.34.09 ở tầng 34–35 và B.36.01 ở tầng 36–37."
     }
   ]
 }
