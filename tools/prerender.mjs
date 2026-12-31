@@ -1093,6 +1093,7 @@ const urls = [
   { loc: "/beachtro-blanca-city.html", pri: "0.9", mod: today },
   { loc: "/solina-signature.html", pri: "0.9", mod: today },
   { loc: "/masteri-ct2.html", pri: "0.9", mod: today },
+  { loc: "/3d/tp-hcm.html", pri: "0.8", mod: today },
   { loc: "/3d/the-global-city.html", pri: "0.8", mod: today },
   { loc: "/3d/palm-river.html", pri: "0.8", mod: today },
   { loc: "/3d/noxh-vinhomes-ba-diem.html", pri: "0.8", mod: today },
