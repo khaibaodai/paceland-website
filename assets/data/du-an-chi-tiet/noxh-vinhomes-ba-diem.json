@@ -5,7 +5,8 @@
     "title": "NOXH Vinhomes Bà Điểm: vị trí, giá, điều kiện mua | PaceLand",
     "desc": "Khu nhà ở xã hội 191,6 ha tại xã Bà Điểm, TP.HCM: 37.620 căn theo quy hoạch 1/500. Chưa mở bán, chưa có giá. Xem điều kiện mua, vị trí và bản đồ 3D.",
     "anhAlt": "Mô hình 3D khu nhà ở xã hội xã Bà Điểm nhìn từ trên cao, các tòa nhà nằm quanh hồ trung tâm",
-    "anhCo": [1600, 900]
+    "anhChiaSe": "https://khaibaodai.github.io/paceland-3d/tp-hcm/ho-so/noxh-vinhomes-ba-diem-chia-se.jpg",
+    "altChiaSe": "Mô hình 3D khu nhà ở xã hội Vinhomes Bà Điểm quanh hồ trung tâm, kèm chữ 191,6 ha, 37.620 căn theo quy hoạch 1/500 và logo PaceLand"
   },
   "banDo3D": { "url": "/3d/noxh-vinhomes-ba-diem.html", "label": "Xem bản đồ 3D 21 lô nhà ở" },
   "diaDiem": {

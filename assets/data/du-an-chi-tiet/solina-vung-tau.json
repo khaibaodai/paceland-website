@@ -1,5 +1,11 @@
 {
   "capNhat": "2026-11-27",
+  "seo": {
+    "title": "Solina Signature by Wyndham: vị trí, mặt bằng, bản đồ 3D | PaceLand",
+    "desc": "Solina Signature by Wyndham có hai tháp Lumia và The Sol, 1.181 căn ở Vũng Tàu (nay thuộc TP.HCM, phường Rạch Dừa). Xem vị trí, mặt bằng từng tầng, bản đồ 3D.",
+    "anhChiaSe": "https://khaibaodai.github.io/paceland-3d/tp-hcm/ho-so/solina-vung-tau-chia-se.jpg",
+    "altChiaSe": "Phối cảnh của chủ đầu tư, hình ảnh minh họa: hai tháp Solina Signature by Wyndham bên bãi biển, kèm chữ hai tháp, 1.181 căn và logo PaceLand"
+  },
   "banDo3D": {
     "url": "/3d/solina-signature.html",
     "label": "Xem bản đồ 3D, mặt bằng từng tầng"

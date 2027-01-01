@@ -1,5 +1,11 @@
 {
  "capNhat": "2026-09-15",
+ "seo": {
+  "title": "The Global City: giá căn hộ, mặt bằng, tiến độ phân khu | PaceLand",
+  "desc": "The Global City rộng 117,4 ha ở đường Đỗ Xuân Hợp (Quận 2 cũ), do Masterise Homes phát triển. {gia} (giá tham khảo). Mặt bằng, pháp lý, bản đồ 3D.",
+  "anhChiaSe": "https://khaibaodai.github.io/paceland-3d/tp-hcm/ho-so/the-global-city-chia-se.jpg",
+  "altChiaSe": "Phối cảnh The Global City, kèm chữ khu đô thị 117,4 ha, đường Đỗ Xuân Hợp và logo PaceLand"
+ },
  "banDo3D": {
   "url": "/3d/the-global-city.html",
   "label": "Xem bản đồ 3D toàn khu"

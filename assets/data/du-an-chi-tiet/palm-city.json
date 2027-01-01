@@ -1,5 +1,11 @@
 {
  "capNhat": "2026-09-15",
+ "seo": {
+  "title": "Palm River, Palm City: giá, mặt bằng 4 tháp, tiến độ | PaceLand",
+  "desc": "Palm River có 4 tháp 36 tầng, khoảng 620 căn bên sông Giồng Ông Tố, trong khu đô thị Palm City, Nam Rạch Chiếc. Giá tham khảo, mặt bằng, tiến độ, bản đồ 3D.",
+  "anhChiaSe": "https://khaibaodai.github.io/paceland-3d/tp-hcm/ho-so/palm-city-chia-se.jpg",
+  "altChiaSe": "Phối cảnh Palm River ở Palm City, kèm chữ 4 tháp 36 tầng ven sông, khu Nam Rạch Chiếc và logo PaceLand"
+ },
  "banDo3D": {
   "url": "/3d/palm-river.html",
   "label": "Xem bản đồ 3D Palm River"
