@@ -54,6 +54,11 @@ a { color: inherit; }
 .tai p { font-size: 15px; color: var(--ink-soft); }
 .tai .dem { font: 500 14px/1.4 var(--body); }
 .tai .dem b { display: block; font: 700 30px/1.2 var(--head); letter-spacing: -0.01em; color: var(--ink); }
+/* mạng nghẽn quá 15 giây: cùng chỗ, cùng chữ với .cham trong bản đồ. Khung bản đồ nằm đè lên .tai nên phải nâng lên mới bấm được nút */
+.tai .cham { position: absolute; z-index: 2; left: 24px; right: 24px; bottom: max(20px, 9%); background: var(--ivory); }
+.tai .cham button { display: block; margin: 10px auto 0; padding: 13px 22px; border-radius: 6px; font: 600 14px/1.3 var(--body); }
+@media (max-width: 560px) { .tai .cham { left: 76px; right: 76px; } }
+@media (max-height: 500px) { .tai .cham button { display: inline-block; margin: 0 0 0 12px; } }
 .tai .thanh { width: min(260px, 70vw); height: 3px; margin-top: 14px; border-radius: 2px; background: rgba(27, 21, 16, 0.13); }
 #ban-do-3d { position: absolute; top: 0; left: 0; width: 100%; height: calc(100% - var(--day)); border: 0; display: block; touch-action: none; }
 .xuong { position: absolute; left: 0; right: 0; bottom: 0; height: var(--day); display: flex; align-items: center; justify-content: center; gap: 8px; padding: 0 16px; background: var(--paper); border-top: 1px solid var(--line); font: 600 14px/1.3 var(--head); text-decoration: none; }
@@ -194,7 +199,7 @@ form button[disabled] { opacity: 0.6; cursor: default; }
 </head>
 <body>
 <div class="ban-do" id="khung">
-<div class="tai" id="cho"><img src="/assets/img/logo.png" width="155" height="52" alt="PaceLand"><p>Đang dựng bản đồ 3D TP.HCM</p><p class="dem"><b>0</b> công trình</p><div class="thanh"></div></div>
+<div class="tai" id="cho"><img src="/assets/img/logo.png" width="155" height="52" alt="PaceLand"><p>Đang dựng bản đồ 3D TP.HCM</p><p class="dem"><b>0</b> công trình</p><div class="thanh"></div><p class="cham" hidden>Tải lâu hơn bình thường, có thể do mạng yếu. <button type="button">Tải lại</button></p></div>
 <iframe id="ban-do-3d" title="Bản đồ 3D TP.HCM" allow="fullscreen; autoplay; web-share; clipboard-write" allowfullscreen></iframe>
 <a class="xuong" href="#thong-tin">Dự án, khoảng cách, hỏi đáp<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></a>
 </div>
@@ -360,6 +365,9 @@ form button[disabled] { opacity: 0.6; cursor: default; }
     else if (typeof d.che === "boolean") goc.classList.toggle("che", d.che);
     else if (DO[d.viec]) { var g = cat(d.gia, 40), k = d.viec + g; if (d.viec === "hoi") hoi(g); if (!daGhi[k]) { daGhi[k] = 1; ghi(DO[d.viec], { page: location.pathname, chon: g }); } }   /* mỗi loại thao tác chỉ ghi một lần mỗi lượt xem */
   });
+  /* Mạng nghẽn hoặc đổi Wi-Fi sang 4G giữa chừng thì khung có khi đứng mãi mà không báo hỏng: sau 15 giây hiện nút Tải lại */
+  setTimeout(function () { if (!san) document.querySelector("#cho .cham").hidden = false; }, 15000);
+  document.querySelector("#cho .cham button").addEventListener("click", function () { location.reload(); });
   khung.addEventListener("load", function () { if (!khung.contentDocument) document.getElementById("cho").hidden = true; });
   var vao = location.hash === "#thong-tin" || location.hash === "#hoi-paceland" ? "" : location.hash;
   khung.src = NGUON + "/paceland-3d/tp-hcm/" + vao;
