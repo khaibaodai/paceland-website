@@ -1123,6 +1123,35 @@ ${urls.map((u) => `  <url><loc>${SITE_URL}${encodeURI(u.loc)}</loc><lastmod>${u.
 `;
 fs.writeFileSync(path.join(ROOT, "sitemap.xml"), sitemap);
 
+/* ---------- 5b. Gom kiểu lặp lại của hồ sơ dự án về assets/css/ho-so.css ----------
+   renderProjectDetail() và trang phân khu viết style="…" ngay trong HTML, nên 20 trang từng chở thêm hơn 400 KB chữ lặp,
+   mà gói web nặng quá 21 MB là máy chủ Tinh Gọn dựng trượt. Ở đây mỗi chuỗi style dùng từ 5 lần trở lên thành một lớp
+   h<băm>; viết trang mới cứ dùng style="…" như cũ. Bộ chọn nhắc lớp ba lần để vẫn thắng các luật CSS khác như style="…". */
+{
+  const goc = path.join(ROOT, "du-an");
+  const tep = fs.readdirSync(goc, { recursive: true }).map((f) => path.join(goc, String(f))).filter((f) => f.endsWith(".html")).sort();
+  const trang = tep.map((f) => [f, fs.readFileSync(f, "utf8")]);
+  const dem = new Map();
+  for (const [, h] of trang) for (const m of h.matchAll(/ style="([^"]+)"/g)) dem.set(m[1], (dem.get(m[1]) || 0) + 1);
+  const lop = new Map(), daDung = new Set();
+  for (const kieu of [...dem.keys()].filter((k) => dem.get(k) >= 5 && !k.includes("url(")).sort()) {
+    const bam = createHash("md5").update(kieu).digest("hex");
+    let n = 3; while (daDung.has(bam.slice(0, n))) n++;
+    daDung.add(bam.slice(0, n)); lop.set(kieu, "h" + bam.slice(0, n));
+  }
+  for (const [f, h] of trang) {
+    const moi = h.replace(/<[a-zA-Z][^<>]* style="([^"]+)"[^<>]*>/g, (the, kieu) => {
+      const l = lop.get(kieu); if (!l) return the;
+      return / class="/.test(the) ? the.replace(` style="${kieu}"`, "").replace(/ class="([^"]*)"/, (m, c) => ` class="${c} ${l}"`) : the.replace(` style="${kieu}"`, ` class="${l}"`);
+    }).replace(/(<link rel="stylesheet" href="\/assets\/css\/styles\.css\?v=[^"]*">\n)/, '$1<link rel="stylesheet" href="/assets/css/ho-so.css?v=0">\n');
+    if (moi !== h) fs.writeFileSync(f, moi);
+  }
+  const css = "/* File SINH RA bởi tools/prerender.mjs (bước 5b) từ các style lặp lại trong du-an/*.html. Đừng sửa tay. */\n" + [...lop].map(([kieu, l]) => `.${l}.${l}.${l}{${kieu}}`).join("\n") + "\n";
+  const fCss = path.join(ROOT, "assets/css/ho-so.css");
+  if (!fs.existsSync(fCss) || fs.readFileSync(fCss, "utf8") !== css) fs.writeFileSync(fCss, css);
+  console.log(`  ✓ gom kiểu hồ sơ dự án: ${lop.size} kiểu, ${trang.length} trang`);
+}
+
 /* ---------- 6. Footer tĩnh + ?v= theo băm nội dung trên MỌI trang HTML ---------- */
 {
   const hashCache = {};
