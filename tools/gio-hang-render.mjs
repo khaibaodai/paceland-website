@@ -283,6 +283,7 @@ function dialogs(gh) {
       <div class="form-field" style="margin-top:.9rem"><label for="gh-dlg-note">Ghi chú</label><input id="gh-dlg-note" name="ghi_chu" placeholder="Ngân sách, hướng view hoặc tầng anh/chị muốn"></div>
       <button class="btn btn--lg mt-3" type="submit" style="width:100%;justify-content:center">${esc(CTA)}</button>
       <p class="form-success mt-2">Đã nhận thông tin. Cố vấn PaceLand kiểm tra rổ căn rồi gọi lại. Cần gấp, anh/chị gọi 0903 983 737.</p>
+      <p class="form-note mt-2">Bằng việc gửi, anh/chị đồng ý để PaceLand liên hệ tư vấn theo <a href="/chinh-sach-bao-mat.html" target="_blank" rel="noopener">Chính sách bảo mật</a>.</p>
     </form>
   </div>
 </div>

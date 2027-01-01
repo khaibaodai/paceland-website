@@ -327,7 +327,7 @@ export function ApplicationForm(C, ctx, jobs, { selected = "", group = "", submi
 <div class="cr-hp" aria-hidden="true"><label for="cfHp">Để trống ô này</label><input id="cfHp" name="_gotcha" type="text" tabindex="-1" autocomplete="off"></div>
 <input type="hidden" name="_subject" value="${esc(`Ứng tuyển PaceLand${sel ? ` · ${sel.title}` : ""}`)}"><input type="hidden" name="kind" value="application"><input type="hidden" name="job_slug" value="${esc(selected)}">
 <button class="cr-btn cr-btn--red cr-btn--block" type="submit" data-submit>${F(submitLabel || "Gửi thông tin ứng tuyển", ctx)}</button>
-<p class="cr-form__note">${F(f.privacy, ctx)}</p>
+<p class="cr-form__note">${F(f.privacy, ctx)} Gửi hồ sơ là anh/chị đồng ý với <a href="/chinh-sach-bao-mat.html" target="_blank" rel="noopener">Chính sách bảo mật</a>.</p>
 <p class="cr-form__status" role="alert" data-status hidden></p>
 </form>
 <div class="cr-done" data-done hidden tabindex="-1">

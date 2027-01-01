@@ -353,7 +353,7 @@ const formNhanTin = (p, k) => `
         </div>
         <button class="btn btn--block mt-2" type="submit">${esc(k.nut || "Nhận tin")} <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></button>
         <div class="form-success mt-2" role="status">${esc(k.form.camOn)}</div>
-        <p class="mt-2" style="font-size:.86rem;line-height:1.7;color:var(--ink-soft)">${esc(k.form.note)} Cần hỏi ngay, anh/chị gọi <a href="tel:${esc(SITE.hotlineRaw)}" style="font-weight:700;white-space:nowrap">${esc(SITE.hotline)}</a> hoặc <a href="${esc(SITE.zalo)}" target="_blank" rel="noopener" style="font-weight:700;white-space:nowrap">nhắn Zalo</a>.</p>
+        <p class="mt-2" style="font-size:.86rem;line-height:1.7;color:var(--ink-soft)">${esc(k.form.note)} Thông tin được dùng theo <a href="/chinh-sach-bao-mat.html" target="_blank" rel="noopener">Chính sách bảo mật</a>. Cần hỏi ngay, anh/chị gọi <a href="tel:${esc(SITE.hotlineRaw)}" style="font-weight:700;white-space:nowrap">${esc(SITE.hotline)}</a> hoặc <a href="${esc(SITE.zalo)}" target="_blank" rel="noopener" style="font-weight:700;white-space:nowrap">nhắn Zalo</a>.</p>
       </form>
     </div>
   </div>
@@ -805,6 +805,7 @@ function zoneForm(p, z) {
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
         </button>
         <div class="form-success mt-2">Cảm ơn anh/chị! Cố vấn PaceLand sẽ gửi bảng hàng và gọi lại. Cần ngay? Gọi <strong>${esc(SITE.hotline)}</strong>.</div>
+        <p class="form-note mt-2">Bằng việc gửi, anh/chị đồng ý để PaceLand liên hệ tư vấn theo <a href="/chinh-sach-bao-mat.html" target="_blank" rel="noopener">Chính sách bảo mật</a>.</p>
       </form>
     </div>
   </div>
@@ -1078,7 +1079,7 @@ patchFile("salehub.html", (h) => {
 });
 
 /* Org schema cho các trang còn lại */
-for (const page of ["gioi-thieu.html", "doi-tac.html", "lien-he.html", "cong-cu.html", "gladia-heights.html", "beachtro-blanca-city.html", "solina-signature.html", "masteri-ct2.html", "bai-viet.html", "du-an-chi-tiet.html", "cam-on.html"]) {
+for (const page of ["gioi-thieu.html", "doi-tac.html", "lien-he.html", "cong-cu.html", "gladia-heights.html", "beachtro-blanca-city.html", "solina-signature.html", "masteri-ct2.html", "bai-viet.html", "du-an-chi-tiet.html", "cam-on.html", "chinh-sach-bao-mat.html", "dieu-khoan-su-dung.html"]) {
   patchFile(page, (h) => upsertLd(h, "pl-ld-org", ldTag("pl-ld-org", ORG_LD)));
 }
 
@@ -1101,6 +1102,8 @@ const urls = [
   /* Bản tiếng Anh: chỉ các trang khách nước ngoài thật sự cần */
   ...CAP_NGON_NGU.map((c) => ({ loc: c.en, pri: c.en === "/en/index.html" ? "0.8" : "0.7", mod: today })),
   { loc: "/chung-nhan-doi-tac.html", pri: "0.8", mod: today },
+  /* Ngày của hai trang pháp lý là ngày áp dụng ghi trên trang, không phải ngày chạy prerender */
+  ...["chinh-sach-bao-mat.html", "dieu-khoan-su-dung.html"].map((f) => ({ loc: "/" + f, pri: "0.3", mod: (/<time datetime="(\d{4}-\d{2}-\d{2})">/.exec(fs.readFileSync(path.join(ROOT, f), "utf8")) || [])[1] || today })),
   { loc: "/gioi-thieu.html", pri: "0.7", mod: today },
   { loc: "/doi-tac.html", pri: "0.7", mod: today },
   { loc: "/tuyen-dung.html", pri: "0.6", mod: crOpen.map((j) => j.updated || j.datePosted || "").sort().pop() || today },

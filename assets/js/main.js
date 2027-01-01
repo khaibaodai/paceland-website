@@ -254,13 +254,55 @@
      ================================================================ */
 
   var PAGE_LOADED_AT = Date.now();
+  var BAN_CHINH_SACH = "01/01/2027"; /* ngày áp dụng ghi trên chinh-sach-bao-mat.html; sửa chính sách thì sửa cả hai, trang 3D cũng vậy */
 
   var ATTR_KEYS = ["utm_source", "utm_medium", "utm_campaign", "utm_term", "utm_content", "gclid", "fbclid", "ttclid", "msclkid"];
   /* name: "localStorage" | "sessionStorage" — truy cập trong try vì trình duyệt chặn cookie sẽ ném lỗi ngay khi đọc window.localStorage */
   function readJSON(name, key) { try { return JSON.parse(window[name].getItem(key) || "null"); } catch (e) { return null; } }
   function writeJSON(name, key, v) { try { window[name].setItem(key, JSON.stringify(v)); } catch (e) {} }
   function hasKey(name, key) { try { return !!window[name].getItem(key); } catch (e) { return true; } }
+  /* ---------- Khách tắt đo lường ----------
+     Nút ở /chinh-sach-bao-mat.html#tat-do-luong và /en/privacy.html ghi khoá này. Đã tắt thì không nạp mã đo của Google, Meta,
+     TikTok và không nhớ nguồn dẫn. Trang 3D (3d/*.html) không nạp main.js nên tự đọc cùng khoá "pl_tat_do". */
+  var TAT_DO = "pl_tat_do";
+  function daTatDo() { try { return window.localStorage.getItem(TAT_DO) === "1"; } catch (e) { return false; } }
+  function xoaDauDo() {
+    [["localStorage", "pl_utm"], ["localStorage", "pl_first"], ["sessionStorage", "pl_last"]].forEach(function (k) { try { window[k[0]].removeItem(k[1]); } catch (e) {} });
+    try {
+      var mien = ["", "; domain=" + location.hostname, "; domain=." + location.hostname.replace(/^www\./, "")];
+      document.cookie.split(";").forEach(function (c) {
+        var ten = c.split("=")[0].trim();
+        if (/^(_ga|_gid|_gat|_gcl|_fbp|_fbc|_ttp)/.test(ten)) mien.forEach(function (m) { document.cookie = ten + "=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/" + m; });
+      });
+    } catch (e) {}
+  }
+  function initTatDo() {
+    document.querySelectorAll("[data-tat-do]").forEach(function (nut) {
+      var bao = document.querySelector("[data-tat-bao]");
+      var en = document.documentElement.lang === "en";
+      var CHU = en
+        ? { tat: "Turn off measurement in this browser", bat: "Turn measurement back on", dangBat: "Measurement is on. Your choice is remembered in this browser.", daTat: "Measurement is off. Google and Meta codes no longer load in this browser.", loi: "This browser does not allow the choice to be saved. Please use its privacy settings instead." }
+        : { tat: "Tắt đo lường trên trình duyệt này", bat: "Bật lại đo lường", dangBat: "Đang bật. Lựa chọn được nhớ trên trình duyệt này.", daTat: "Đã tắt. Mã đo của Google và Meta không còn chạy trên trình duyệt này.", loi: "Trình duyệt không cho lưu lựa chọn này. Anh/chị dùng phần cài đặt riêng tư của trình duyệt giúp PaceLand." };
+      var ve = function () {
+        var t = daTatDo();
+        nut.textContent = t ? CHU.bat : CHU.tat;
+        nut.setAttribute("aria-pressed", t ? "true" : "false");
+        if (bao) bao.textContent = t ? CHU.daTat : CHU.dangBat;
+      };
+      nut.addEventListener("click", function () {
+        var tat = !daTatDo();
+        try { if (tat) window.localStorage.setItem(TAT_DO, "1"); else window.localStorage.removeItem(TAT_DO); } catch (e) {}
+        if (daTatDo() !== tat) { if (bao) bao.textContent = CHU.loi; return; }
+        if (TR.ga4) window["ga-disable-" + TR.ga4] = tat; /* trang đang mở đã nạp mã thì dừng gửi ngay */
+        if (tat) { try { if (window.fbq) fbq("consent", "revoke"); } catch (e) {} xoaDauDo(); }
+        ve();
+      });
+      ve();
+    });
+  }
+
   function captureUtm() {
+    if (daTatDo()) return;
     try {
       var qs = new URLSearchParams(location.search);
       var found = {};
@@ -303,6 +345,7 @@
     return false;
   }
   function initTracking() {
+    if (daTatDo()) return;
     /* Google Analytics 4 + Google Ads (chung gtag.js) */
     var gid = TR.ga4 || TR.adsId;
     if (gid) {
@@ -389,6 +432,7 @@
     payload.page = payload.page || location.pathname;
     payload.utm = getUtm();
     payload.sentAt = new Date().toISOString();
+    payload.dong_y = "Chính sách bảo mật, bản " + BAN_CHINH_SACH; /* bằng chứng khách đồng ý với bản nào, kèm giờ gửi ở trên */
     var jobs = [];
     var lep = SITE.leadEndpoint || "";
     if (lep && /^https:\/\//.test(lep)) {
@@ -871,6 +915,7 @@
     initFavorites();
     initForms();
     initThankYou();
+    initTatDo();
     initCounters();
     renderFeatured();
     renderLatestPosts();

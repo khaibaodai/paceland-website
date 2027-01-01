@@ -4421,7 +4421,7 @@ const FAQS = [
       },
       {
         "q": "Thông tin của tôi có được bảo mật không?",
-        "a": "Có. Bảo mật và riêng tư là nguyên tắc cốt lõi của PaceLand; chúng tôi không chia sẻ thông tin của bạn cho bên thứ ba."
+        "a": "Có. PaceLand không bán, không cho thuê, không trao đổi thông tin của bạn. Chủ đầu tư hoặc ngân hàng chỉ nhận thông tin khi bạn đồng ý. Cách PaceLand thu thập, dùng, lưu và xoá thông tin nằm ở trang <a href='/chinh-sach-bao-mat.html'>Chính sách bảo mật</a>."
       }
     ]
   },

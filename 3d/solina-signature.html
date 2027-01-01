@@ -175,6 +175,7 @@ br.hep { display: none; }
 (function () {
   var id = document.currentScript.getAttribute("data-ga4");
   if (!id) return;
+  try { if (localStorage.getItem("pl_tat_do") === "1") return; } catch (e) {}   /* khách đã tắt đo lường ở trang Chính sách bảo mật */
   var s = document.createElement("script");
   s.async = true;
   s.src = "https://www.googletagmanager.com/gtag/js?id=" + encodeURIComponent(id);
@@ -264,7 +265,8 @@ br.hep { display: none; }
 </main>
 <footer class="chan"><div>
   <img src="/assets/img/logo-white.png" alt="PaceLand" loading="lazy">
-  <p>Công Ty Cổ Phần Đầu Tư Pace Land · 35 Đường số 36, Khu phố 2, P. Bình Trưng, TP. Thủ Đức, TP.HCM<br><a href="/index.html">paceland.vn</a> · <a href="/du-an.html">Danh mục dự án</a> · <a href="/lien-he.html">Liên hệ</a></p>
+  <p>Công Ty Cổ Phần Đầu Tư Pace Land · 35 Đường số 36, Khu phố 2, P. Bình Trưng, TP. Thủ Đức, TP.HCM<br><a href="/index.html">paceland.vn</a> · <a href="/du-an.html">Danh mục dự án</a> · <a href="/lien-he.html">Liên hệ</a> · <a href="/chinh-sach-bao-mat.html">Chính sách bảo mật</a> · <a href="/dieu-khoan-su-dung.html">Điều khoản sử dụng và quyền sở hữu</a></p>
+  <p>© Công Ty Cổ Phần Đầu Tư Pace Land. Bản đồ 3D, giao diện và bài viết trên trang này thuộc quyền sở hữu của PaceLand. Tên, hình ảnh, mặt bằng dự án thuộc chủ đầu tư; ảnh vệ tinh thuộc nguồn ghi trên bản đồ.</p>
   <p>Trang mang tính giới thiệu, không phải văn bản chào bán hay hợp đồng. Mô hình 3D để minh họa; diện tích, giá, tiến độ và tình trạng căn theo văn bản của chủ đầu tư tại thời điểm giao dịch.</p>
 </div></footer>
 <div class="float-contact"><!--pr:lien-he--><a class="fc-zalo pulse" href="https://zalo.me/0903983737" target="_blank" rel="noopener" aria-label="Chat Zalo"><span class="float-label">Chat Zalo</span><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 5.94 2 10.8c0 2.78 1.46 5.25 3.74 6.86-.13.94-.5 2.2-1.32 3.06-.2.21-.06.55.23.5 1.74-.27 3.2-1.02 4.04-1.56.74.16 1.52.24 2.31.24 5.52 0 10-3.94 10-8.8S17.52 2 12 2z"/></svg></a><a class="fc-phone" href="tel:0903983737" aria-label="Gọi điện thoại"><span class="float-label">Gọi 0903 983 737</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg></a><!--/pr:lien-he--></div>
@@ -301,6 +303,7 @@ br.hep { display: none; }
   function doc(kho, ten) { try { return JSON.parse(window[kho].getItem(ten) || "null"); } catch (e) { return null; } }
   function cat_(kho, ten, v) { try { window[kho].setItem(ten, JSON.stringify(v)); } catch (e) {} }
   (function () {
+    try { if (localStorage.getItem("pl_tat_do") === "1") return; } catch (e) {}
     var qs = new URLSearchParams(location.search), co = {}, has = false, ref = document.referrer || "";
     ["utm_source", "utm_medium", "utm_campaign", "utm_term", "utm_content", "gclid", "fbclid", "ttclid", "msclkid"].forEach(function (k) { var v = qs.get(k); if (v) { co[k] = String(v).slice(0, 150); has = true; } });
     var dau = { landing: location.pathname, ts: new Date().toISOString() };
@@ -323,7 +326,7 @@ br.hep { display: none; }
     /* bẫy bot giống initForms() của main.js: ô ẩn có chữ hoặc gửi trong 3 giây đầu thì không gửi */
     if (!FORM || cat(x.website, 9) || Date.now() - VAO < 3000 || cat(x.phone, 20).replace(/\D/g, "").length < 9) { xong(false); return; }
     var goi = { source: "ban-do-3d-solina-signature", name: cat(x.name, 80), phone: cat(x.phone, 20), ghi_chu: cat(x.ghi_chu, 300), du_an: cat(x.du_an, 120), can: cat(x.can, 300),
-      page: location.pathname, utm: JSON.stringify(doc("localStorage", "pl_utm") || {}), sentAt: new Date().toISOString() };
+      page: location.pathname, utm: JSON.stringify(doc("localStorage", "pl_utm") || {}), sentAt: new Date().toISOString(), dong_y: "Chính sách bảo mật, bản 01/01/2027" };
     var fd = new FormData();
     Object.keys(goi).forEach(function (k) { if (goi[k]) fd.append(k, goi[k]); });
     fetch(FORM, { method: "POST", body: fd, headers: { Accept: "application/json" } }).then(function (r) { return r.ok; }, function () { return false; }).then(function (ok) {

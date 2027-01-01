@@ -237,6 +237,11 @@ function buildFooter() {
           '<li>' + ICONS.mail + '<a href="mailto:' + SITE.email + '">' + SITE.email + "</a></li>" +
         "</ul></div>" +
       "</div>" +
+      '<div class="footer-phap-ly">' +
+        '<a href="/chinh-sach-bao-mat.html">Chính sách bảo mật</a>' +
+        '<a href="/dieu-khoan-su-dung.html">Điều khoản sử dụng và quyền sở hữu</a>' +
+        "<p>Nội dung, bản đồ 3D và giao diện website thuộc quyền sở hữu của PaceLand. Tên, hình ảnh dự án thuộc chủ đầu tư.</p>" +
+      "</div>" +
       '<div class="footer-bottom">' +
         "<span>© " + new Date().getFullYear() + " " + SITE.legalName + ". Bảo lưu mọi quyền.</span>" +
         '<span>Kiến tạo giá trị thịnh vượng · <a href="/admin.html" style="opacity:.65">Quản trị</a></span>' +
@@ -381,7 +386,8 @@ function plChatLeadFlow(stage, value) {
     f.className = "plc-leadform";
     f.innerHTML = '<input id="plcName" placeholder="Tên của anh/chị">' +
       '<input id="plcPhone" inputmode="tel" placeholder="Số điện thoại *">' +
-      '<button type="button" id="plcSend">Gửi — nhận tư vấn ngay</button>';
+      '<button type="button" id="plcSend">Gửi — nhận tư vấn ngay</button>' +
+      '<small>Gửi là anh/chị đồng ý để PaceLand liên hệ theo <a href="/chinh-sach-bao-mat.html" target="_blank" rel="noopener">Chính sách bảo mật</a>.</small>';
     box.appendChild(f);
     box.scrollTop = box.scrollHeight;
     document.getElementById("plcSend").addEventListener("click", function () {

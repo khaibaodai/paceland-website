@@ -33,6 +33,8 @@ export const CAP_NGON_NGU = [
   { vi: "/masteri-ct2.html", en: "/en/masteri-ct2.html" },
   { vi: "/du-an/the-global-city.html", en: "/en/the-global-city.html" },
   { vi: "/lien-he.html", en: "/en/contact.html" },
+  { vi: "/chinh-sach-bao-mat.html", en: "/en/privacy.html" },
+  { vi: "/dieu-khoan-su-dung.html", en: "/en/terms.html" },
   { vi: null, en: "/en/foreign-ownership-vietnam.html" },
   { vi: null, en: "/en/thao-dien.html" },
   { vi: null, en: "/en/thu-thiem.html" },
@@ -146,11 +148,13 @@ function footer() {
     <img src="/assets/img/logo-white.png" alt="PaceLand" width="150" height="40">
     <nav aria-label="Footer navigation">
       ${NAV_EN.map((n) => `<a href="${n.href}">${n.label}</a>`).join(" · ")}
+      · <a href="/en/privacy.html">Privacy policy</a> · <a href="/en/terms.html">Terms of use and ownership</a>
       · <a href="/index.html" hreflang="vi" lang="vi">Tiếng Việt</a>
     </nav>
     <p>Pace Land Investment Joint Stock Company · 35 Street 36, Quarter 2, Binh Trung Ward, Thu Duc City, Ho Chi Minh City<br>
     Hotline <a href="tel:${PHONE}">${PHONE_TEXT}</a> · <a href="mailto:contact@paceland.vn">contact@paceland.vn</a></p>
     <p class="fine">PaceLand is a real estate advisory, not a law firm. Everything on these pages is general information drawn from the sources named on each page, current at the date shown. Project specifications, prices and payment terms come from developer documents and can change without notice. Nothing here is an offer, a contract, or legal or tax advice. Before you sign anything or transfer money, read the developer's own documents and take independent legal advice.</p>
+    <p class="fine">Text, 3D maps and site design are owned by PaceLand. Project names and images belong to their developers.</p>
   </div>
 </footer>`;
 }
@@ -285,10 +289,51 @@ function formLead(source, tieuDe, moTa) {
     </div>
     <button class="btn btn--lg mt-2" type="submit" style="width:100%;justify-content:center">Request information</button>
     <div class="form-success mt-2">Thank you. A PaceLand advisor will contact you. Need us now? Call <strong>${PHONE_TEXT}</strong>.</div>
-    <p class="priv">Your details are kept confidential and used only to advise you on property.</p>
+    <p class="priv">By sending this form you agree that PaceLand may contact you about property, as described in our <a href="/en/privacy.html" target="_blank" rel="noopener">Privacy policy</a>.</p>
   </form>
 </div>`;
 }
+
+/* ---------- hai trang pháp lý: dùng chung lớp .pl-* trong styles.css với bản tiếng Việt ---------- */
+const bangPl = (dau, hang, lop = "") => `<div class="pl-bang${lop}"><table>
+<thead><tr>${dau.map((x) => `<th scope="col">${x}</th>`).join("")}</tr></thead>
+<tbody>
+${hang.map((h) => `<tr><th scope="row">${h[0]}</th>${h.slice(1).map((x, i) => `<td data-ten="${dau[i + 1]}">${x}</td>`).join("")}</tr>`).join("\n")}
+</tbody>
+</table></div>`;
+const dsPl = (muc) => `<ul>\n${muc.map((m) => `<li>${m}</li>`).join("\n")}\n</ul>`;
+const thanPl = ({ h1, dan, tom, muc, kia }) => `
+<section class="en-hero en-hero--slim">
+  <div class="container">
+    <div>
+      <h1>${h1}</h1>
+      <p class="sub">${dan}</p>
+      <p class="pl-ngay">In force from <time datetime="2027-01-01">1 January 2027</time>. If this page and the <a href="${kia.vi}" hreflang="vi" lang="vi">Vietnamese version</a> differ, the Vietnamese version applies.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section section--paper pl-vung">
+  <div class="container pl-khung">
+    <nav class="pl-muc" aria-label="On this page">
+      <p>On this page</p>
+      <ol>
+${muc.map((m) => `<li><a href="#${m[0]}">${m[1]}</a></li>`).join("\n")}
+      </ol>
+      <a class="pl-kia" href="${kia.href}">${kia.ten}</a>
+    </nav>
+    <article class="pl-bai">
+      <div class="pl-tom">
+        <h2>In short</h2>
+${dsPl(tom)}
+      </div>
+${muc.map((m) => `<section id="${m[0]}">\n<h2>${m[1]}</h2>\n${m[2]}\n</section>`).join("\n")}
+    </article>
+  </div>
+</section>
+`;
+const MAIL_PL = '<a href="mailto:contact@paceland.vn">contact@paceland.vn</a>';
+const TEL_PL = `<a href="tel:${PHONE}">${PHONE_TEXT}</a>`;
 
 /* ---------- nội dung từng trang ---------- */
 
@@ -1527,6 +1572,163 @@ const PAGES = [
         ]
       }
     ]
+  },
+  /* ====================== CHINH SACH BAO MAT, DIEU KHOAN ====================== */
+  /* Bản rút gọn của /chinh-sach-bao-mat.html và /dieu-khoan-su-dung.html. Sửa bản tiếng Việt thì sửa luôn ở đây. */
+  {
+    slug: "privacy.html",
+    title: "Privacy Policy | PaceLand, Ho Chi Minh City",
+    description:
+      "What personal data PaceLand collects, why, who sees it, how long we keep it, and how to ask us to show, correct or delete it, or to turn measurement off.",
+    keywords: "PaceLand privacy policy, personal data protection Vietnam, delete my data PaceLand",
+    body: thanPl({
+      h1: "Privacy policy",
+      dan: "We ask only for what we need to advise you. You can see, correct or delete your details at any time.",
+      kia: { vi: "/chinh-sach-bao-mat.html", href: "/en/terms.html", ten: "Terms of use and ownership" },
+      tom: [
+        "We use the details you leave only for the question you asked.",
+        "We do not sell, rent or trade client details.",
+        `To see, correct or delete your details, or to stop contact: ${MAIL_PL} or ${TEL_PL}.`,
+        'Prefer not to be measured? <a href="#tat-do-luong">Turn it off here</a>.'
+      ],
+      muc: [
+        ["who", "Who is responsible", `
+<p>Pace Land Investment Joint Stock Company (PaceLand) decides why personal data is collected on paceland.vn and processes it directly. Under Vietnamese law it is the personal data controller and processor.</p>
+<p>Office: 35 Street 36, Quarter 2, Binh Trung Ward, Thu Duc City, Ho Chi Minh City. Email: ${MAIL_PL}. Phone: ${TEL_PL}.</p>
+<p>This policy covers paceland.vn, the PaceLand 3D maps shown on it, and details you give us by phone, Zalo or Facebook.</p>`],
+        ["what", "What we collect", bangPl(["When you", "We receive"], [
+          ["Send an enquiry form, a form on a 3D map, or a chat request", "Name and phone number. Some forms also ask for email, needs, budget, the project or unit you are viewing, and a message. The chat box also sends your browser type."],
+          ["Apply for a job", "Name, phone number, position, experience, device type. Email, CV link and message if you add them."],
+          ["Ask about a partnership", "Name, phone number, email, current role."],
+          ["Subscribe to the newsletter", "Email."],
+          ["Send any form", "The page, the time, and how you reached the site (campaign name, referring page, first page opened)."],
+          ["Browse the site", "Pages viewed, device type, browser, approximate area from your IP address, taps on call or Zalo."]
+        ]) + `
+<p>We never ask for identity card, bank account or card numbers on this site. If someone using our name does, call ${TEL_PL} to check.</p>
+<p>The loan, cash flow and feng shui calculators run on your own device. What you type there is not sent to us.</p>`],
+        ["why", "What we use it for", dsPl([
+          "Calling or writing back with the information you asked for.",
+          "Reviewing job applications and partnership requests.",
+          "Sending the newsletter to people who subscribed.",
+          "Learning which pages are useful and where visitors come from.",
+          "Blocking spam."
+        ]) + `
+<p>For any other use we ask you first. Saying no does not affect the advice you get.</p>`],
+        ["who-sees", "Who sees it", `
+<p><b>Inside PaceLand:</b> the advisor handling your request and that advisor's manager. For job applications, the person in charge of hiring.</p>
+` + bangPl(["Service", "What it does", "What it receives"], [
+          ["Formspree", "Receives forms and forwards them to the PaceLand mailbox", "What you typed in the form"],
+          ["Google", "Visit statistics (Analytics), fonts, the map on the contact page", "Pages viewed, device type, IP address"],
+          ["Meta (Facebook)", "Visit statistics on the Blanca City, Solina and Five Star pages and the thank-you page", "Pages viewed, device type, IP address"],
+          ["GitHub, Esri, Cloudinary", "Host the 3D maps, satellite images and some of the site's images", "IP address when a map or image loads"]
+        ]) + `
+<p>These services run outside Vietnam, so what you send through a form may be stored abroad.</p>
+<p><b>Developers, distributors and banks</b> receive your details only when you agree to each step, such as a show-flat visit, a contract or a loan enquiry. <b>State authorities</b> receive them when the law requires it.</p>`],
+        ["how-long", "How long we keep it", bangPl(["Details", "Kept until"], [
+          ["Enquiries", "The advice is finished, or you ask us to delete them."],
+          ["Job applications", "There is a decision. If we do not hire you we delete them, unless you agree that we keep them for a later round."],
+          ["Newsletter email", "You unsubscribe."],
+          ["Transaction records", "The period set by law ends."]
+        ])],
+        ["rights", "Your rights", `
+<p>Under Article 4 of the Law on Personal Data Protection you may know how your data is used; agree, refuse or withdraw consent; see and correct it; ask us to provide, delete or restrict it, or object to its use; complain, sue and claim damages.</p>
+<p>Write to ${MAIL_PL} from any address, give the phone number or email you left with us and what you want done. We may call back to confirm it is you.</p>
+` + bangPl(["Request", "We answer in", "Done in", "If others must act too"], [
+          ["Withdraw consent, restrict, object", "2 working days", "15 days", "20 days"],
+          ["See, correct, provide", "2 working days", "10 days", "15 days"],
+          ["Delete", "2 working days", "20 days", "30 days"]
+        ]) + `
+<p>These are the limits in Decree 356/2025/ND-CP. A complex request may be extended once, and we will tell you why. If you leave someone else's details, please get that person's consent first.</p>`],
+        ["measurement", "Cookies, measurement, and how to turn it off", bangPl(["Name", "Purpose", "Kept for"], [
+          ["<code>pl_first</code>, <code>pl_utm</code>", "Remembers how you first reached the site", "Until you clear site data"],
+          ["<code>pl_last</code>", "How you reached the site this time", "Until you close the tab"],
+          ["<code>pl_ty</code>", "Lets the thank-you page greet you and link back", "Until you close the tab"],
+          ["<code>pl_gh…</code>", "Remembers that you opened the unit list on a 3D map", "Until you close the tab"],
+          ["<code>pl_apply_hist</code>", "Limits repeated job applications", "Until you clear site data"],
+          ["<code>pl_tat_do</code>", "Remembers that you turned measurement off", "Until you turn it back on"],
+          ["<code>_ga</code>, <code>_ga_…</code>", "Google Analytics tells visits apart", "Up to 2 years"],
+          ["<code>_fbp</code>", "Meta tells visits apart, only on pages that carry its code", "About 3 months"]
+        ], " pl-bang--hep") + `
+<p>The name, phone number and email you type in a form are not passed to Google Analytics or to Meta.</p>
+<div class="pl-tat" id="tat-do-luong">
+  <p><b>Prefer not to be measured?</b> Turn it off here. The site and its forms keep working.</p>
+  <button type="button" class="btn" data-tat-do aria-pressed="false">Turn off measurement in this browser</button>
+  <p class="pl-tat__bao" role="status" data-tat-bao>Measurement is on. Your choice is remembered in this browser.</p>
+</div>`],
+        ["safety", "Keeping it safe", `
+<p>The site uses an encrypted connection (https), and only people who need client details for their work can see them. If details are leaked or lost we act at once, tell the people affected, and notify the authority within 72 hours where Article 23 of the law requires it.</p>
+<p>This site is not meant for children. If your child has sent us details, tell us and we will delete them.</p>`],
+        ["changes", "Changes and complaints", `
+<p>The date in force is at the top of this page. Before using details you already sent for something new, we ask you again.</p>
+<p>Questions or complaints: ${MAIL_PL} or ${TEL_PL}. You may also complain to the personal data protection authority under the Ministry of Public Security.</p>
+<p class="pl-can-cu">Legal basis: Law on Personal Data Protection No. 91/2025/QH15 and Decree 356/2025/ND-CP, both in force since 1 January 2026.</p>`]
+      ]
+    })
+  },
+  {
+    slug: "terms.html",
+    title: "Terms of Use and Content Ownership | PaceLand",
+    description:
+      "PaceLand owns the text, 3D maps and design on paceland.vn. This page says what you may use freely, what needs our permission, and what belongs to others.",
+    keywords: "PaceLand terms of use, PaceLand copyright, PaceLand 3D map ownership",
+    body: thanPl({
+      h1: "Terms of use and ownership",
+      dan: "PaceLand made and owns the text, 3D maps and design on paceland.vn. You are welcome to read, link and quote with credit.",
+      kia: { vi: "/dieu-khoan-su-dung.html", href: "/en/privacy.html", ten: "Privacy policy" },
+      tom: [
+        "Articles, 3D maps, tools and design belong to PaceLand. Project names and images belong to their developers.",
+        "Links and short quotes that credit paceland.vn are free to use.",
+        "Copying whole articles, extracting a 3D map or embedding it elsewhere needs our written permission.",
+        "Prices, areas and availability follow the developer's documents at the time of the transaction."
+      ],
+      muc: [
+        ["scope", "When these terms apply", `
+<p>They apply to paceland.vn and the PaceLand 3D maps. By continuing to use the site you accept them. Personal data is covered separately in the <a href="/en/privacy.html">Privacy policy</a>.</p>`],
+        ["ours", "What PaceLand owns", `
+<p>Pace Land Investment Joint Stock Company holds the rights in what it created:</p>
+` + dsPl([
+          "articles, analysis, comparison tables, answers and the way data is presented;",
+          "the 3D maps: the building models we made, the interface, information panels, effects and the code we wrote;",
+          "the calculators, unit lists and how they are arranged;",
+          "photos, videos and graphics we produced;",
+          "the PaceLand name, logo, slogan, visual identity and website design."
+        ]) + `
+<p>These are protected by the Vietnamese Law on Intellectual Property. Copyright exists from the moment a work is created, whether or not it is registered.</p>`],
+        ["others", "What belongs to others", dsPl([
+          "Project names, logos, renderings, floor plans and sales documents belong to the developers or other rights holders. We use them to present the projects.",
+          'Map data belongs to <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap contributors</a> (ODbL licence), Overture Maps, Google Open Buildings, Microsoft and Copernicus. Satellite images belong to Esri, Maxar and Earthstar Geographics.',
+          "Open-source libraries such as three.js, and fonts, follow their own licences.",
+          "Images and figures quoted from the press and state documents belong to the source named beside them."
+        ])],
+        ["allowed", "What you may do", dsPl([
+          "Read and use the content for your own research.",
+          "Link to any page.",
+          "Quote a short passage, or post a screenshot of a 3D map, with credit to paceland.vn and the logo left in place.",
+          "Search engines and AI assistants may read, summarise and cite public content with credit to paceland.vn."
+        ])],
+        ["permission", "What needs our written permission", dsPl([
+          "Copying, translating or republishing an article in full or in large part.",
+          "Downloading, extracting, modifying or rebuilding a 3D map, model, code or unit list for use elsewhere.",
+          "Embedding a PaceLand page or 3D map in another website or app.",
+          "Using our content for resale or to advertise someone else."
+        ]) + `
+<p>Write to ${MAIL_PL} with the part you want to use and where it will appear.</p>
+<p>You may not remove our logo, name or source line; use our name, logo, or an advisor's photo or certificate number to pass as PaceLand; harvest contact details of advisors or clients; or interfere with the site.</p>`],
+        ["information", "About the information here", dsPl([
+          "It is for reference. It is not an offer, a contract, or legal, tax or investment advice.",
+          "Prices, areas, progress, policies and availability follow the developer's documents at the time of the transaction.",
+          "3D models are illustrations. Views, distances and sizes may differ from reality.",
+          "Calculator results are estimates.",
+          "PaceLand is an advisory firm, not the developer of the projects shown here."
+        ]) + `
+<p>If something is wrong or out of date, tell us at ${MAIL_PL}.</p>`],
+        ["infringement", "If rights are infringed", `
+<p>Where our content is used without permission we may ask for its removal, ask the platform to remove it, and seek protection and damages under the Law on Intellectual Property.</p>
+<p>If your own image, document or name appears here wrongly, send the page link and proof of your rights to ${MAIL_PL}. We will check, then correct or remove it.</p>`],
+        ["law", "Governing law", `
+<p>Vietnamese law applies. In a dispute we talk first; if that fails, the competent court in Ho Chi Minh City decides. We may update these terms, and the date in force is at the top of this page.</p>`]
+      ]
+    })
   }
 ];
 

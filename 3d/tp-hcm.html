@@ -121,7 +121,9 @@ form textarea { min-height: 84px; resize: vertical; }
 form input:focus, form textarea:focus { outline: 2px solid var(--red); outline-offset: 0; border-color: var(--red); }
 form .bay { position: absolute; left: -9999px; }
 form .ket { grid-column: 1 / -1; font-size: 14px; line-height: 1.6; color: var(--ink-soft); }
+form .ket:empty { display: none; }
 form .ket.loi { color: var(--red-deep); font-weight: 600; }
+form .dong-y { grid-column: 1 / -1; font-size: 14px; line-height: 1.6; color: var(--ink-soft); }
 form button[disabled] { opacity: 0.6; cursor: default; }
 .xong { font-size: 17px; line-height: 1.6; }
 
@@ -178,6 +180,7 @@ form button[disabled] { opacity: 0.6; cursor: default; }
 (function () {
   var id = document.currentScript.getAttribute("data-ga4");
   if (!id) return;
+  try { if (localStorage.getItem("pl_tat_do") === "1") return; } catch (e) {}   /* khách đã tắt đo lường ở trang Chính sách bảo mật */
   var s = document.createElement("script");
   s.async = true;
   s.src = "https://www.googletagmanager.com/gtag/js?id=" + encodeURIComponent(id);
@@ -263,13 +266,15 @@ form button[disabled] { opacity: 0.6; cursor: default; }
       <label class="ca">Khu vực hoặc dự án anh/chị quan tâm<textarea name="ghi_chu" maxlength="300"></textarea></label>
       <label class="bay" aria-hidden="true">Website<input name="website" tabindex="-1" autocomplete="off"></label>
       <button class="chinh" type="submit">Gửi câu hỏi</button>
-      <p class="ket" role="status">Bằng việc gửi, anh/chị đồng ý để PaceLand liên hệ tư vấn. PaceLand không chia sẻ thông tin của anh/chị cho bên thứ ba.</p>
+      <p class="ket" role="status"></p>
+      <p class="dong-y">Bằng việc gửi, anh/chị đồng ý để PaceLand liên hệ tư vấn theo <a href="/chinh-sach-bao-mat.html" target="_blank" rel="noopener">Chính sách bảo mật</a>.</p>
     </form>
   </section>
 </main>
 <footer class="chan"><div>
   <img src="/assets/img/logo-white.png" alt="PaceLand" loading="lazy">
-  <p>Công Ty Cổ Phần Đầu Tư Pace Land · 35 Đường số 36, Khu phố 2, P. Bình Trưng, TP. Thủ Đức, TP.HCM<br><a href="/index.html">paceland.vn</a> · <a href="/du-an.html">Danh mục dự án</a> · <a href="/lien-he.html">Liên hệ</a></p>
+  <p>Công Ty Cổ Phần Đầu Tư Pace Land · 35 Đường số 36, Khu phố 2, P. Bình Trưng, TP. Thủ Đức, TP.HCM<br><a href="/index.html">paceland.vn</a> · <a href="/du-an.html">Danh mục dự án</a> · <a href="/lien-he.html">Liên hệ</a> · <a href="/chinh-sach-bao-mat.html">Chính sách bảo mật</a> · <a href="/dieu-khoan-su-dung.html">Điều khoản sử dụng và quyền sở hữu</a></p>
+  <p>© Công Ty Cổ Phần Đầu Tư Pace Land. Bản đồ 3D, giao diện và bài viết trên trang này thuộc quyền sở hữu của PaceLand. Tên, hình ảnh, tài liệu dự án thuộc chủ đầu tư; dữ liệu nền bản đồ thuộc các nguồn ghi ở trên.</p>
   <p>Trang mang tính giới thiệu, không phải văn bản chào bán hay hợp đồng. Bản đồ dựng từ dữ liệu mở, không thay cho bản đồ quy hoạch hay hồ sơ địa chính; thông tin dự án theo văn bản của chủ đầu tư tại thời điểm giao dịch.</p>
 </div></footer>
 <div class="float-contact"><!--pr:lien-he--><a class="fc-zalo pulse" href="https://zalo.me/0903983737" target="_blank" rel="noopener" aria-label="Chat Zalo"><span class="float-label">Chat Zalo</span><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 5.94 2 10.8c0 2.78 1.46 5.25 3.74 6.86-.13.94-.5 2.2-1.32 3.06-.2.21-.06.55.23.5 1.74-.27 3.2-1.02 4.04-1.56.74.16 1.52.24 2.31.24 5.52 0 10-3.94 10-8.8S17.52 2 12 2z"/></svg></a><a class="fc-phone" href="tel:0903983737" aria-label="Gọi điện thoại"><span class="float-label">Gọi 0903 983 737</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg></a><!--/pr:lien-he--></div>
@@ -300,6 +305,7 @@ form button[disabled] { opacity: 0.6; cursor: default; }
   function doc(kho, ten) { try { return JSON.parse(window[kho].getItem(ten) || "null"); } catch (e) { return null; } }
   function cat_(kho, ten, v) { try { window[kho].setItem(ten, JSON.stringify(v)); } catch (e) {} }
   (function () {
+    try { if (localStorage.getItem("pl_tat_do") === "1") return; } catch (e) {}
     var qs = new URLSearchParams(location.search), co = {}, has = false, ref = document.referrer || "";
     ["utm_source", "utm_medium", "utm_campaign", "utm_term", "utm_content", "gclid", "fbclid", "ttclid", "msclkid"].forEach(function (k) { var v = qs.get(k); if (v) { co[k] = String(v).slice(0, 150); has = true; } });
     var dau = { landing: location.pathname, ts: new Date().toISOString() };
@@ -339,7 +345,7 @@ form button[disabled] { opacity: 0.6; cursor: default; }
   }, { threshold: [0, 0.5, 0.9, 1] }).observe(vung);
 
   /* ---------- Form: ô ẩn có chữ hoặc gửi trong 3 giây đầu thì coi là bot, giống initForms() của main.js ---------- */
-  var f = document.getElementById("form-hoi"), ket = f.querySelector(".ket"), ghiChu = ket.textContent;
+  var f = document.getElementById("form-hoi"), ket = f.querySelector(".ket");
   function bao(t, loi) { ket.textContent = t; ket.classList.toggle("loi", !!loi); }
   f.addEventListener("submit", function (e) {
     e.preventDefault();
@@ -347,7 +353,7 @@ form button[disabled] { opacity: 0.6; cursor: default; }
     if (so.replace(/\D/g, "").length < 9) { bao("Anh/chị ghi giúp số điện thoại đủ số để PaceLand gọi lại.", 1); x.phone.focus(); return; }
     if (cat(x.website.value, 9) || Date.now() - VAO < 3000) return;
     if (!FORM) { bao("Form đang tạm dừng. Anh/chị bấm nút gọi hoặc Zalo ở góc phải giúp PaceLand.", 1); return; }
-    var goi = { source: "ban-do-3d-tp-hcm", name: cat(x.name.value, 80), phone: so, ghi_chu: cat(x.ghi_chu.value, 300), dang_xem: location.hash.slice(1), page: location.pathname, utm: JSON.stringify(doc("localStorage", "pl_utm") || {}), sentAt: new Date().toISOString() };
+    var goi = { source: "ban-do-3d-tp-hcm", name: cat(x.name.value, 80), phone: so, ghi_chu: cat(x.ghi_chu.value, 300), dang_xem: location.hash.slice(1), page: location.pathname, utm: JSON.stringify(doc("localStorage", "pl_utm") || {}), sentAt: new Date().toISOString(), dong_y: "Chính sách bảo mật, bản 01/01/2027" };
     var fd = new FormData(); Object.keys(goi).forEach(function (k) { if (goi[k]) fd.append(k, goi[k]); });
     nut.disabled = true; bao("Đang gửi…");
     fetch(FORM, { method: "POST", body: fd, headers: { Accept: "application/json" } }).then(function (r) { return r.ok; }, function () { return false; }).then(function (ok) {
@@ -357,7 +363,7 @@ form button[disabled] { opacity: 0.6; cursor: default; }
       var p = document.createElement("p"); p.className = "xong"; p.setAttribute("role", "status"); p.tabIndex = -1; p.textContent = "PaceLand đã nhận câu hỏi. Cố vấn sẽ gọi lại theo số anh/chị vừa để."; f.replaceWith(p); p.focus();
     });
   });
-  f.addEventListener("input", function () { if (ket.classList.contains("loi")) bao(ghiChu); });
+  f.addEventListener("input", function () { if (ket.classList.contains("loi")) bao(""); });
 
   /* Bấm nút gọi / Zalo: gửi phone_click / zalo_click giống initClickTracking() của main.js ở các trang khác */
   document.addEventListener("click", function (e) {

@@ -111,7 +111,7 @@
 .lp-form-card .note { font-size: 0.84rem; color: var(--muted); margin-bottom: 1.15rem; }
 .lp-form-card .form-field { margin-bottom: 0.9rem; }
 .lp-form-card .btn { width: 100%; justify-content: center; }
-.lp-form-card .priv { margin-top: 0.7rem; font-size: 0.72rem; color: var(--muted); text-align: center; }
+.lp-form-card .priv { margin-top: 0.7rem; font-size: 0.76rem; line-height: 1.55; color: var(--ink-soft); text-wrap: balance; text-align: center; }
 
 /* ---------- Section chung ---------- */
 .lp-kicker { max-width: 760px; }
@@ -195,6 +195,7 @@
 .lp-footer img { height: 40px; width: auto; }
 .lp-footer p { font-size: 0.8rem; line-height: 1.7; margin: 0; max-width: 60ch; }
 .lp-footer a { color: var(--gold-soft); }
+.lp-footer .lp-phap-ly { flex: 1 1 100%; max-width: none; }
 
 /* Sticky CTA mobile */
 .lp-sticky {
