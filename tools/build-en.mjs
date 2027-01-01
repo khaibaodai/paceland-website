@@ -1603,7 +1603,7 @@ const PAGES = [
           ["Ask about a partnership", "Name, phone number, email, current role."],
           ["Subscribe to the newsletter", "Email."],
           ["Send any form", "The page, the time, and how you reached the site (campaign name, referring page, first page opened)."],
-          ["Browse the site", "Pages viewed, device type, browser, approximate area from your IP address, taps on call or Zalo."]
+          ["Browse the site", "Pages viewed, device type, browser, approximate area from your IP address, taps on call, Zalo and the 3D map buttons."]
         ]) + `
 <p>We never ask for identity card, bank account or card numbers on this site. If someone using our name does, call ${TEL_PL} to check.</p>
 <p>The loan, cash flow and feng shui calculators run on your own device. What you type there is not sent to us.</p>`],
