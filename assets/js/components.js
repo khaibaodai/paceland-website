@@ -182,6 +182,8 @@ var CAP_EN = {
   "/masteri-ct2.html": "/en/masteri-ct2.html",
   "/du-an/the-global-city.html": "/en/the-global-city.html",
   "/lien-he.html": "/en/contact.html",
+  "/chinh-sach-bao-mat.html": "/en/privacy.html",
+  "/dieu-khoan-su-dung.html": "/en/terms.html",
   "/du-an/the-berkley.html": "/en/the-berkley.html",
   "/du-an/eaton-park.html": "/en/eaton-park.html",
   "/du-an/gladia-heights.html": "/en/gladia-heights.html",
