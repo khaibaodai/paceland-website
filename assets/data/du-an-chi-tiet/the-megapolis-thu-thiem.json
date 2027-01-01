@@ -1,15 +1,21 @@
 {
- "capNhat": "2026-09-15",
+ "capNhat": "2027-01-01",
  "tongQuan": {
-  "intro": "The Megapolis Thủ Thiêm là tên thị trường đang gọi khu đô thị phức hợp mà SonKim Land đề xuất dựng trên và quanh ga Thủ Thiêm; trong mọi công bố, chủ đầu tư dùng tên **Khu đô thị phức hợp Ga Thủ Thiêm**. Ga nằm trên khu đất 17,2 ha giữa đại lộ Mai Chí Thọ và đường Lương Định Của, kề nút giao An Phú, thuộc phường Bình Trưng (đất An Phú, Quận 2 cũ). Đây là điểm cuối của đường sắt tốc độ cao Bắc – Nam, ga cuối metro số 2 đoạn Bến Thành – Thủ Thiêm và ga đầu tuyến Thủ Thiêm – Long Thành. SonKim Land giới thiệu ý tưởng ngày 17/5/2026 với **550.000 m²** thương mại, văn phòng hạng A, khách sạn, MICE và không gian công cộng, cộng phần nhà ở tổng quy mô gần 4.000 căn. Dự án đang ở bước đề xuất: chưa có chủ trương đầu tư, chưa có giá, chưa mở bán.",
+  "intro": "Metronas Thủ Thiêm là tên chính thức của khu đô thị phức hợp cạnh ga Thủ Thiêm mà lâu nay thị trường gọi là **The Megapolis Thủ Thiêm**. SonKim Land [công bố tên này sáng 14/12/2026](https://baophapluat.vn/metronas-thu-thiem-tu-tam-diem-giao-thong-den-bieu-tuong-do-thi-ket-noi-toan-cau.html), cùng lúc với phân khu căn hộ đầu tiên là **The Orbis**, gồm hai tháp dự kiến cao 53 và 60 tầng. Dự án nằm giữa đại lộ Mai Chí Thọ và đường Lương Định Của, gần nút giao An Phú. Tính đến 1/1/2027, SonKim Land chưa công bố ngày khởi công, ngày mở bán và bảng giá.",
   "thongSo": [
    {
-    "label": "Tên thương mại",
-    "value": "The Megapolis Thủ Thiêm (tên thị trường); chủ đầu tư gọi là Khu đô thị phức hợp Ga Thủ Thiêm"
+    "label": "Tên gọi",
+    "value": "Metronas Thủ Thiêm; tên trước đây: The Megapolis Thủ Thiêm, Khu đô thị phức hợp Ga Thủ Thiêm",
+    "note": "CafeLand và một số môi giới còn ghi là The Metropolis"
    },
    {
-    "label": "Chủ đầu tư đề xuất",
-    "value": "Công ty Cổ phần Bất động sản Sơn Kim (SonKim Land), thành lập tháng 12/2007, thuộc Sơn Kim Group"
+    "label": "Đơn vị phát triển",
+    "value": "Công ty Cổ phần Bất động sản Sơn Kim (SonKim Land), thuộc Sơn Kim Group"
+   },
+   {
+    "label": "Đơn vị ký hợp đồng bán",
+    "value": "Chưa công bố",
+    "note": "Anh/chị nên hỏi tên công ty này trước tiên"
    },
    {
     "label": "Đối tác nghiên cứu",
@@ -17,31 +23,42 @@
    },
    {
     "label": "Vị trí",
-    "value": "Khu đất ga Thủ Thiêm, giữa đại lộ Mai Chí Thọ và đường Lương Định Của, kề nút giao An Phú, phường Bình Trưng (An Phú, Quận 2 cũ), TP.HCM"
+    "value": "Giữa đại lộ Mai Chí Thọ và đường Lương Định Của, cạnh ga Thủ Thiêm, phường An Khánh (Quận 2 cũ), TP.HCM",
+    "note": "Phần lớn khu ga thuộc phường Bình Trưng kế bên"
    },
    {
     "label": "Loại hình",
-    "value": "Khu đô thị phức hợp gắn nhà ga (TOD): thương mại, văn phòng hạng A, khách sạn, MICE, căn hộ, không gian công cộng"
+    "value": "Khu phức hợp gắn nhà ga (TOD): căn hộ, thương mại, văn phòng hạng A, khách sạn, MICE"
    },
    {
-    "label": "Mô hình",
-    "value": "SonKim Land gọi là TOD 5.0: nhà ga, kết nối công trình, thành phố, không gian xanh và yếu tố trải nghiệm"
+    "label": "Phân khu đầu tiên",
+    "value": "The Orbis: 2 tháp, dự kiến 53 và 60 tầng",
+    "note": "Khối đế có cửa hàng, khách sạn khoảng 128 phòng và bãi đậu xe"
    },
    {
-    "label": "Diện tích khu đất ga",
-    "value": "17,2 ha theo quy hoạch; diện tích riêng của khu đô thị chưa công bố"
+    "label": "Loại căn ở The Orbis",
+    "value": "1–4 phòng ngủ, duplex, penthouse",
+    "note": "Diện tích sử dụng tham khảo từ 42 đến 902 m², theo CafeLand 12/2026"
    },
    {
-    "label": "Thương mại, văn phòng, dịch vụ",
-    "value": "Khoảng 550.000 m² (đề xuất)"
+    "label": "Quy mô nhà ở cả khu",
+    "value": "Gần 4.000 căn, giai đoạn đầu khoảng 1.000 căn",
+    "note": "Dự kiến, SonKim Land công bố 31/5/2026"
    },
    {
-    "label": "Quy mô nhà ở",
-    "value": "Gần 4.000 căn; giai đoạn đầu dự kiến giới thiệu khoảng 1.000 căn (SonKim Land, 31/5/2026)"
+    "label": "Thương mại, dịch vụ",
+    "value": "Khoảng 550.000 m² sàn",
+    "note": "Dự kiến, theo tài liệu giới thiệu"
    },
    {
-    "label": "Đường sắt qua ga",
-    "value": "Đường sắt tốc độ cao Bắc – Nam (ga cuối) · metro số 2 Bến Thành – Thủ Thiêm (ga ST06E) · đường sắt Thủ Thiêm – Long Thành (ga đầu)"
+    "label": "Diện tích đất",
+    "value": "Chủ đầu tư chưa công bố",
+    "note": "Con số 86.257 m² hay gặp được giải thích ở mục so sánh bên dưới"
+   },
+   {
+    "label": "Thiết kế The Orbis",
+    "value": "DP Architects (Singapore)",
+    "note": "Theo tài liệu mặt bằng CafeLand dẫn"
    },
    {
     "label": "Ý tưởng quy hoạch",
@@ -56,84 +73,88 @@
     "value": "Arup (Anh)"
    },
    {
-    "label": "Giới thiệu ý tưởng",
-    "value": "17/5/2026, JW Marriott Saigon"
+    "label": "Đường sắt qua ga",
+    "value": "Đường sắt tốc độ cao Bắc – Nam (ga cuối) · metro số 2 Bến Thành – Thủ Thiêm (ga ST06E) · đường sắt Thủ Thiêm – Long Thành (ga đầu)"
    },
    {
     "label": "Tình trạng",
-    "value": "Đề xuất ý tưởng; lấy ý kiến khách hàng về thiết kế căn 4 phòng ngủ từ 13/6/2026; chưa có chủ trương đầu tư, chưa mở bán"
+    "value": "Đã công bố tên, phân khu đầu tiên và nhà mẫu; chưa có ngày khởi công, ngày mở bán, bảng giá"
    }
   ],
   "chiSo": [
    {
-    "label": "Khu đất ga",
-    "value": "17,2 ha",
-    "note": "giữa Mai Chí Thọ và Lương Định Của"
+    "label": "The Orbis",
+    "value": "2 tháp",
+    "note": "dự kiến 53 và 60 tầng"
    },
    {
-    "label": "Thương mại – văn phòng – dịch vụ",
-    "value": "550.000 m²",
-    "note": "đề xuất tháng 5/2026"
+    "label": "Căn hộ cả khu",
+    "value": "≈ 4.000",
+    "note": "dự kiến; đợt đầu khoảng 1.000 căn"
    },
    {
     "label": "Đường sắt qua ga",
     "value": "3 tuyến",
-    "note": "1 đã khởi công, 2 đang làm thủ tục"
+    "note": "1 đã khởi công, 2 đang chuẩn bị"
    },
    {
-    "label": "Căn hộ dự kiến",
-    "value": "≈ 4.000",
-    "note": "đợt đầu khoảng 1.000 căn"
+    "label": "Ngày mở bán",
+    "value": "Chưa có",
+    "note": "tính đến 1/1/2027"
    }
   ]
  },
  "tienDo": {
-  "capNhat": "Tháng 9/2026",
-  "intro": "Chưa có công trường của khu đô thị. Thứ đang có là các mốc đã công bố; chúng tôi xếp theo ngày để anh/chị thấy việc nào đã xong, việc nào mới là thủ tục:",
+  "capNhat": "Tháng 12/2026",
+  "intro": "Dự án mới có các mốc trên giấy, chưa có ngày khởi công. Chúng tôi xếp theo ngày để anh/chị thấy việc nào đã xong, việc nào còn chờ:",
   "moc": [
+   {
+    "label": "20/11/2024",
+    "value": "TP Thủ Đức (cũ) chấp thuận chủ trương đầu tư dự án 8,96 ha của Công ty Sun City tại phường An Khánh"
+   },
    {
     "label": "30/11/2024",
     "value": "Quốc hội thông qua Nghị quyết 172/2024/QH15: ga Thủ Thiêm là điểm cuối đường sắt tốc độ cao Bắc – Nam"
    },
    {
-    "label": "11/6/2025",
-    "value": "Quyết định 1125/QĐ-TTg duyệt quy hoạch chung TP.HCM đến 2040: nâng cấp ga Thủ Thiêm, có tuyến Thủ Thiêm – Long Thành"
-   },
-   {
     "label": "29/4/2026",
-    "value": "Khởi công metro số 2 đoạn Bến Thành – Thủ Thiêm: 6,2 km đi ngầm, 6 ga, hoàn thành dự kiến 2030"
+    "value": "Khởi công metro số 2 đoạn Bến Thành – Thủ Thiêm"
    },
    {
     "label": "17/5/2026",
-    "value": "SonKim Land giới thiệu ý tưởng Khu đô thị phức hợp Ga Thủ Thiêm tại JW Marriott Saigon"
-   },
-   {
-    "label": "20/5/2026",
-    "value": "TP.HCM nêu hướng khai thác không gian phía trên ga làm tổ hợp đa chức năng và sẽ thi tuyển phương án kiến trúc"
+    "value": "SonKim Land giới thiệu ý tưởng Khu đô thị phức hợp Ga Thủ Thiêm"
    },
    {
     "label": "13/6/2026",
-    "value": "SonKim Land lấy ý kiến khách hàng về thiết kế căn 4 phòng ngủ của toà tháp đầu tiên"
+    "value": "SonKim Land lấy ý kiến khách hàng về thiết kế căn 4 phòng ngủ của tòa tháp đầu tiên"
    },
    {
     "label": "9/9/2026",
-    "value": "Ký biên bản ghi nhớ MTR – SonKim Land – Gamuda Land tại Hồng Kông; cùng ngày Bộ Xây dựng đặt mục tiêu khởi công đường sắt tốc độ cao tháng 12/2027"
+    "value": "Ký biên bản ghi nhớ MTR – SonKim Land – Gamuda Land tại Hồng Kông"
    },
    {
-    "label": "12/9/2026",
-    "value": "UBND TP.HCM yêu cầu trình HĐND phương án đầu tư tuyến Thủ Thiêm – Long Thành trong tháng 9/2026"
+    "label": "7/12/2026",
+    "value": "Hai phường An Khánh, Bình Trưng lấy ý kiến người dân về quy hoạch 1/2000 khu TOD 246,44 ha quanh ga"
+   },
+   {
+    "label": "14/12/2026",
+    "value": "Công bố tên Metronas Thủ Thiêm và phân khu The Orbis"
    },
    {
     "label": "Chưa có",
-    "value": "Chủ trương đầu tư khu đô thị, kết quả thi tuyển kiến trúc ga, ngày khởi công, bảng giá"
+    "value": "Ngày khởi công, ngày mở bán, bảng giá, ngày bàn giao"
    }
   ],
-  "note": "Anh/chị muốn xem tận nơi, chúng tôi đưa đi 2 chỗ: khu đất ga Thủ Thiêm ở nút giao An Phú (đang rào tôn, chưa xây) và The Metropole Thủ Thiêm — dự án SonKim Land đã bàn giao, để hình dung chuẩn hoàn thiện của họ. Đi xem không mất phí.",
+  "note": "Anh/chị muốn xem tận nơi, chúng tôi đưa đi hai chỗ: khu đất cạnh ga Thủ Thiêm và The Metropole Thủ Thiêm, dự án SonKim Land đã bàn giao ba phân khu, để hình dung chuẩn hoàn thiện của họ. Đi xem không mất phí.",
   "image": "assets/img/du-an/the-megapolis-thu-thiem-tien-do.webp"
  },
  "viTri": {
-  "intro": "Khu đất ga Thủ Thiêm nằm giữa đại lộ Mai Chí Thọ và đường Lương Định Của, kề nút giao An Phú — chỗ cao tốc TP.HCM – Long Thành – Dầu Giây nối vào Mai Chí Thọ để về Quận 1 cũ qua hầm Thủ Thiêm. Khoảng cách đường bộ dưới đây chúng tôi đo trên bản đồ và làm tròn; khoảng cách đường sắt lấy theo hồ sơ từng tuyến.",
+  "intro": "Khu đất nằm giữa đại lộ Mai Chí Thọ và đường Lương Định Của, kề nút giao An Phú, chỗ cao tốc TP.HCM – Long Thành – Dầu Giây nối vào Mai Chí Thọ để về Quận 1 cũ qua hầm Thủ Thiêm. Khoảng cách đường bộ dưới đây chúng tôi đo trên bản đồ và làm tròn; khoảng cách đường sắt lấy theo hồ sơ từng tuyến.",
   "khoangCach": [
+   {
+    "label": "Ranh nhà ga Thủ Thiêm",
+    "value": "≈ 240 m từ đất The Orbis, đường chim bay"
+   },
    {
     "label": "Nút giao An Phú",
     "value": "Kề khu đất"
@@ -152,10 +173,10 @@
    },
    {
     "label": "Ga Bến Thành (metro số 2, đang xây)",
-    "value": "6,2 km, 6 ga ngầm"
+    "value": "≈ 6,8 km, 6 ga ngầm"
    },
    {
-    "label": "Sân bay Long Thành (đường sắt Thủ Thiêm – Long Thành, đang làm thủ tục)",
+    "label": "Sân bay Long Thành (đường sắt Thủ Thiêm – Long Thành, chưa khởi công)",
     "value": "46,44 km, ≈ 30 phút tàu theo SonKim Land"
    },
    {
@@ -177,12 +198,12 @@
   ],
   "diem": [
    {
-    "title": "Ga đầu mối 3 tuyến, mỗi tuyến 1 mốc khác nhau",
-    "text": "Metro số 2 đoạn Bến Thành – Thủ Thiêm đã khởi công 29/4/2026, hoàn thành dự kiến 2030. Tuyến Thủ Thiêm – Long Thành dài 46,44 km, 18 ga, đang chờ HĐND TP.HCM thông qua phương án đầu tư (kỳ họp tháng 9/2026), chưa khởi công. Đường sắt tốc độ cao Bắc – Nam 1.541 km, 350 km/h, lấy ga Thủ Thiêm làm điểm cuối theo Nghị quyết 172/2024/QH15; Bộ Xây dựng đặt mục tiêu khởi công tháng 12/2027."
+    "title": "Ba tuyến đường sắt, ba mốc khác nhau",
+    "text": "Metro số 2 đoạn Bến Thành – Thủ Thiêm đã khởi công 29/4/2026, kế hoạch [vận hành từ quý III/2030](https://tuoitre.vn/1832-ti-dong-boi-thuong-giai-phong-mat-bang-metro-so-2-ben-thanh-thu-thiem-100261024175505815.htm). Tuyến Thủ Thiêm – Long Thành dài 46,44 km được thành phố [đặt mục tiêu khởi công tháng 2/2027](https://vietnam.vn/tien-do-8-tuyen-metro-trong-diem-tai-tp-hcm-ba-tuyen-du-kien-khoi-cong-ngay-4-1-2027), nhưng tới cuối tháng 12/2026 [chưa bồi thường giải phóng mặt bằng](https://nguoiquansat.vn/tuyen-metro-thu-thiem-long-thanh-cham-tien-do-khoi-cong-so-xay-dung-tp-hcm-chi-ro-vuong-mac-334870.html). Đường sắt tốc độ cao Bắc – Nam [lùi mục tiêu khởi công về cuối năm 2028](https://e.vnexpress.net/news/news/traffic/north-south-high-speed-railway-construction-targeted-for-late-2028-5148705.html), cơ bản hoàn thành năm 2035."
    },
    {
-    "title": "Thành phố muốn đặt tổ hợp thương mại lên trên ga",
-    "text": "Ngày 20/5/2026, UBND TP.HCM nêu hướng khai thác không gian phía trên ga Thủ Thiêm làm tổ hợp đa chức năng và sẽ thi tuyển phương án kiến trúc; Bộ Xây dựng ủng hộ. Ga metro ST06E giai đoạn đầu có 1 tầng ngầm và 1 tầng nổi; tuyến Thủ Thiêm – Long Thành chuyển từ ngầm lên cao ngay tại nút giao An Phú."
+    "title": "Quy hoạch quanh ga đang lấy ý kiến",
+    "text": "Đồ án 1/2000 rộng 246,44 ha dự kiến khoảng [124.000 dân](https://vnexpress.net/khu-tod-ga-thu-thiem-duoc-quy-hoach-thanh-do-thi-124-000-dan-5153633.html) và cho phép công trình [cao tối đa 90 tầng](https://baovanhoa.vn/tp-hcm-lay-y-kien-quy-hoach-246ha-quanh-ga-thu-thiem-de-xuat-cong-trinh-cao-90-tang.html), tập trung ở lõi ga, dọc Mai Chí Thọ và Lương Định Của. Đồ án chưa được phê duyệt, nên số tầng và chức năng từng lô còn có thể thay đổi."
    },
    {
     "title": "Đường bộ đã có sẵn, không phải chờ",
@@ -192,51 +213,67 @@
   "image": "assets/img/du-an/the-megapolis-thu-thiem-vi-tri.webp"
  },
  "tienIch": {
-  "intro": "Chưa có mặt bằng tiện ích. 5 thành phần này SonKim Land nêu trong ý tưởng tháng 5/2026 kèm phối cảnh do họ công bố — phối cảnh ý tưởng, không phải thiết kế được duyệt. Ý tưởng còn có bảo tàng nghệ thuật đương đại và dịch vụ check-in sớm, ký gửi hành lý ngay tại ga trước khi ra sân bay Long Thành.",
+  "tieuDe": "Tiện ích theo công bố của chủ đầu tư",
+  "intro": "Tờ giới thiệu The Orbis của chủ đầu tư xếp tiện ích cư dân ở tầng 7, trên mái khối đế. Phần còn lại của cả khu vẫn là ý tưởng từ tháng 5/2026: nhà ga tích hợp ba tuyến đường sắt, quảng trường và phố đi bộ có mặt nước, công viên trung tâm, bảo tàng nghệ thuật, quầy làm thủ tục bay ngay tại ga.",
   "items": [
-   "Nhà ga tích hợp 3 tuyến đường sắt",
-   "Quảng trường trung tâm kết hợp mặt nước",
-   "Tuyến phố đi bộ giữa các khối đế thương mại",
-   "Công viên trung tâm và khu rừng trong đô thị",
-   "Cụm tháp văn phòng hạng A, khách sạn, MICE và căn hộ"
+   "Hồ bơi tràn bờ, hồ trẻ em, jacuzzi",
+   "Gym, yoga, onsen, xông hơi nam nữ riêng",
+   "Golf mô phỏng, phòng game, phòng giải trí",
+   "Bếp tiệc Âu, bếp tiệc Á, sân ăn ngoài trời",
+   "Phòng đọc, phòng họp, khu làm việc chung",
+   "Phòng chơi trong nhà và sân chơi trẻ em",
+   "Vườn treo giữa thân tháp và vườn trên mái",
+   "Khu chăm sóc thú cưng ở tầng 1"
   ]
  },
  "matBang": {
-  "intro": "",
-  "diem": [],
-  "image": null
+  "tieuDe": "The Orbis, phân khu đầu tiên",
+  "intro": "The Orbis gồm hai tháp căn hộ đứng trên một khối đế chung ở mép tây khu đất, sát kênh. Theo SonKim Land, đây là phân khu [nằm xa nhà ga nhất trong tổng thể dự án](https://baophapluat.vn/metronas-thu-thiem-tu-tam-diem-giao-thong-den-bieu-tuong-do-thi-ket-noi-toan-cau.html), đổi lại yên tĩnh và nhiều cây xanh hơn.",
+  "image": {
+   "src": "https://khaibaodai.github.io/paceland-3d/tp-hcm/ho-so/metronas.webp",
+   "w": 1600,
+   "h": 900,
+   "alt": "Mô hình 3D minh họa hai tháp The Orbis của Metronas Thủ Thiêm, dự kiến cao 53 và 60 tầng, bên kênh và đại lộ Mai Chí Thọ",
+   "note": "Mô hình minh họa do PaceLand dựng từ mặt bằng và phối cảnh đã công bố, [xem trên bản đồ 3D TP.HCM](/3d/tp-hcm.html#metronas). Chiều cao tháp đo trên phối cảnh, chưa phải số của chủ đầu tư."
+  },
+  "diem": [
+   "**Tầng 1 và 2:** cửa hàng mặt phố, sảnh riêng của từng tháp và sảnh khách sạn; tài liệu giới thiệu có cầu ở tầng 2 nối sang ga.",
+   "**Tầng 3 đến 6:** khách sạn và bãi đậu xe trong khối đế.",
+   "**Tầng 7:** tầng tiện ích cho cư dân, có hồ bơi.",
+   "**Từ tầng 8 trở lên:** căn hộ, tháp 1 tới tầng 53, tháp 2 tới tầng 60. Từ tầng 25 đến 58, tháp 2 có 12 căn mỗi tầng."
+  ]
  },
  "diemNoiBat": {
-  "intro": "4 điều đã có văn bản hoặc công bố, kiểm chứng được; không có dự đoán giá.",
+  "intro": "Bốn điều đã có văn bản hoặc công bố để kiểm chứng; không có dự đoán giá.",
   "items": [
    {
     "title": "Ga cuối đường sắt tốc độ cao đã có trong nghị quyết Quốc hội",
     "text": "Nghị quyết 172/2024/QH15 ngày 30/11/2024 ghi ga Thủ Thiêm là điểm cuối tuyến đường sắt tốc độ cao Bắc – Nam dài **1.541 km**. Quy hoạch chung TP.HCM đến 2040 (Quyết định 1125/QĐ-TTg, 11/6/2025) xếp ga Thủ Thiêm vào nhóm ga lớn cần nâng cấp. 2 văn bản này anh/chị tra được trên Cổng thông tin Chính phủ; chúng tôi gửi bản PDF khi cần."
    },
    {
-    "title": "1 trong 3 tuyến đã động thổ",
-    "text": "Metro số 2 đoạn Bến Thành – Thủ Thiêm khởi công ngày 29/4/2026: 6,2 km đi ngầm, 6 ga, tổng mức đầu tư **khoảng 46.300 tỷ đồng**, nhà đầu tư Đại Quang Minh theo hợp đồng BT, hoàn thành dự kiến 2030. 2 tuyến còn lại mới ở bước thủ tục."
+    "title": "Một trong ba tuyến đã động thổ",
+    "text": "Metro số 2 đoạn Bến Thành – Thủ Thiêm khởi công ngày 29/4/2026, tổng vốn **khoảng 36.744 tỷ đồng**, do Đại Quang Minh đầu tư theo hợp đồng BT, kế hoạch vận hành từ quý III/2030. Cuối năm 2026 dự án vẫn đang hoàn thiện thiết kế và đàm phán hợp đồng. Hai tuyến còn lại mới ở bước thủ tục."
    },
    {
     "title": "Đội tư vấn và đối tác vận hành có tên cụ thể",
     "text": "Nikken Sekkei làm ý tưởng quy hoạch, Nippon Koei làm nhà ga, Arup làm giao thông và kết nối. MTR — đơn vị vận hành đường sắt Hồng Kông **hơn 45 năm**, quen cách lấy dòng khách của nhà ga nuôi bất động sản quanh ga — ký biên bản ghi nhớ cùng nghiên cứu với SonKim Land ngày 9/9/2026. Biên bản này là văn bản nghiên cứu, không phải hợp đồng đầu tư."
    },
    {
-    "title": "Chủ đầu tư có nhà thật ngay Thủ Thiêm để đối chiếu",
-    "text": "SonKim Land đã bàn giao The Galleria Residence (từ 7/2021), The Crest Residence và The Opera Residence trong khu The Metropole Thủ Thiêm, cách khu đất ga chừng 3 km. Anh/chị muốn biết chuẩn hoàn thiện của họ thì đến xem nhà thật, không cần tin phối cảnh."
+    "title": "SonKim Land có nhà thật để đối chiếu",
+    "text": "SonKim Land đã bàn giao The Galleria Residence (từ 7/2021), The Crest Residence và The Opera Residence trong khu The Metropole Thủ Thiêm, và bàn giao những căn đầu tiên của [The Berkley](/du-an/the-berkley.html) ở Thảo Điền tháng 7/2026. Anh/chị muốn biết chuẩn hoàn thiện của họ thì đến xem nhà thật, không cần tin phối cảnh."
    }
   ]
  },
  "songODay": {
-  "intro": "Nếu tính chuyện ở, 3 điều chúng tôi nói thẳng với khách:",
+  "intro": "Nếu tính chuyện ở, ba điều chúng tôi nói thẳng với khách:",
   "items": [
    {
     "title": "Sống cùng công trường nhiều năm",
-    "text": "Người vào ở sớm sẽ ở cạnh công trường của 3 tuyến đường sắt: metro số 2 tới 2030, tuyến Thủ Thiêm – Long Thành và đường sắt tốc độ cao chưa khởi công. Đổi lại, khi các tuyến chạy, từ nhà ra ga là đi bộ."
+    "text": "Người vào ở sớm sẽ sống cạnh công trường của metro số 2 tới khoảng năm 2030, rồi tới hai tuyến chưa khởi công và các tháp tiếp theo của chính dự án. The Orbis nằm xa ga nhất nên đỡ hơn, nhưng vẫn là nhiều năm."
    },
    {
-    "title": "Tiện ích theo ý tưởng: thương mại, bảo tàng, check-in sân bay",
-    "text": "Ý tưởng SonKim Land công bố gồm 550.000 m² thương mại, văn phòng hạng A, khách sạn, trung tâm MICE, bảo tàng nghệ thuật đương đại, công viên trung tâm và dịch vụ check-in sớm, ký gửi hành lý ngay tại ga trước khi ra sân bay Long Thành. Tất cả là ý tưởng, chưa có thiết kế được duyệt."
+    "title": "Nhiều tiện ích vẫn là ý tưởng",
+    "text": "550.000 m² thương mại, văn phòng hạng A, trung tâm MICE, bảo tàng, công viên trung tâm và quầy làm thủ tục bay tại ga đều là ý tưởng SonKim Land công bố, chưa có thiết kế được duyệt và chưa có ngày mở cửa."
    },
    {
     "title": "Xung quanh là An Phú – Thảo Điền đã hình thành",
@@ -245,20 +282,20 @@
   ]
  },
  "phapLy": {
-  "intro": "Tính đến 15/9/2026, những văn bản đã có đều thuộc về nhà ga và các tuyến đường sắt; khu đô thị của SonKim Land chưa có văn bản pháp lý riêng nào được công bố.",
+  "intro": "Những văn bản liên quan mà PaceLand tìm thấy trên nguồn công khai tới ngày 1/1/2027:",
   "items": [
-   "Nghị quyết 172/2024/QH15 ngày 30/11/2024 của Quốc hội: chủ trương đầu tư đường sắt tốc độ cao Bắc – Nam, điểm cuối ga Thủ Thiêm",
-   "Quyết định 1125/QĐ-TTg ngày 11/6/2025: quy hoạch chung TP.HCM đến 2040 — nâng cấp ga Thủ Thiêm, tuyến Thủ Thiêm – Long Thành, đường sắt tốc độ cao",
-   "Metro số 2 đoạn Bến Thành – Thủ Thiêm: đã khởi công 29/4/2026 theo hình thức PPP, hợp đồng BT với Đại Quang Minh",
-   "Biên bản ghi nhớ ngày 9/9/2026 giữa MTR Mobility (công ty con của MTR Corporation), SonKim Land Corporation và Gamuda Land (HCMC): cùng nghiên cứu cơ hội TOD tại Việt Nam — thông cáo MTR PR060/26",
-   "Chưa có: quyết định chấp thuận chủ trương đầu tư khu đô thị, quy hoạch 1/500, giấy phép xây dựng, văn bản đủ điều kiện bán nhà ở hình thành trong tương lai"
+   "Quyết định 15080/QĐ-UBND của TP Thủ Đức (cũ), tháng 11/2024: [chấp thuận chủ trương đầu tư](https://baodautu.vn/sun-city-duoc-chap-thuan-dau-tu-du-an-bat-dong-san-10540-ty-dong-tai-tpthu-duc-d230748.html) khu nhà ở, thương mại, văn phòng 8,96 ha tại phường An Khánh cho Công ty Sun City, vốn 10.540 tỷ đồng, [cao tối đa 35 tầng](https://fili.vn/2025/10/sonkim-land-bat-ngo-nhay-vao-du-an-sun-city-hon-10-ngan-ty-o-thu-duc-4222-1367696.htm)",
+   "TP.HCM giao SonKim Land [nghiên cứu, lập quy hoạch khoảng 29,5 ha](https://dantri.com.vn/thoi-su/uu-tien-hoan-thien-quy-hoach-ga-thu-thiem-o-tphcm-de-phat-trien-tod-20260527103510451.htm) quanh ga Thủ Thiêm, báo Dân trí ngày 27/5/2026",
+   "Nghị quyết 172/2024/QH15 và Quyết định 1125/QĐ-TTg: ga Thủ Thiêm là điểm cuối đường sắt tốc độ cao Bắc – Nam, nằm trong nhóm ga lớn cần nâng cấp",
+   "Biên bản ghi nhớ ngày 9/9/2026 giữa MTR Mobility, SonKim Land và Gamuda Land (HCMC): cùng nghiên cứu cơ hội phát triển đô thị quanh nhà ga, chưa phải hợp đồng đầu tư"
   ],
-  "note": "Nếu có ai chào bán căn hộ ở đây kèm giá và mốc bàn giao, anh/chị yêu cầu 3 thứ: bảng giá có dấu SonKim Land, quyết định chấp thuận chủ trương đầu tư và văn bản đủ điều kiện bán của Sở Xây dựng TP.HCM cho đúng toà mình mua. Chưa có 3 thứ đó thì chưa nên chuyển tiền cho bất kỳ ai; chúng tôi kiểm tra cùng anh/chị, không mất phí."
+  "note": "**Số tầng còn có thể đổi.** Quyết định năm 2024 ở trên chỉ cho cao tối đa 35 tầng, trong khi The Orbis giới thiệu 53 và 60 tầng. Nếu Metronas nằm trên khu đất này, số tầng phải chờ [quy hoạch 1/2000 đang lấy ý kiến, đề xuất tối đa 90 tầng](https://vneconomy.vn/tpho-chi-minh-lay-y-kien-quy-hoach-tod-ga-thu-thiem-voi-dien-tich-hon-246-ha.htm), hoặc một quyết định điều chỉnh. Chúng tôi chưa thấy công bố quy hoạch 1/500, giấy phép xây dựng, bảo lãnh ngân hàng hay văn bản đủ điều kiện bán của The Orbis. Danh mục tháng 10/2026 cho người nước ngoài sở hữu [có bốn dự án của SonKim Land](https://tuoitre.vn/bon-du-an-cua-sonkim-land-thuoc-danh-muc-nha-o-cho-nguoi-nuoc-ngoai-so-huu-100261016161544363.htm), chưa có Metronas. Chưa xem được văn bản đủ điều kiện bán của Sở Xây dựng cho đúng tòa mình mua thì chưa nên chuyển tiền cho bất kỳ ai."
  },
  "chuDauTu": {
   "ten": "SonKim Land (Công ty Cổ phần Bất động sản Sơn Kim)",
-  "text": "SonKim Land thành lập tháng 12/2007, là mảng bất động sản của Sơn Kim Group — tập đoàn gia đình lập năm 1993, chủ tịch hiện nay là ông Nguyễn Hoàng Tuấn. Ở khu Đông, họ đã bàn giao Gateway Thảo Điền (436 căn, 2018), The Nassim (238 căn, 2018) và 3 giai đoạn của The Metropole Thủ Thiêm: The Galleria Residence (bàn giao từ 7/2021), The Crest Residence (240 căn) và The Opera Residence (646 căn); The Metropole do Công ty Quốc Lộc Phát làm chủ đầu tư, SonKim Land phát triển. Trong dự án ga Thủ Thiêm, đối tác nghiên cứu là MTR Corporation — vận hành đường sắt Hồng Kông hơn 45 năm — và Gamuda Land (HCMC), theo biên bản ghi nhớ ký ngày 9/9/2026.",
+  "text": "SonKim Land thành lập tháng 12/2007, là mảng bất động sản của Sơn Kim Group — tập đoàn gia đình lập năm 1993, chủ tịch hiện nay là ông Nguyễn Hoàng Tuấn. Ở khu Đông, họ đã bàn giao Gateway Thảo Điền (436 căn, 2018), The Nassim (238 căn, 2018) và 3 giai đoạn của The Metropole Thủ Thiêm: The Galleria Residence (bàn giao từ 7/2021), The Crest Residence (240 căn) và The Opera Residence (646 căn); The Metropole do Công ty Quốc Lộc Phát làm chủ đầu tư, SonKim Land phát triển. Tháng 7/2026 họ bàn giao những căn đầu tiên của The Berkley ở Thảo Điền. Với khu ga Thủ Thiêm, đối tác nghiên cứu là MTR Corporation — vận hành đường sắt Hồng Kông hơn 45 năm — và Gamuda Land (HCMC), theo biên bản ghi nhớ ký ngày 9/9/2026.",
   "daBanGiao": [
+   "The Berkley, Thảo Điền (từ 7/2026)",
    "The Opera Residence — The Metropole Thủ Thiêm",
    "The Galleria Residence — The Metropole Thủ Thiêm",
    "The Nassim, Thảo Điền",
@@ -267,20 +304,199 @@
  },
  "faq": [
   {
-   "q": "The Megapolis Thủ Thiêm đã mở bán chưa, giá bao nhiêu?",
-   "a": "Chưa. Tính đến 15/9/2026, SonKim Land mới giới thiệu ý tưởng (17/5/2026), lấy ý kiến khách hàng về thiết kế căn 4 phòng ngủ của toà tháp đầu tiên (13/6/2026) và ký biên bản ghi nhớ nghiên cứu với MTR (9/9/2026). Chưa có bảng giá, chưa có giỏ hàng, chưa có chủ trương đầu tư. Mức giá nào của The Megapolis Thủ Thiêm đang lưu hành trên mạng cũng không phải của chủ đầu tư; anh/chị đòi bảng giá có dấu SonKim Land trước khi bàn tiếp."
+   "q": "Metronas Thủ Thiêm có phải là The Megapolis Thủ Thiêm không?",
+   "a": "Phải, đó là cùng một dự án. SonKim Land công bố tên Metronas Thủ Thiêm ngày 14/12/2026 cho Khu đô thị phức hợp Ga Thủ Thiêm; trước đó thị trường gọi là The Megapolis Thủ Thiêm, có nơi ghi The Metropolis."
   },
   {
-   "q": "The Megapolis Thủ Thiêm nằm ở đâu?",
-   "a": "The Megapolis Thủ Thiêm được đề xuất dựng trên và quanh khu đất ga Thủ Thiêm rộng 17,2 ha, giữa đại lộ Mai Chí Thọ và đường Lương Định Của, kề nút giao An Phú, phường Bình Trưng (đất An Phú, Quận 2 cũ), TP.HCM. Đây là ga cuối đường sắt tốc độ cao Bắc – Nam, ga cuối metro số 2 đoạn Bến Thành – Thủ Thiêm và ga đầu tuyến Thủ Thiêm – Long Thành đi sân bay."
+   "q": "Metronas khác The Metropole Thủ Thiêm thế nào?",
+   "a": "Đây là hai dự án khác nhau, cùng do SonKim Land phát triển. The Metropole rộng 7,6 ha ở bờ sông cạnh cầu Ba Son, đã bàn giao ba phân khu và có cư dân. Metronas nằm cạnh ga Thủ Thiêm, cách đó khoảng 3,1 km đường chim bay, chưa khởi công."
   },
   {
-   "q": "The Megapolis Thủ Thiêm có phải tên chủ đầu tư đặt không?",
-   "a": "Không. Trong mọi công bố, SonKim Land gọi dự án là Khu đô thị phức hợp Ga Thủ Thiêm; The Megapolis Thủ Thiêm là tên thị trường và các trang môi giới đang dùng. Các con số về diện tích đất, tổng sàn hay số tầng đang lan truyền cũng chỉ có trên các trang đó, chưa thấy trong tài liệu chủ đầu tư, nên chúng tôi không đưa lên trang này."
+   "q": "Metronas Thủ Thiêm đã mở bán chưa, giá bao nhiêu?",
+   "a": "Tính đến 1/1/2027, SonKim Land chưa công bố ngày mở bán và bảng giá. Việc đã làm là giới thiệu thương hiệu và phân khu The Orbis hôm 14/12/2026. Mức giá đang lưu hành trên mạng đến từ các trang môi giới; anh/chị hỏi bảng giá có dấu SonKim Land trước khi bàn tiếp."
+  },
+  {
+   "q": "Metronas Thủ Thiêm nằm ở đâu?",
+   "a": "Dự án nằm giữa đại lộ Mai Chí Thọ và đường Lương Định Của, cạnh ga Thủ Thiêm và gần nút giao An Phú, TP.HCM. Hai tháp The Orbis thuộc phường An Khánh (Quận 2 cũ), còn phần lớn khu ga thuộc phường Bình Trưng kế bên."
+  },
+  {
+   "q": "The Orbis có gì?",
+   "a": "The Orbis là phân khu căn hộ đầu tiên của Metronas Thủ Thiêm, gồm hai tháp dự kiến cao 53 và 60 tầng trên một khối đế có cửa hàng, khách sạn và bãi đậu xe. Tầng 7 là hồ bơi và tiện ích cư dân, căn hộ bắt đầu từ tầng 8, có loại 1 đến 4 phòng ngủ, duplex và penthouse. Đất The Orbis cách ranh nhà ga khoảng 240 m đường chim bay."
   },
   {
    "q": "Khi nào ga Thủ Thiêm có tàu chạy?",
-   "a": "3 tuyến qua ga Thủ Thiêm — nơi The Megapolis Thủ Thiêm được đề xuất — có 3 mốc khác nhau: metro số 2 đoạn Bến Thành – Thủ Thiêm đã khởi công 29/4/2026, hoàn thành dự kiến 2030; tuyến Thủ Thiêm – Long Thành đang chờ HĐND TP.HCM thông qua phương án đầu tư trong tháng 9/2026, chưa khởi công; đường sắt tốc độ cao Bắc – Nam được Bộ Xây dựng đặt mục tiêu khởi công tháng 12/2027. Đây là mốc dự kiến của cơ quan công bố, không phải cam kết."
+   "a": "Sớm nhất là metro số 2 đoạn Bến Thành – Thủ Thiêm, khởi công 29/4/2026 và dự kiến vận hành từ quý III/2030. Tuyến Thủ Thiêm – Long Thành được đặt mục tiêu khởi công tháng 2/2027. Đường sắt tốc độ cao Bắc – Nam dự kiến khởi công cuối năm 2028 và cơ bản hoàn thành năm 2035. Đây đều là mốc dự kiến của cơ quan công bố, không phải cam kết."
   }
- ]
+ ],
+ "tenHien": "Metronas Thủ Thiêm",
+ "seo": {
+  "title": "Metronas Thủ Thiêm (The Megapolis cũ): The Orbis, pháp lý | PaceLand",
+  "desc": "Metronas Thủ Thiêm là tên mới của The Megapolis Thủ Thiêm, khu phức hợp cạnh ga Thủ Thiêm của SonKim Land: hai tháp The Orbis, pháp lý, tiến độ và bản đồ 3D.",
+  "anhAlt": "Phối cảnh ý tưởng khu đô thị phức hợp ga Thủ Thiêm do SonKim Land công bố năm 2026",
+  "anhChiaSe": "https://khaibaodai.github.io/paceland-3d/tp-hcm/ho-so/metronas-chia-se.jpg",
+  "altChiaSe": "Mô hình 3D hai tháp The Orbis của Metronas Thủ Thiêm, kèm chữ tên cũ The Megapolis, cạnh ga Thủ Thiêm và logo PaceLand"
+ },
+ "banDo3D": {
+  "url": "/3d/tp-hcm.html#metronas",
+  "label": "Xem vị trí trên bản đồ 3D"
+ },
+ "mucLuc": [
+  {
+   "ten": "The Orbis",
+   "id": "mat-bang"
+  },
+  {
+   "ten": "Diện tích đất",
+   "id": "dien-tich-dat"
+  },
+  {
+   "ten": "Tiến độ",
+   "id": "tien-do"
+  },
+  {
+   "ten": "Pháp lý",
+   "id": "phap-ly"
+  },
+  {
+   "ten": "Hỏi nhanh",
+   "id": "hoi-nhanh"
+  }
+ ],
+ "loaiCan": [
+  {
+   "name": "1 phòng ngủ",
+   "dienTich": "44,8–56,1 m²",
+   "text": "Diện tích sàn 50,2–63,2 m²."
+  },
+  {
+   "name": "2 phòng ngủ",
+   "dienTich": "63,6–95,5 m²",
+   "text": "Diện tích sàn 74,8–110,3 m²."
+  },
+  {
+   "name": "3 phòng ngủ",
+   "dienTich": "151,0–175,0 m²",
+   "text": "Diện tích sàn 172,5–206,9 m²."
+  },
+  {
+   "name": "4 phòng ngủ",
+   "dienTich": "214,2–227,5 m²",
+   "text": "Diện tích sàn 249,4–266,4 m². Bốn loại trên là diện tích sử dụng, lấy từ tài liệu mặt bằng The Orbis tháng 12/2026 do trang metronas-thuthiem.com đăng lại; con số trong hợp đồng mới là số cuối cùng."
+  }
+ ],
+ "mucRieng": [
+  {
+   "id": "dien-tich-dat",
+   "title": "8,96 ha, 17,2 ha, 29,5 ha hay 246 ha?",
+   "intro": "Tìm thông tin dự án này trên mạng, anh/chị sẽ gặp bốn con số diện tích. Mỗi số đo một thứ khác nhau, và chưa số nào được SonKim Land xác nhận là diện tích đất của Metronas.",
+   "bang": [
+    {
+     "label": "Khoảng 8,96 ha",
+     "value": "Dự án nhà ở, thương mại và văn phòng của Công ty Sun City tại phường An Khánh",
+     "note": "Được chấp thuận chủ trương đầu tư tháng 11/2024"
+    },
+    {
+     "label": "17,2 ha",
+     "value": "Nhà ga Thủ Thiêm theo quy hoạch",
+     "note": "Công trình giao thông, không phải đất xây căn hộ"
+    },
+    {
+     "label": "Khoảng 29,5 ha",
+     "value": "Khu vực thành phố giao SonKim Land nghiên cứu, lập quy hoạch quanh ga",
+     "note": "Theo báo Dân trí, 27/5/2026"
+    },
+    {
+     "label": "246,44 ha",
+     "value": "Toàn bộ khu quy hoạch TOD trong bán kính 1.000 m quanh ga",
+     "note": "187 ha thuộc phường Bình Trưng, 59 ha thuộc phường An Khánh"
+    }
+   ],
+   "note": "Con số 86.257 m² hay gặp là [tổng diện tích 45 giấy chứng nhận quyền sử dụng đất](https://vietnambusinessinsider.vn/dai-lo-mai-chi-tho-sap-co-dai-du-an-tod-moi-cua-son-kim-land-a53243.html) của khu Sun City. Công ty con của SonKim Land [nắm khoảng một phần tư vốn Sun City từ tháng 8/2025](https://fili.vn/2025/10/sonkim-land-bat-ngo-nhay-vao-du-an-sun-city-hon-10-ngan-ty-o-thu-duc-4222-1367696.htm), nhưng SonKim Land chưa nói công khai khu đất này ứng với phần nào của Metronas."
+  }
+ ],
+ "nguon": [
+  {
+   "ten": "Báo Pháp luật Việt Nam, 14/12/2026",
+   "url": "https://baophapluat.vn/metronas-thu-thiem-tu-tam-diem-giao-thong-den-bieu-tuong-do-thi-ket-noi-toan-cau.html"
+  },
+  {
+   "ten": "CafeLand, 12/2026",
+   "url": "https://cafeland.vn/du-an/metronas-thu-thiem-tphcm-6646.html"
+  },
+  {
+   "ten": "Báo Đầu tư về dự án Sun City, 11/2024",
+   "url": "https://baodautu.vn/sun-city-duoc-chap-thuan-dau-tu-du-an-bat-dong-san-10540-ty-dong-tai-tpthu-duc-d230748.html"
+  },
+  {
+   "ten": "Fili về cổ đông Sun City, 30/10/2025",
+   "url": "https://fili.vn/2025/10/sonkim-land-bat-ngo-nhay-vao-du-an-sun-city-hon-10-ngan-ty-o-thu-duc-4222-1367696.htm"
+  },
+  {
+   "ten": "Dân trí, 27/5/2026",
+   "url": "https://dantri.com.vn/thoi-su/uu-tien-hoan-thien-quy-hoach-ga-thu-thiem-o-tphcm-de-phat-trien-tod-20260527103510451.htm"
+  },
+  {
+   "ten": "VnExpress về khu TOD 246 ha, 8/12/2026",
+   "url": "https://vnexpress.net/khu-tod-ga-thu-thiem-duoc-quy-hoach-thanh-do-thi-124-000-dan-5153633.html"
+  },
+  {
+   "ten": "Báo Văn hóa, 8/12/2026",
+   "url": "https://baovanhoa.vn/tp-hcm-lay-y-kien-quy-hoach-246ha-quanh-ga-thu-thiem-de-xuat-cong-trinh-cao-90-tang.html"
+  },
+  {
+   "ten": "Tuổi Trẻ về metro số 2, 25/10/2026",
+   "url": "https://tuoitre.vn/1832-ti-dong-boi-thuong-giai-phong-mat-bang-metro-so-2-ben-thanh-thu-thiem-100261024175505815.htm"
+  },
+  {
+   "ten": "Người Quan Sát về tuyến Thủ Thiêm – Long Thành, 12/2026",
+   "url": "https://nguoiquansat.vn/tuyen-metro-thu-thiem-long-thanh-cham-tien-do-khoi-cong-so-xay-dung-tp-hcm-chi-ro-vuong-mac-334870.html"
+  },
+  {
+   "ten": "VnExpress International về đường sắt tốc độ cao, 25/11/2026",
+   "url": "https://e.vnexpress.net/news/news/traffic/north-south-high-speed-railway-construction-targeted-for-late-2028-5148705.html"
+  },
+  {
+   "ten": "Tuổi Trẻ về danh mục cho người nước ngoài, 16/10/2026",
+   "url": "https://tuoitre.vn/bon-du-an-cua-sonkim-land-thuoc-danh-muc-nha-o-cho-nguoi-nuoc-ngoai-so-huu-100261016161544363.htm"
+  },
+  {
+   "ten": "Tài liệu mặt bằng The Orbis, tháng 12/2026, do metronas-thuthiem.com đăng lại",
+   "url": ""
+  },
+  {
+   "ten": "Tờ giới thiệu The Orbis của chủ đầu tư, tháng 12/2026",
+   "url": "https://metronasthuthiem.vn/"
+  },
+  {
+   "ten": "VnEconomy về quy hoạch TOD ga Thủ Thiêm, 12/2026",
+   "url": "https://vneconomy.vn/tpho-chi-minh-lay-y-kien-quy-hoach-tod-ga-thu-thiem-voi-dien-tich-hon-246-ha.htm"
+  },
+  {
+   "ten": "Vietnam Business Insider về khu đất Sun City",
+   "url": "https://vietnambusinessinsider.vn/dai-lo-mai-chi-tho-sap-co-dai-du-an-tod-moi-cua-son-kim-land-a53243.html"
+  }
+ ],
+ "keuGoi": {
+  "tieuDe": "Hỏi PaceLand về Metronas Thủ Thiêm",
+  "moTa": "Để lại số, PaceLand báo anh/chị khi dự án có bảng giá và văn bản đủ điều kiện bán, kèm bản gốc để tự đọc. Miễn phí.",
+  "nut": "Hỏi về Metronas",
+  "form": {
+   "nhuCau": [
+    "Mua để ở",
+    "Mua để đầu tư",
+    "So sánh dự án ở Thủ Thiêm",
+    "Hỏi pháp lý dự án"
+   ],
+   "camOn": "Đã nhận thông tin. PaceLand gọi lại anh/chị trong ngày.",
+   "note": "Bằng việc gửi, anh/chị đồng ý để PaceLand liên hệ về dự án này."
+  }
+ },
+ "lienQuan": {
+  "tieuDe": "Dự án khác ở Thủ Thiêm",
+  "ids": [
+   "sarene",
+   "savila",
+   "metropole-thu-thiem"
+  ]
+ }
 }

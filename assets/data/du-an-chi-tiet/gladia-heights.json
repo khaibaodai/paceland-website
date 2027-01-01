@@ -1,5 +1,15 @@
 {
- "capNhat": "2026-09-15",
+ "capNhat": "2027-01-01",
+ "seo": {
+  "title": "Gladia Heights Khang Điền, Keppel: giá, mặt bằng | PaceLand",
+  "desc": "Gladia Heights có 3 tháp 15 tầng, 616 căn hộ trên đường Võ Chí Công, Bình Trưng. Giá tham khảo {gia}, mặt bằng, pháp lý, dự kiến bàn giao quý IV/2027.",
+  "anhChiaSe": "https://khaibaodai.github.io/paceland-3d/tp-hcm/ho-so/gladia-heights-chia-se.jpg",
+  "altChiaSe": "Phối cảnh ba tháp Gladia Heights, kèm chữ 3 tháp, 616 căn hộ, đường Võ Chí Công và logo PaceLand"
+ },
+ "banDo3D": {
+  "url": "/3d/tp-hcm.html#gladia-heights",
+  "label": "Xem vị trí trên bản đồ 3D"
+ },
  "tongQuan": {
   "intro": "Gladia Heights là phân khu căn hộ của Gladia by the Waters — khu đô thị 11,8 ha do liên doanh Keppel (Singapore) và Khang Điền phát triển trên trục Võ Chí Công, phường Bình Trưng (Bình Trưng Đông cũ), TP. Thủ Đức. Khu đất 1,26 ha có 3 mặt hướng sông, xây 3 tháp 15 tầng với **616 căn hộ** và 23 căn thương mại dịch vụ; bên ký hợp đồng với người mua là Công ty TNHH Đầu tư Kinh doanh nhà Đoàn Nguyên, pháp nhân dự án của liên doanh. Khởi công tháng 1/2026, mở bán ngày 1/8/2026, dự kiến bàn giao quý IV/2027.",
   "thongSo": [
@@ -33,7 +43,7 @@
    },
    {
     "label": "Căn mỗi tầng",
-    "value": "B1 8 căn · B2 18 căn · B3 20 căn (tầng điển hình)"
+    "value": "B1 8 căn · B2 16 căn · B3 20 căn (tầng điển hình)"
    },
    {
     "label": "Hướng nhìn",
@@ -57,7 +67,7 @@
    },
    {
     "label": "Quản lý vận hành",
-    "value": "Savills (dự kiến, theo tài liệu bán hàng)"
+    "value": "Dự kiến Savills hoặc CBRE, theo tài liệu của chủ đầu tư"
    },
    {
     "label": "Khởi công",
@@ -100,7 +110,7 @@
   "subtitle": "Đợt 1 mở bán ngày 1/8/2026 với khoảng 500 căn của 2 tháp; chủ đầu tư công bố hơn 90 % được đặt mua trong ngày. Giỏ hàng còn lại PaceLand cập nhật theo tuần; bảng dưới là chính sách chủ đầu tư áp dụng từ 3/9/2026.",
   "capNhat": "Chính sách bán hàng áp dụng từ 3/9/2026",
   "gioHang": [
-   "Tháp B2 The First: 18 căn một tầng, bàn giao hoàn thiện — 1PN 50,3–51,2 m², 2PN 71,4–72,4 m², 3PN 124,7 m² tim tường",
+   "Tháp B2 The First: 16 căn một tầng, bàn giao hoàn thiện — 1PN 50,3–51,2 m², 2PN 71,4–72,4 m², 3PN 124,7 m² tim tường",
    "Tháp B3 The Advanta: 20 căn một tầng, bàn giao tiêu chuẩn — 2PN 71,4–85,2 m², 3PN 114,9–125,3 m², 4PN 144,2 m²",
    "Giá tham khảo tháng 9/2026: từ 83 triệu/m² tim tường (bàn giao tiêu chuẩn), từ 91 triệu/m² (bàn giao hoàn thiện), chưa VAT",
    "Tháp B1 The Future (8 căn một tầng, hồ bơi và clubhouse riêng) chưa có lịch mở bán — chúng tôi báo khi chủ đầu tư công bố"
@@ -277,10 +287,10 @@
   "note": "Giá chưa gồm VAT và phí bảo trì 2 %. Chiết khấu thanh toán nhanh 12 % trừ thẳng vào giá, nên số cuối của một căn thấp hơn bảng trên nếu anh/chị chọn trả nhanh. Đơn giá tính trên diện tích tim tường — anh/chị hỏi chúng tôi diện tích thông thuỷ của đúng mã căn để so cho đúng."
  },
  "matBang": {
-  "intro": "3 tháp xếp quanh cụm hồ bơi giữa khu: B1 The Future đứng riêng phía tây với 8 căn một tầng, B2 The First 18 căn, B3 The Advanta 20 căn; sân tennis nằm giữa B1 và B2, khu thấp tầng ven sông ở phía đông. Mã căn trên mặt bằng ghi cả diện tích tim tường và thông thuỷ — anh/chị chọn tháp, chúng tôi gửi mặt bằng tầng và mặt bằng căn bản PDF.",
+  "intro": "3 tháp xếp quanh cụm hồ bơi giữa khu: B1 The Future đứng riêng phía tây với 8 căn một tầng, B2 The First 16 căn, B3 The Advanta 20 căn; sân tennis nằm giữa B1 và B2, khu thấp tầng ven sông ở phía đông. Mã căn trên mặt bằng ghi cả diện tích tim tường và thông thuỷ — anh/chị chọn tháp, chúng tôi gửi mặt bằng tầng và mặt bằng căn bản PDF.",
   "diem": [
    "B1: 8 căn một tầng, có hồ bơi Ánh Sao và clubhouse riêng",
-   "B2: 18 căn một tầng, xếp chữ L cạnh sân tennis và hồ bơi Ngân Hà",
+   "B2: 16 căn một tầng, xếp chữ L cạnh sân tennis và hồ bơi Ngân Hà",
    "B3: 20 căn một tầng, hành lang chữ U mở về hồ bơi trung tâm",
    "Căn 4 phòng ngủ đặt ở góc tháp (B1.06, B3.04); căn 3 phòng ngủ chiếm các góc còn lại",
    "Mỗi mã căn ghi 2 diện tích: tim tường và thông thuỷ, chênh khoảng 9–10 %"
@@ -314,7 +324,7 @@
   "items": [
    {
     "title": "Giấy tờ đủ trước ngày mở bán",
-    "text": "Giấy chứng nhận quyền sử dụng đất cấp ngày 7/11/2024, giấy phép xây dựng ngày 2/2/2026, văn bản đủ điều kiện bán số 26381/SXD-PTĐT của Sở Xây dựng ngày 23/7/2026 và bảo lãnh VietinBank — tất cả có trước ngày mở bán 1/8/2026. Dự án cũng nằm trong danh mục người nước ngoài được sở hữu theo văn bản 2864/UBND-ĐT ngày 9/4/2026."
+    "text": "Giấy chứng nhận quyền sử dụng đất cấp ngày 7/11/2024, công văn của Sở Xây dựng về miễn giấy phép xây dựng ngày 2/2/2026, văn bản đủ điều kiện bán số 26381/SXD-PTĐT của Sở Xây dựng ngày 23/7/2026 và bảo lãnh VietinBank — tất cả có trước ngày mở bán 1/8/2026. Dự án cũng nằm trong danh mục người nước ngoài được sở hữu theo văn bản 2864/UBND-ĐT ngày 9/4/2026."
    },
    {
     "title": "Liên doanh đã có sản phẩm bàn giao ngay bên cạnh",
@@ -353,13 +363,14 @@
    "Giấy chứng nhận quyền sử dụng đất số DQ 128066 và DQ 128067, cấp ngày 7/11/2024 cho lô B1 (2.618 m²) và lô B2N (9.994 m²)",
    "Công văn 5646/UBND-ĐTMT ngày 3/11/2012 chấp thuận đầu tư khu nhà ở Bình Trưng Đông – Cát Lái; Quyết định 436/QĐ-UBND ngày 11/2/2022 và Công văn 5312/UBND-DA ngày 19/6/2026 của UBND TP.HCM điều chỉnh chủ trương đầu tư, chấp thuận nhà đầu tư",
    "Quy hoạch chi tiết 1/500 khu nhà ở 60.732 m²: Quyết định 3952/QĐ-UBND ngày 29/3/2010, điều chỉnh cục bộ theo Quyết định 4183/QĐ-UBND ngày 6/11/2025",
-   "Công văn 2165/SXD-QLXDCT ngày 20/1/2026 thẩm định báo cáo nghiên cứu khả thi; Công văn 4151/SXD-QLXDCT ngày 2/2/2026 về giấy phép xây dựng chung cư cao tầng lô B1 và B2N",
+   "Công văn 2165/SXD-QLXDCT ngày 20/1/2026 thẩm định báo cáo nghiên cứu khả thi; Công văn 4151/SXD-QLXDCT ngày 2/2/2026: chung cư lô B1 và B2N thuộc trường hợp được miễn giấy phép xây dựng nếu làm đúng báo cáo khả thi đã thẩm định và đúng quy hoạch 1/500",
+   "VietinBank [thông báo giải chấp](https://gladiaheights.com.vn/storage/gladiaheights-thongbaogiaichap.pdf) quyền sử dụng đất hai lô B1, B2N từ ngày 6/7/2026; từ ngày 29/7/2026 ngân hàng nhận thế chấp các khoản tiền chủ đầu tư thu từ hợp đồng với người mua, không phải đất hay căn hộ",
    "Văn bản số 26381/SXD-PTĐT ngày 23/7/2026 của Sở Xây dựng TP.HCM thông báo đủ điều kiện được bán nhà ở thương mại hình thành trong tương lai — 616 căn hộ lô B1 và B2",
    "Hợp đồng mua bán mẫu đã đăng ký với Sở Công Thương: thông báo hoàn thành đăng ký và bản mẫu đóng dấu công bố trên website dự án",
    "Chứng thư bảo lãnh nghĩa vụ bàn giao nhà của VietinBank",
    "Văn bản 2864/UBND-ĐT ngày 9/4/2026: dự án thuộc danh mục nhà ở mà tổ chức, cá nhân nước ngoài được phép sở hữu"
   ],
-  "note": "Trước khi đặt cọc, anh/chị yêu cầu xem bản gốc 3 giấy cho đúng mã căn mình mua: văn bản 26381/SXD-PTĐT ngày 23/7/2026 (căn của mình có nằm trong 616 căn không), chứng thư bảo lãnh VietinBank (hết hiệu lực ngày nào so với mốc bàn giao trong hợp đồng) và giấy phép xây dựng. PaceLand đi cùng và đọc giúp."
+  "note": "Trước khi đặt cọc, anh/chị yêu cầu xem bản gốc 3 giấy cho đúng mã căn mình mua: văn bản 26381/SXD-PTĐT ngày 23/7/2026 (căn của mình có nằm trong 616 căn không), chứng thư bảo lãnh VietinBank (hết hiệu lực ngày nào so với mốc bàn giao trong hợp đồng) và thông báo giải chấp lô đất của tòa đó. PaceLand đi cùng và đọc giúp."
  },
  "chuDauTu": {
   "ten": "Liên doanh Keppel × Khang Điền",
@@ -382,7 +393,7 @@
   },
   {
    "q": "Gladia Heights đã đủ điều kiện bán chưa?",
-   "a": "Rồi. Sở Xây dựng TP.HCM có văn bản số 26381/SXD-PTĐT ngày 23/7/2026 xác nhận Gladia Heights đủ điều kiện bán nhà ở hình thành trong tương lai cho 616 căn hộ tại lô B1 và B2, trước ngày mở bán 1/8/2026. Dự án đã có giấy chứng nhận quyền sử dụng đất (7/11/2024), giấy phép xây dựng (2/2/2026), hợp đồng mẫu đăng ký với Sở Công Thương và bảo lãnh VietinBank; bản PDF các văn bản có trên website dự án, anh/chị đối chiếu mã căn mình mua với danh sách trong văn bản 26381."
+   "a": "Rồi. Sở Xây dựng TP.HCM có văn bản số 26381/SXD-PTĐT ngày 23/7/2026 xác nhận Gladia Heights đủ điều kiện bán nhà ở hình thành trong tương lai cho 616 căn hộ tại lô B1 và B2, trước ngày mở bán 1/8/2026. Dự án đã có giấy chứng nhận quyền sử dụng đất (7/11/2024), công văn của Sở Xây dựng về miễn giấy phép xây dựng (2/2/2026), hợp đồng mẫu đăng ký với Sở Công Thương và bảo lãnh VietinBank; bản PDF các văn bản có trên website dự án, anh/chị đối chiếu mã căn mình mua với danh sách trong văn bản 26381."
   },
   {
    "q": "Mua Gladia Heights cần bao nhiêu tiền ban đầu?",

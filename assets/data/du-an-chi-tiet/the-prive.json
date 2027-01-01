@@ -1,7 +1,17 @@
 {
- "capNhat": "2026-09-18",
+ "capNhat": "2027-01-01",
+ "seo": {
+  "title": "The Privé An Phú (Quận 2 cũ): giá, mặt bằng, tiến độ | PaceLand",
+  "desc": "The Privé có 12 tháp, 3.175 căn, ba mặt giáp sông Giồng Ông Tố, phường Bình Trưng (Quận 2 cũ). Giá tham khảo {gia}, mặt bằng, tiến độ, pháp lý.",
+  "anhChiaSe": "https://khaibaodai.github.io/paceland-3d/tp-hcm/ho-so/the-prive-chia-se.jpg",
+  "altChiaSe": "Phối cảnh The Privé, kèm chữ 12 tháp, 3.175 căn, bên sông Giồng Ông Tố và logo PaceLand"
+ },
+ "banDo3D": {
+  "url": "/3d/tp-hcm.html#the-prive",
+  "label": "Xem vị trí trên bản đồ 3D"
+ },
  "tongQuan": {
-  "intro": "The Privé là dự án căn hộ của Bluemarq Group — tên mới của Tập đoàn Đất Xanh từ ngày 20/5/2026 — trong khu dân cư Nam Rạch Chiếc, phường Bình Trưng (An Phú, Quận 2 cũ). Khu đất 6,7 ha có 3 mặt giáp sông Giồng Ông Tố, xây 12 tháp cao 33–35 tầng với **3.175 căn**; mật độ xây dựng 25 %, mỗi tầng điển hình 9 căn. Dự án khởi công tháng 1/2025; đến tháng 8/2026 tháp 8 đã lên tầng 27, 3 tháp 5–7 xong sàn tầng 20.",
+  "intro": "The Privé là dự án căn hộ của Bluemarq Group — tên mới của Tập đoàn Đất Xanh từ ngày 20/5/2026 — trong khu dân cư Nam Rạch Chiếc, phường Bình Trưng (An Phú, Quận 2 cũ). Khu đất 6,7 ha có 3 mặt giáp sông Giồng Ông Tố, xây 12 tháp cao 33–35 tầng với **3.175 căn**; mật độ xây dựng 25 %, mỗi tầng điển hình 9 căn. Dự án khởi công tháng 1/2025; giai đoạn 1 cất nóc ngày 7/11/2026, giai đoạn 2 đang lên tầng.",
   "thongSo": [
    {
     "label": "Tên thương mại",
@@ -69,7 +79,7 @@
    },
    {
     "label": "Bàn giao",
-    "value": "26 tháng kể từ ngày ký hợp đồng (chính sách bán hàng tháng 9/2026); căn đầu tiên dự kiến khoảng tháng 6/2027"
+    "value": "26 tháng kể từ ngày ký hợp đồng (chính sách bán hàng tháng 9/2026); căn đầu tiên dự kiến từ quý III/2027"
    }
   ],
   "chiSo": [
@@ -147,28 +157,28 @@
   ]
  },
  "tienDo": {
-  "capNhat": "Tháng 8/2026",
-  "intro": "Theo cập nhật tháng 8/2026 của chủ đầu tư: tháp 8 đã lên tầng 27, 3 tháp 5, 6, 7 xong sàn tầng 20, các tháp 9–12 đang ở tầng 6–10. Chủ đầu tư đặt mục tiêu giao những căn đầu tiên vào khoảng tháng **6/2027** và hoàn thiện toàn dự án trong năm 2028. Nhà mẫu căn 1, 2 và 3 phòng ngủ mở cửa tại công trường đường Song Hành.",
+  "capNhat": "Tháng 12/2026",
+  "intro": "Ngày 7/11/2026 chủ đầu tư làm lễ cất nóc giai đoạn 1, các tháp giai đoạn 2 vẫn đang lên tầng ([CafeF](https://cafef.vn/the-prive-cat-noc-tung-buoc-dinh-hinh-ban-dao-thinh-vuong-giua-long-tphcm-18826110713424937.chn)). Chủ đầu tư dự kiến giao những căn đầu tiên từ **quý III/2027** và hoàn thiện toàn dự án trong năm 2028. Số tầng từng tháp bên dưới là cập nhật tháng 10/2026 của [CafeLand](https://cafeland.vn/du-an/the-prive-du-an-can-ho-chung-cu-tai-tphcm-4483.html). Nhà mẫu căn 1, 2 và 3 phòng ngủ mở cửa tại công trường đường Song Hành.",
   "moc": [
    {
     "label": "Tháp 5, 6, 7",
-    "value": "Xong sàn tầng 20"
+    "value": "Sàn tầng 24, tầng 23, tầng 24 (10/2026)"
    },
    {
     "label": "Tháp 8",
-    "value": "Lên tầng 27"
+    "value": "Sàn tầng 31 (10/2026)"
    },
    {
     "label": "Tháp 9",
-    "value": "Lên tầng 9"
+    "value": "Sàn tầng 14 (10/2026)"
    },
    {
     "label": "Tháp 10, 11, 12",
-    "value": "Tầng 8, tầng 6, tầng 10"
+    "value": "Sàn tầng 12, tầng 9, tầng 16 (10/2026)"
    },
    {
     "label": "Căn đầu tiên",
-    "value": "Dự kiến giao khoảng tháng 6/2027 (theo chủ đầu tư)"
+    "value": "Dự kiến giao từ quý III/2027 (theo chủ đầu tư)"
    },
    {
     "label": "Nhà mẫu",
@@ -281,11 +291,11 @@
   "note": "Giá chưa gồm VAT và 2 % phí bảo trì. Chiết khấu thanh toán sớm trừ thẳng vào giá, nên con số cuối của một căn thấp hơn bảng trên nếu anh/chị chọn lịch trả nhanh."
  },
  "matBang": {
-  "intro": "Mỗi tháp một tầng điển hình **9 căn** xếp chữ U mở về phía sông, 4 thang máy chia đều 2 trục, hành lang rộng 1,8 m. Mặt bằng tầng điển hình và mặt bằng từng căn chúng tôi gửi bản PDF khi anh/chị chọn tháp.",
+  "intro": "Mỗi tháp một tầng điển hình **9 căn** xếp chữ U mở về phía sông, 4 thang máy chia đều 2 trục, hành lang rộng 1,6 m. Mặt bằng tầng điển hình và mặt bằng từng căn chúng tôi gửi bản PDF khi anh/chị chọn tháp.",
   "diem": [
    "9 căn một tầng, hành lang chữ U hở 2 đầu để thông gió",
    "4 thang máy một tháp, chia đều 2 trục",
-   "Hành lang rộng 1,8 m",
+   "Hành lang rộng 1,6 m, sảnh thang máy 2,2 m",
    "Căn 3 phòng ngủ đặt ở góc tháp, 2 mặt thoáng"
   ],
   "image": "assets/img/du-an/the-prive-mat-bang.webp"
@@ -334,7 +344,7 @@
    },
    {
     "title": "Tiến độ nhìn thấy được",
-    "text": "Tháng 8/2026 tháp 8 đã lên tầng 27, 3 tháp 5–7 xong sàn tầng 20; nhà mẫu mở tại công trường. Anh/chị đến xem là thấy, không phải tin phối cảnh."
+    "text": "Giai đoạn 1 cất nóc ngày 7/11/2026, giai đoạn 2 đang lên tầng; nhà mẫu mở tại công trường. Anh/chị đến xem là thấy, không phải tin phối cảnh."
    }
   ]
  },
@@ -386,7 +396,7 @@
   },
   {
    "q": "The Privé khi nào bàn giao?",
-   "a": "Chủ đầu tư The Privé đặt mục tiêu giao những căn đầu tiên vào khoảng tháng 6/2027 và hoàn thiện toàn dự án trong năm 2028. Với căn ký bây giờ, chính sách bán hàng tháng 9/2026 tính thời hạn bàn giao 26 tháng kể từ ngày ký; hợp đồng mua bán mẫu của chủ đầu tư cho phép giao sớm hoặc muộn không quá 180 ngày so với ngày đến hạn. Mốc chính xác nằm trong hợp đồng của từng căn."
+   "a": "Chủ đầu tư The Privé dự kiến giao những căn đầu tiên từ quý III/2027, công bố tại lễ cất nóc giai đoạn 1 ngày 7/11/2026, và hoàn thiện toàn dự án trong năm 2028. Với căn ký bây giờ, chính sách bán hàng tháng 9/2026 tính thời hạn bàn giao 26 tháng kể từ ngày ký; hợp đồng mua bán mẫu của chủ đầu tư cho phép giao sớm hoặc muộn không quá 180 ngày so với ngày đến hạn. Mốc chính xác nằm trong hợp đồng của từng căn."
   },
   {
    "q": "The Privé đã đủ điều kiện bán chưa?",

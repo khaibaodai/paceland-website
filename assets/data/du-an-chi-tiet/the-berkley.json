@@ -1,7 +1,17 @@
 {
- "capNhat": "2026-09-15",
+ "capNhat": "2027-01-01",
+ "seo": {
+  "title": "The Berkley Thảo Điền: giá, mặt bằng, pháp lý | PaceLand",
+  "desc": "The Berkley Thảo Điền có 85 căn hộ, 21 tầng, cách ga metro An Phú khoảng 500 m, đã bắt đầu bàn giao. Giá tham khảo {gia}, mặt bằng, pháp lý.",
+  "anhChiaSe": "https://khaibaodai.github.io/paceland-3d/tp-hcm/ho-so/the-berkley-chia-se.jpg",
+  "altChiaSe": "Tòa nhà The Berkley cạnh đường metro số 1, kèm chữ 85 căn hộ, 21 tầng, cách ga An Phú 500 m và logo PaceLand"
+ },
+ "banDo3D": {
+  "url": "/3d/tp-hcm.html#the-berkley",
+  "label": "Xem vị trí trên bản đồ 3D"
+ },
  "tongQuan": {
-  "intro": "The Berkley là toà căn hộ 21 tầng nổi với **85 căn** của SonKim Land tại 177 Võ Nguyên Giáp (Xa lộ Hà Nội cũ), phường An Khánh — địa bàn phường Thảo Điền trước ngày 1/7/2025. Toà nhà là mảnh cuối trong cụm Gateway Thảo Điền mà cùng chủ đầu tư đã bàn giao năm 2018, và được chủ đầu tư giới thiệu là **khu căn hộ hạng sang đầu tiên có chức năng lưu trú**: chủ nhà ở, hoặc cho thuê ngắn và dài hạn. Công trình đã thi công hoàn thiện khi ra mắt ngày 16/03/2026; theo trang chủ đầu tư, khách thanh toán 30 % giá trị hợp đồng và nhận nhà trong quý IV/2026.",
+  "intro": "The Berkley là toà căn hộ 21 tầng nổi với **85 căn** của SonKim Land tại 177 Võ Nguyên Giáp (Xa lộ Hà Nội cũ), phường An Khánh — địa bàn phường Thảo Điền trước ngày 1/7/2025. Toà nhà là mảnh cuối trong cụm Gateway Thảo Điền mà cùng chủ đầu tư đã bàn giao năm 2018, và được chủ đầu tư giới thiệu là **khu căn hộ hạng sang đầu tiên có chức năng lưu trú**: chủ nhà ở, hoặc cho thuê ngắn và dài hạn. Công trình đã thi công hoàn thiện khi ra mắt ngày 16/03/2026; những căn đầu tiên đã bàn giao, tin ngày 6/7/2026. Theo trang chủ đầu tư, khách thanh toán 30 % giá trị hợp đồng rồi nhận nhà.",
   "thongSo": [
    {
     "label": "Tên thương mại",
@@ -61,7 +71,8 @@
    },
    {
     "label": "Nhận nhà",
-    "value": "Quý IV/2026 (theo trang chủ đầu tư)"
+    "value": "Đã bàn giao những căn đầu tiên",
+    "note": "báo Tiền Phong, 6/7/2026"
    }
   ],
   "chiSo": [
@@ -83,12 +94,12 @@
    {
     "label": "Thanh toán khi ký",
     "value": "30 %",
-    "note": "nhận nhà quý IV/2026"
+    "note": "theo trang chủ đầu tư"
    }
   ]
  },
  "dotMoBan": {
-  "title": "85 căn đã hoàn thiện ở tầng 3–19 — nhận nhà quý IV/2026",
+  "title": "85 căn đã hoàn thiện ở tầng 3–19, đã bàn giao những căn đầu tiên",
   "subtitle": "Mỗi tầng 5 căn quanh 1 lõi thang. Phần lớn giỏ hàng là căn 2 phòng ngủ 81–144 m² sàn; mỗi tầng có 1 căn 3PN+1 ở góc 176,78 m²; căn 1 phòng ngủ chỉ có ở tầng 10 và 11; 2 căn vườn ở tầng 3.",
   "capNhat": "Tháng 9/2026 — lịch thanh toán theo trang chủ đầu tư; giá và booking theo tài liệu phân phối tháng 4–6/2026",
   "gioHang": [
@@ -105,7 +116,7 @@
    },
    {
     "title": "Thanh toán 30 % rồi nhận nhà",
-    "text": "Trang chủ đầu tư ghi: thanh toán **30 %** giá trị hợp đồng, nhận nhà trong quý IV/2026. Tài liệu phân phối tháng 4–6/2026 nêu thêm ngân hàng hỗ trợ phần còn lại với lãi 0 % trong 18 tháng, booking 200 triệu có hoàn lại kèm chiết khấu 3 %. PaceLand xác nhận lại bản chính sách tháng này trước khi anh/chị đặt chỗ."
+    "text": "Trang chủ đầu tư ghi: thanh toán **30 %** giá trị hợp đồng rồi nhận nhà. Tài liệu phân phối tháng 4–6/2026 nêu thêm ngân hàng hỗ trợ phần còn lại với lãi 0 % trong 18 tháng, booking 200 triệu có hoàn lại kèm chiết khấu 3 %. PaceLand xác nhận lại bản chính sách tháng này trước khi anh/chị đặt chỗ."
    },
    {
     "title": "Được lưu trú ngắn hạn",
@@ -124,8 +135,8 @@
    },
    {
     "label": "Nhận nhà",
-    "value": "Quý IV/2026",
-    "note": "căn đã hoàn thiện, khu tiện ích đã xong"
+    "value": "Đã bắt đầu",
+    "note": "những căn đầu tiên bàn giao, tin ngày 6/7/2026"
    },
    {
     "label": "Booking",
@@ -140,8 +151,8 @@
   ]
  },
  "tienDo": {
-  "capNhat": "Tháng 9/2026",
-  "intro": "Công trình đã thi công hoàn thiện trước ngày ra mắt 16/03/2026 (theo SonKim Land và VnExpress). Khu tiện ích chung đã xong, nhà mẫu mở tại toà nhà từ 28/03/2026. Mốc nhận nhà theo trang chủ đầu tư là **quý IV/2026**; 2 mốc ký hợp đồng mua bán và nhận sổ lấy từ tài liệu phân phối, mới là dự kiến.",
+  "capNhat": "Tháng 1/2027",
+  "intro": "Công trình đã thi công hoàn thiện trước ngày ra mắt 16/03/2026 (theo SonKim Land và VnExpress). Khu tiện ích chung đã xong, nhà mẫu mở tại toà nhà từ 28/03/2026. Theo [Tiền Phong ngày 6/7/2026](https://tienphong.vn/the-berkley-chao-don-nhung-chu-nhan-dau-tien-khoi-dau-cua-mot-cong-dong-dong-dieu-post1857442.tpo), những cư dân đầu tiên **đã nhận nhà**. Hai mốc ký hợp đồng mua bán và nhận sổ lấy từ tài liệu phân phối, mới là dự kiến.",
   "moc": [
    {
     "label": "Thi công",
@@ -157,7 +168,7 @@
    },
    {
     "label": "Nhận nhà",
-    "value": "Quý IV/2026 (trang chủ đầu tư)"
+    "value": "Đã bàn giao những căn đầu tiên (tin ngày 6/7/2026)"
    },
    {
     "label": "Ký hợp đồng mua bán",
@@ -172,11 +183,11 @@
   "image": "assets/img/du-an/the-berkley-tien-do.webp"
  },
  "viTri": {
-  "intro": "The Berkley đứng trên mặt tiền Võ Nguyên Giáp (Xa lộ Hà Nội cũ), số 177, cùng lô đất với cụm Gateway Thảo Điền; cầu cạn Metro số 1 chạy sát phía trước và ga An Phú cách vài bước chân theo công bố của chủ đầu tư. Về hành chính, từ 1/7/2025 phường Thảo Điền cũ nhập vào phường An Khánh mới, nên hợp đồng sẽ ghi địa chỉ mới. Khoảng cách dưới đây chúng tôi đo bằng bản đồ theo đường lái xe, lấy tròn; thời gian đi thật tuỳ giờ.",
+  "intro": "The Berkley đứng trên mặt tiền Võ Nguyên Giáp (Xa lộ Hà Nội cũ), số 177, cùng lô đất với cụm Gateway Thảo Điền; cầu cạn Metro số 1 chạy sát phía trước, ga An Phú cách khoảng 500 m đường chim bay. Về hành chính, từ 1/7/2025 phường Thảo Điền cũ nhập vào phường An Khánh mới, nên hợp đồng sẽ ghi địa chỉ mới. Khoảng cách dưới đây chúng tôi đo bằng bản đồ theo đường lái xe, lấy tròn; thời gian đi thật tuỳ giờ.",
   "khoangCach": [
    {
     "label": "Ga Metro An Phú (tuyến số 1)",
-    "value": "Kề bên, đi bộ"
+    "value": "≈ 500 m đường chim bay, đi bộ được"
    },
    {
     "label": "Vincom Mega Mall Thảo Điền",
@@ -217,8 +228,8 @@
   ],
   "diem": [
    {
-    "title": "Kề ga Metro An Phú",
-    "text": "Tuyến Metro số 1 Bến Thành – Suối Tiên đi ngang trước mặt toà nhà, ga An Phú nằm ngay cạnh; chủ đầu tư gọi đây là toà nhà thiết kế theo hướng TOD, gắn với giao thông công cộng. Đi tàu về Ba Son, Bến Thành không phụ thuộc kẹt xe ở cầu Sài Gòn; VnExpress dẫn lời chủ đầu tư: **khoảng 15 phút** tới Bến Thành."
+    "title": "Gần ga Metro An Phú",
+    "text": "Tuyến Metro số 1 Bến Thành – Suối Tiên đi ngang trước mặt toà nhà, ga An Phú cách khoảng 500 m; chủ đầu tư gọi đây là toà nhà thiết kế theo hướng TOD, gắn với giao thông công cộng. Đi tàu về Ba Son, Bến Thành không phụ thuộc kẹt xe ở cầu Sài Gòn; VnExpress dẫn lời chủ đầu tư: **khoảng 15 phút** tới Bến Thành."
    },
    {
     "title": "Trong cụm Gateway Thảo Điền, giữa phố quốc tế",
@@ -317,8 +328,8 @@
     "text": "Toà nhà 21 tầng chỉ có **85 căn hộ**, mỗi tầng 5 căn quanh 1 lõi thang; trần cao khoảng 3,3 m và mảng kính 3 m theo công bố của chủ đầu tư. Bản vẽ mặt bằng chúng tôi đặt ở mục Mặt bằng để anh/chị tự đếm."
    },
    {
-    "title": "Kề ga Metro An Phú, trong cụm Gateway Thảo Điền",
-    "text": "Cầu cạn Metro số 1 chạy sát mặt tiền, ga An Phú cách vài bước chân. Cụm Gateway Thảo Điền cùng chủ đầu tư đã bàn giao năm 2018 và bán hết, nên hạ tầng chung, cư dân và dịch vụ quanh đó đã vận hành nhiều năm."
+    "title": "Gần ga Metro An Phú, trong cụm Gateway Thảo Điền",
+    "text": "Cầu cạn Metro số 1 chạy sát mặt tiền, ga An Phú cách khoảng 500 m. Cụm Gateway Thảo Điền cùng chủ đầu tư đã bàn giao năm 2018 và bán hết, nên hạ tầng chung, cư dân và dịch vụ quanh đó đã vận hành nhiều năm."
    },
    {
     "title": "Được lưu trú ngắn hạn, có sổ riêng từng căn",
@@ -331,7 +342,7 @@
   "items": [
    {
     "title": "Đi lại",
-    "text": "Ga An Phú ngay cạnh, đi tàu về Ba Son, Bến Thành không lo kẹt cầu Sài Gòn. Đi ô tô: cầu Sài Gòn 1,5 km, nút giao An Phú 3 km để lên cao tốc Long Thành. Giờ cao điểm Xa lộ Hà Nội đông, anh/chị đi thử một buổi sáng 7 giờ trước khi quyết."
+    "text": "Ga An Phú cách khoảng 500 m, đi tàu về Ba Son, Bến Thành không lo kẹt cầu Sài Gòn. Đi ô tô: cầu Sài Gòn 1,5 km, nút giao An Phú 3 km để lên cao tốc Long Thành. Giờ cao điểm Xa lộ Hà Nội đông, anh/chị đi thử một buổi sáng 7 giờ trước khi quyết."
    },
    {
     "title": "Trường học và dịch vụ vài phút xe",
@@ -348,7 +359,7 @@
   "items": [
    "Công trình đã thi công hoàn thiện, khu tiện ích chung đã hoàn thành — công bố của chủ đầu tư ngày 16/03/2026",
    "Chức năng lưu trú: chủ đầu tư giới thiệu là khu căn hộ hạng sang đầu tiên có chức năng lưu trú; tài liệu phân phối ghi đã có giấy phép xây dựng và giấy phép kinh doanh lưu trú ngắn hạn",
-   "Hình thức giao dịch: theo tài liệu phân phối, giai đoạn đầu ký hợp đồng thuê dài hạn (30 % khi ký, nhận nhà quý IV/2026), chuyển sang hợp đồng mua bán dự kiến quý III/2027",
+   "Hình thức giao dịch: theo tài liệu phân phối, giai đoạn đầu ký hợp đồng thuê dài hạn (30 % khi ký, rồi nhận nhà), chuyển sang hợp đồng mua bán dự kiến quý III/2027",
    "Sổ hồng riêng từng căn, dự kiến 2028; người Việt sở hữu lâu dài, người nước ngoài 50 năm — theo tài liệu phân phối",
    "Người nước ngoài: tối đa 30 % số căn hộ một toà theo Điều 19 Luật Nhà ở 2023; danh mục dự án được bán cho người nước ngoài do UBND thành phố công bố theo Nghị định 95/2024/NĐ-CP"
   ],
@@ -371,7 +382,7 @@
   },
   {
    "q": "The Berkley khi nào nhận nhà?",
-   "a": "The Berkley đã thi công hoàn thiện trước khi ra mắt ngày 16/03/2026; trang chủ đầu tư ghi thanh toán 30 % giá trị hợp đồng và nhận nhà trong quý IV/2026. Theo tài liệu phân phối, hợp đồng mua bán ký dự kiến quý III/2027 và sổ hồng từng căn dự kiến năm 2028."
+   "a": "The Berkley đã thi công hoàn thiện trước khi ra mắt ngày 16/03/2026 và đã bàn giao những căn đầu tiên (báo Tiền Phong, 6/7/2026). Trang chủ đầu tư ghi thanh toán 30 % giá trị hợp đồng rồi nhận nhà. Theo tài liệu phân phối, hợp đồng mua bán ký dự kiến quý III/2027 và sổ hồng từng căn dự kiến năm 2028."
   },
   {
    "q": "The Berkley pháp lý thế nào, có sổ riêng không?",
@@ -379,7 +390,7 @@
   },
   {
    "q": "Mua The Berkley để cho thuê được không?",
-   "a": "Được. Chủ đầu tư giới thiệu The Berkley là khu căn hộ hạng sang có chức năng lưu trú, chủ nhà ở hoặc cho thuê ngắn và dài hạn; toà nhà kề ga Metro An Phú và nằm giữa khu có cộng đồng người nước ngoài ổn định nhiều năm. PaceLand không đưa con số lợi suất — anh/chị lấy giá thuê thật của cùng khu và chạy 2 kịch bản, mức người bán đưa và mức thấp hơn 20 %, trước khi quyết."
+   "a": "Được. Chủ đầu tư giới thiệu The Berkley là khu căn hộ hạng sang có chức năng lưu trú, chủ nhà ở hoặc cho thuê ngắn và dài hạn; toà nhà gần ga Metro An Phú và nằm giữa khu có cộng đồng người nước ngoài ổn định nhiều năm. PaceLand không đưa con số lợi suất — anh/chị lấy giá thuê thật của cùng khu và chạy 2 kịch bản, mức người bán đưa và mức thấp hơn 20 %, trước khi quyết."
   }
  ]
 }

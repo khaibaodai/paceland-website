@@ -33,6 +33,7 @@
 .he42.he42.he42{font-size:.78rem;color:var(--ink-soft)}
 .heac.heac.heac{font-size:.78rem;color:var(--muted)}
 .h770.h770.h770{font-size:.86rem;padding:.72rem 1.1rem}
+.h746.h746.h746{font-size:.88rem;color:var(--ink-soft);max-width:78ch}
 .h362.h362.h362{font-size:.88rem;color:var(--muted);max-width:78ch}
 .hecd.hecd.hecd{font-size:.94rem}
 .h9fa.h9fa.h9fa{font-size:1.05rem}
@@ -44,6 +45,7 @@
 .h169.h169.h169{font-size:clamp(1.9rem,4.2vw,3rem);line-height:1.12}
 .hbe5.hbe5.hbe5{font-size:clamp(2rem,4.5vw,3.2rem);line-height:1.1}
 .h9a4.h9a4.h9a4{font-weight:600;font-family:var(--head);font-size:.92rem}
+.hfdf.hfdf.hfdf{font-weight:700;white-space:nowrap}
 .h937.h937.h937{grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:10px;overflow:hidden}
 .he7f.he7f.he7f{grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:10px;overflow:hidden}
 .he48.he48.he48{list-style:none;display:grid;gap:.5rem}

@@ -63,7 +63,7 @@ function renderProjectCard(p) {
   return '' +
   '<article class="pcard reveal">' +
     '<a class="pcard__media" href="/du-an/' + p.id + '.html" aria-label="' + p.name + '">' +
-      unsplashImg(p.cover, 800, p.name) +
+      unsplashImg(p.anhThe || p.cover, 800, p.name) +
       '<div class="pcard__tags">' + statusPill(p) + (p.badge ? '<span class="pill pill--ghost">' + p.badge + "</span>" : "") + "</div>" +
       '<button class="pcard__fav" aria-label="Lưu dự án" data-fav>' + ICONS.heart + "</button>" +
       '<div class="pcard__price"><b>' + p.priceText + "</b><span>" + p.size + "</span></div>" +

@@ -1,7 +1,17 @@
 {
- "capNhat": "2026-09-15",
+ "capNhat": "2027-01-01",
+ "seo": {
+  "title": "Eaton Park Mai Chí Thọ: giá, mặt bằng, tiến độ | PaceLand",
+  "desc": "Eaton Park có 6 tháp, 1.980 căn hộ ở 63 Mai Chí Thọ, Bình Trưng (Quận 2 cũ). Giá tham khảo {gia}, mặt bằng, pháp lý, dự kiến bàn giao từ quý III/2027.",
+  "anhChiaSe": "https://khaibaodai.github.io/paceland-3d/tp-hcm/ho-so/eaton-park-chia-se.jpg",
+  "altChiaSe": "Phối cảnh Eaton Park, kèm chữ 6 tháp, 1.980 căn hộ, 63 Mai Chí Thọ và logo PaceLand"
+ },
+ "banDo3D": {
+  "url": "/3d/tp-hcm.html#eaton-park",
+  "label": "Xem vị trí trên bản đồ 3D"
+ },
  "tongQuan": {
-  "intro": "Eaton Park là dự án căn hộ của Gamuda Land (Malaysia) tại 63 Mai Chí Thọ, phường Bình Trưng — phường An Phú, Quận 2 cũ. Tên pháp lý là Khu nhà ở Tâm Lực; pháp nhân ký hợp đồng là Công ty CP Bất động sản Tâm Lực, công ty mà Gamuda Land mua lại 100 % cổ phần năm 2023 với giá gần 7.300 tỷ đồng. Khu đất 3,7 ha có 6 tháp cao 29–39 tầng trên 2 tầng hầm, 2.052 sản phẩm gồm **1.978 căn hộ** (kể cả 8 duplex và 12 penthouse), 20 shophouse và 52 cửa hàng khối đế; mỗi tầng điển hình 10 căn dùng chung 6 thang máy. Khởi công tháng 3/2024, cất nóc tháp cuối ngày 12/8/2026.",
+  "intro": "Eaton Park là dự án căn hộ của Gamuda Land (Malaysia) tại 63 Mai Chí Thọ, phường Bình Trưng — phường An Phú, Quận 2 cũ. Tên pháp lý là Khu nhà ở Tâm Lực; pháp nhân ký hợp đồng là Công ty CP Bất động sản Tâm Lực, công ty mà Gamuda Land mua lại 100 % cổ phần năm 2023 với giá gần 7.300 tỷ đồng. Khu đất 3,7 ha có 6 tháp cao 29–39 tầng trên 2 tầng hầm, 2.052 sản phẩm gồm **1.980 căn hộ** (kể cả 8 duplex và 12 penthouse), 20 shophouse và 52 cửa hàng khối đế; mỗi tầng điển hình 10 căn dùng chung 6 thang máy. Khởi công tháng 3/2024, cất nóc tháp cuối ngày 12/8/2026.",
   "thongSo": [
    {
     "label": "Tên thương mại",
@@ -33,11 +43,12 @@
    },
    {
     "label": "Số sản phẩm",
-    "value": "2.052 — 1.978 căn hộ, 20 shophouse, 52 cửa hàng khối đế"
+    "value": "2.052 — 1.980 căn hộ, 20 shophouse, 52 cửa hàng khối đế"
    },
    {
     "label": "Cơ cấu căn hộ",
-    "value": "621 căn 1PN · 1.168 căn 2PN · 169 căn 3PN · 8 duplex · 12 penthouse"
+    "value": "621 căn 1PN · 1.168 căn 2PN · 169 căn 3PN · 8 duplex · 12 penthouse",
+    "note": "Theo website chủ đầu tư; cộng lại được 1.978, ít hơn 2 căn so với tổng 1.980 trong tài liệu dự án"
    },
    {
     "label": "Căn mỗi tầng",
@@ -45,7 +56,7 @@
    },
    {
     "label": "Mật độ xây dựng",
-    "value": "40 % — 60 % còn lại cho cây xanh và tiện ích (theo chủ đầu tư)"
+    "value": "20 %, cảnh quan 38 % (theo trang chủ đầu tư)"
    },
    {
     "label": "Thi công",
@@ -85,7 +96,7 @@
    },
    {
     "label": "Số căn hộ",
-    "value": "1.978",
+    "value": "1.980",
     "note": "thêm 72 shophouse và cửa hàng khối đế"
    },
    {
@@ -282,7 +293,7 @@
   "note": "Giá chưa gồm VAT và 2 % kinh phí bảo trì. Chiết khấu thanh toán sớm và ưu đãi từng đợt trừ thẳng vào giá, nên con số cuối của một căn có thể thấp hơn bảng trên; chúng tôi tính đúng căn anh/chị chọn trước khi anh/chị quyết định."
  },
  "matBang": {
-  "intro": "6 tháp xếp so le dọc mặt tiền Mai Chí Thọ, mỗi tầng điển hình **10 căn** dùng chung 6 thang máy; khối đế 2 tầng và 2 tầng hầm chạy suốt. Grove – Strait ở phía tây, Cove – Lagoon ở giữa, Alpine – Forest ở phía đông; mỗi cụm có hồ bơi và vườn riêng trên nóc khối đế. Mặt bằng tầng và mặt bằng từng căn bản PDF chúng tôi gửi khi anh/chị chọn tháp.",
+  "intro": "6 tháp xếp so le dọc mặt tiền Mai Chí Thọ, mỗi tầng điển hình **10 căn** dùng chung 6 thang máy; khối đế 2 tầng và 2 tầng hầm chạy suốt. Grove – Strait ở phía nam, Cove – Lagoon ở giữa, Alpine – Forest ở phía bắc; mỗi cụm có hồ bơi và vườn riêng trên nóc khối đế. Mặt bằng tầng và mặt bằng từng căn bản PDF chúng tôi gửi khi anh/chị chọn tháp.",
   "diem": [
    "10 căn một tầng điển hình, 6 thang máy một tháp",
    "3 cụm tháp, mỗi cụm có hồ bơi và vườn riêng trên khối đế",
@@ -300,7 +311,7 @@
   {
    "name": "2 phòng ngủ",
    "dienTich": "71,7–80 m²",
-   "text": "**1.168 trong 1.978 căn**, tức gần 6 căn mỗi 10. 2 phòng ngủ, 2 phòng tắm, phòng khách liền bếp mở ra ban công; mặt bằng B1.1c của chủ đầu tư ghi 75,4 m² sàn, 70,2 m² thông thuỷ, hướng nhìn sông. Nhà mẫu 2 phòng ngủ theo tiêu chuẩn Cove & Lagoon đang mở tại công trường để anh/chị đo bằng mắt."
+   "text": "**1.168 trong 1.980 căn**, tức gần 6 căn mỗi 10. 2 phòng ngủ, 2 phòng tắm, phòng khách liền bếp mở ra ban công; mặt bằng B1.1c của chủ đầu tư ghi 75,4 m² sàn, 70,2 m² thông thuỷ, hướng nhìn sông. Nhà mẫu 2 phòng ngủ theo tiêu chuẩn Cove & Lagoon đang mở tại công trường để anh/chị đo bằng mắt."
   },
   {
    "name": "3 phòng ngủ",
@@ -335,7 +346,7 @@
    },
    {
     "title": "Nguồn cung hữu hạn trên trục Mai Chí Thọ",
-    "text": "**1.978 căn hộ** trong 6 tháp trên 3,7 ha, không có phân khu mở sau. 3 đợt mở bán 2024–2025 đều bán phần lớn giỏ hàng trong vài tuần theo báo chí; bán hết sơ cấp thì người bán lại chỉ cạnh tranh với người bán lại."
+    "text": "**1.980 căn hộ** trong 6 tháp trên 3,7 ha, không có phân khu mở sau. 3 đợt mở bán 2024–2025 đều bán phần lớn giỏ hàng trong vài tuần theo báo chí; bán hết sơ cấp thì người bán lại chỉ cạnh tranh với người bán lại."
    }
   ]
  },
@@ -344,7 +355,7 @@
   "items": [
    {
     "title": "Kênh và công viên ngay sau nhà",
-    "text": "Mặt sau dự án là kênh cảnh quan với đường chạy bộ, cầu bộ hành trên không, công viên thú cưng và sân khấu vòm tre; mật độ xây dựng 40 % nên phần lớn đất còn lại là cây xanh và tiện ích."
+    "text": "Mặt sau dự án là kênh cảnh quan với đường chạy bộ, cầu bộ hành trên không, công viên thú cưng và sân khấu vòm tre; mật độ xây dựng 20 % nên phần lớn đất còn lại là cây xanh, tiện ích và đường nội khu."
    },
    {
     "title": "Trường và bệnh viện quốc tế trong 5–10 phút",

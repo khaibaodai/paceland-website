@@ -578,7 +578,7 @@ const DU_AN = [
       ["Developer", "SonKim Land"],
       ["Address", "177 Vo Nguyen Giap, An Khanh Ward (formerly Thao Dien), Ho Chi Minh City"],
       ["Building", "21 floors, 85 apartments"],
-      ["Construction status", "Complete. Launched to market 16 March 2026 with the building finished"],
+      ["Construction status", "Complete. Launched to market 16 March 2026 with the building finished; first apartments handed over by early July 2026"],
       ["Reference price", "Around VND 250 million per m&sup2; (reference, September 2026)"],
       ["Unit mix", "<i>Not published as a full schedule.</i> Ask for the current availability list"],
       ["Transport", "Walking distance to An Phu station, Metro Line 1"],
@@ -604,22 +604,22 @@ const DU_AN = [
     motToa: false,
     diaChi: "63 Mai Chi Tho",
     phuong: "Binh Trung Ward, Thu Duc City",
-    title: "Eaton Park by Gamuda Land: Handover Has Started | PaceLand",
+    title: "Eaton Park by Gamuda Land: All Six Towers Topped Out | PaceLand",
     description:
-      "Eaton Park is a 3.76 hectare, six-tower project of 1,980 apartments on Mai Chi Tho by Gamuda Land of Malaysia. All six towers topped out in August 2026 and handover began in Q2 2026.",
+      "Eaton Park is a 3.76 hectare, six-tower project of 1,980 apartments on Mai Chi Tho by Gamuda Land of Malaysia. All six towers topped out in August 2026; handover is expected from Q3 2027.",
     keywords:
-      "Eaton Park Ho Chi Minh City, Gamuda Land Vietnam, Mai Chi Tho apartment, apartment for foreigners Thu Duc, ready to move in apartment HCMC",
-    h1: "Built by a developer you can look up, and nearly delivered",
-    sub: "Gamuda Land is listed in Kuala Lumpur and has been building in Vietnam since 2007. All six towers at Eaton Park topped out on 12 August 2026, and handover started in the second quarter of that year.",
+      "Eaton Park Ho Chi Minh City, Gamuda Land Vietnam, Mai Chi Tho apartment, apartment for foreigners Thu Duc, Gamuda Land apartment handover 2027",
+    h1: "Built by a developer you can look up, and already at full height",
+    sub: "Gamuda Land is listed in Kuala Lumpur and has been building in Vietnam since 2007. All six towers at Eaton Park topped out on 12 August 2026, and the developer expects to start handing over from the third quarter of 2027.",
     chips: [
       { n: "6", t: "towers, all topped out" },
       { n: "1,980", t: "apartments" },
-      { n: "Q2 2026", t: "handover began" }
+      { n: "Q3 2027", t: "expected start of handover" }
     ],
     quyetDinh: {
-      tieuDe: "A short runway, and a landlord's address",
+      tieuDe: "The structure is finished, and the address suits a landlord",
       doan: [
-        "The question that decides most off-plan purchases is not the finish or the view. It is how long your money sits with a developer before you hold anything. At Eaton Park that window is short by the standards of this market: all six towers reached their top floor on 12 August 2026, and handover began in the second quarter of 2026. A buyer arriving now is joining near the end of the schedule rather than the start of it.",
+        "The question that decides most off-plan purchases is not the finish or the view. It is how long your money sits with a developer before you hold anything. At Eaton Park the riskiest stretch is over: all six towers reached their top floor on 12 August 2026, and the developer expects to start handing over from the third quarter of 2027. Nothing has been handed over yet, so treat that as a target and get the date for your own tower into the contract.",
         "Who is building it is the other half. Gamuda Land is the property arm of a company listed on the Malaysian exchange, and it has operated in Vietnam since 2007. For someone who cannot drop in on a construction site, a developer with published accounts in a jurisdiction they can read is worth something that a brochure is not.",
         "Then there is the address. Eaton Park fronts Mai Chi Tho, the boulevard that runs to Thu Thiem and on into District 1, with the expressway toward the future Long Thanh airport at the other end. That corridor already holds the city's densest concentration of expatriate tenants, which is the reason this project reads differently as an investment than one further out: the tenant pool is next door rather than hypothetical.",
         "Six towers also means six separate foreign quotas. That is to your advantage here. Where a single building can close, a project of this size usually has at least one tower with room."
@@ -637,13 +637,13 @@ const DU_AN = [
         "1 bedroom VND 9.5&ndash;10.5 billion &middot; 2 bedroom VND 13.5&ndash;15 billion &middot; 3 bedroom VND 20.5&ndash;21.5 billion"
       ],
       ["Construction", "All six towers topped out 12 August 2026"],
-      ["Handover", "From Q2 2026"],
+      ["Handover", "Expected from Q3 2027 (announced 12 August 2026). The developer's website lists phase 1 for Q2 2027 and phase 2 for Q4 2027"],
       ["Foreign ceiling", "30% of each tower, counted tower by tower"]
     ],
     luuY: [
       "<b>Ask which tower, not just which project.</b> With six buildings the quota differs between them, and so does the handover position. The answer that matters is for the tower you are buying in.",
       "<b>Prices quoted are from phase 3, July 2026.</b> Later phases are priced separately. Ask for the sheet that applies to the unit you want and the date on it.",
-      "<b>If you are buying to let, ask what is already let in the delivered towers.</b> Handover began in 2026, so there is real rental evidence in this building rather than a projection."
+      "<b>If you are buying to let, treat any rent quoted for Eaton Park as a projection.</b> No tower has been handed over yet. Ask for signed rents in finished buildings along Mai Chi Tho and compare."
     ]
   },
 
@@ -717,24 +717,24 @@ const DU_AN = [
     motToa: false,
     diaChi: "Nam Rach Chiec",
     phuong: "An Phu Ward, Thu Duc City",
-    title: "The Privé: Large, Well Priced, and Missing a Handover Date | PaceLand",
+    title: "The Privé: Large, Well Priced, First Handovers From Q3 2027 | PaceLand",
     description:
-      "The Privé is a 6.7 hectare, twelve-tower project of 3,175 apartments at Nam Rach Chiec by Bluemarq Group. Construction is advanced, but the handover date has not been published.",
+      "The Privé is a 6.7 hectare, twelve-tower project of 3,175 apartments at Nam Rach Chiec by Bluemarq Group. Phase 1 topped out in November 2026; the first apartments are expected from Q3 2027.",
     keywords:
       "The Prive Ho Chi Minh City, Nam Rach Chiec apartment, Bluemarq Group, Dat Xanh, luxury apartment Thu Duc foreigner",
-    h1: "The open question here is the handover date",
-    sub: "Twelve towers, 3,175 apartments, twenty-five per cent building density and a reference price of about VND 133 million per m&sup2;. Construction is well advanced. What the developer has not published is when it hands over.",
+    h1: "Handovers have a start date. Your tower does not, yet",
+    sub: "Twelve towers, 3,175 apartments, twenty-five per cent building density and a reference price of about VND 133 million per m&sup2;. Phase 1 topped out on 7 November 2026 and the developer expects to hand over the first apartments from the third quarter of 2027. It has not published a date for each tower.",
     chips: [
       { n: "12", t: "towers" },
       { n: "3,175", t: "apartments" },
       { n: "25%", t: "building density" }
     ],
     quyetDinh: {
-      tieuDe: "Everything is published except the one date that costs you money",
+      tieuDe: "The date that costs you money is the one for your own tower",
       doan: [
-        "The Prive is generous with detail. Six point seven hectares at Nam Rach Chiec, twelve towers of thirty-three to thirty-five floors, 3,175 apartments from one to three bedrooms plus duplexes and penthouses, building density of twenty-five per cent, three sides along the Giong Ong To river. The reference price of about VND 133 million per m&sup2; (before VAT, measured to the centre of the wall, July 2026) is low for a luxury product in the Eastern districts. Construction is real and verifiable: by August 2026 tower 8 had reached floor 27 and towers 5 to 7 had completed floor 20.",
-        "The handover date is listed as being updated. That is the developer's own wording, and we are not going to improve on it by guessing.",
-        "For a Vietnamese buyer putting down a deposit near home, an open handover date is an irritation. For a foreign buyer it is the central term of the deal. Your instalments are tied to a construction calendar; your fifty-year ownership term starts from the issue of the certificate, not from the day you pay; and if you are buying to let, every month of delay is a month of rent that does not exist. A schedule without an end date is a schedule you cannot price.",
+        "The Prive is generous with detail. Six point seven hectares at Nam Rach Chiec, twelve towers of thirty-three to thirty-five floors, 3,175 apartments from one to three bedrooms plus duplexes and penthouses, building density of twenty-five per cent, three sides along the Giong Ong To river. The reference price of about VND 133 million per m&sup2; (before VAT, measured to the centre of the wall, July 2026) is low for a luxury product in the Eastern districts. Construction is real and verifiable: phase 1 topped out on 7 November 2026 and the phase 2 towers are still rising.",
+        "At the topping-out ceremony the developer said it expects to hand over the first apartments from the third quarter of 2027. That is a start for the project as a whole, not a commitment for any particular tower, and we are not going to guess at the rest.",
+        "For a Vietnamese buyer putting down a deposit near home, a loose handover date is an irritation. For a foreign buyer it is the central term of the deal. Your instalments are tied to a construction calendar; your fifty-year ownership term starts from the issue of the certificate, not from the day you pay; and if you are buying to let, every month of delay is a month of rent that does not exist. A schedule without an end date is a schedule you cannot price.",
         "This does not make it a bad purchase. It makes the handover clause the thing to negotiate and to get in writing, with whatever the contract provides if the date slips, before any money moves. Twelve towers also means twelve separate foreign quotas, so there is usually room somewhere in the project even when a particular tower is closed."
       ]
     },
@@ -750,14 +750,14 @@ const DU_AN = [
         "Reference price",
         "About VND 133 million per m&sup2;, before VAT, measured to the centre of the wall (July 2026). Entry around VND 6.6 billion"
       ],
-      ["Construction (August 2026)", "Tower 8 at floor 27; towers 5 to 7 had completed floor 20"],
-      ["Handover", "<b>Not published.</b> The developer lists it as being updated"],
+      ["Construction (November 2026)", "Phase 1 topped out on 7 November 2026; phase 2 towers still rising"],
+      ["Handover", "First apartments expected from Q3 2027. <b>No date published for each tower</b>"],
       ["Foreign ceiling", "30% of each tower, counted tower by tower"]
     ],
     luuY: [
-      "<b>Get the handover date into the contract.</b> It is the term that is missing from the public material, and it is the one that governs your instalments, your rent and the start of your fifty-year clock.",
+      "<b>Get your tower's handover date into the contract.</b> The developer has published a start, the third quarter of 2027 for the first apartments, but not a date for each tower. That date governs your instalments, your rent and the start of your fifty-year clock.",
       "<b>Check how the price is measured.</b> About VND 133 million per m&sup2; is quoted to the centre of the wall and before VAT. Measured differently, or after tax and the maintenance fee, the number per usable square metre is higher.",
-      "<b>Use the construction progress.</b> Floor counts as of August 2026 are published per tower. A tower further along is a shorter wait and a shorter payment exposure."
+      "<b>Use the construction progress.</b> Phase 1 has topped out and phase 2 is still rising. A tower further along is a shorter wait and a shorter payment exposure."
     ]
   },
 
@@ -942,7 +942,7 @@ const BO_SUNG = {
     chuDauTu: {
       doan: [
         "SonKim Land is the developer. The name that will mean something to you is The Metropole Thu Thiem, which is theirs, and the Gateway Thao Dien cluster next door, which they delivered in 2018. The Berkley is the final plot of that cluster.",
-        "SonKim Land is also behind the proposed Megapolis development at Thu Thiem station, announced with Hong Kong's MTR in September 2026. None of that guarantees anything about your purchase, but it does mean the company has delivered buildings at this address before and is still trading under the same name &mdash; which is more than can be said for every developer in this market."
+        "SonKim Land is also behind Metronas Thu Thiem, the mixed-use project beside the future Thu Thiem station that the market used to call The Megapolis; the new name and its first two towers, The Orbis, were announced on 14 December 2026 and nothing there is on sale yet. None of that guarantees anything about your purchase, but it does mean the company has delivered buildings at this address before and is still trading under the same name &mdash; which is more than can be said for every developer in this market."
       ]
     }
   },
@@ -1018,9 +1018,9 @@ const BO_SUNG = {
     loaiCanMoTa:
       "Prices are the developer's phase 3 reference figures from July 2026 and are not a quote. Later phases are priced separately, so ask for the sheet that covers the tower and the unit you are actually being offered, and check its date.",
     matBangMoTa:
-      "The six towers sit in two clusters on either side of a central access road, with the creek along the southern edge. Which cluster you are in decides your outlook and how far you walk to the podium retail.",
+      "The six towers sit in two clusters on either side of a central access road, with the creek along the eastern edge, behind the towers. Which cluster you are in decides your outlook and how far you walk to the podium retail.",
     tienDoDoan: [
-      "All six towers reached their top floor on 12 August 2026, and handover began in the second quarter of 2026. A buyer arriving now is joining near the end of the schedule rather than the start of it, which shortens both the wait and the period your money is exposed.",
+      "All six towers reached their top floor on 12 August 2026. The developer expects to start handing over from the third quarter of 2027; facade, services and interior work come first.",
       "The photograph below is dated February 2026 and names each tower, so you can see the state each one was in six months before topping out: Strait and Grove in dark cladding on the left, and Lagoon, Cove, Alpine and Forest still in green site netting on the right."
     ],
     tienIchTieuDe: "What Gamuda Land has committed to building",
@@ -1044,8 +1044,8 @@ const BO_SUNG = {
     phanKhuMoTa:
       "Eaton Park sold in two phases. The phase decides your handover position and, because the foreign cap is counted per building, your quota. Each tower carries its own 30% ceiling.",
     phanKhu: [
-      ["Phase 1", "Towers A1 Alpine, A2 Forest, A3 Cove, A4 Lagoon", "Handover under way"],
-      ["Phase 2", "Towers A5 Grove, A6 Strait", "Selling"]
+      ["Phase 1", "Towers A5 Grove, A6 Strait", "Topped out; developer's website lists handover for Q2 2027"],
+      ["Phase 2", "Towers A1 Alpine, A2 Forest, A3 Cove, A4 Lagoon", "Topped out; developer's website lists handover for Q4 2027"]
     ]
   },
 
@@ -1141,7 +1141,7 @@ const BO_SUNG = {
   "the-prive.html": {
     anhTieuDe: "Twelve towers on a bend in the river",
     anhMoTa:
-      "A render of the completed scheme, two photographs of the show apartment, and the developer&rsquo;s ground-floor masterplan. The developer has not published dated construction photographs, which is consistent with the gap in its published information discussed above.",
+      "A render of the completed scheme, two photographs of the show apartment, and the developer&rsquo;s ground-floor masterplan. None of these is a construction photograph; ask for dated ones of your own tower before you decide.",
     anh: [
       {
         src: "/assets/img/media/the-prive-2.jpg",
@@ -1204,8 +1204,8 @@ const BO_SUNG = {
     matBangMoTa:
       "The ground-floor plan shows how the twelve towers are strung along the river with the amenity decks, pools and courts between them. Which tower you are in decides whether you face the water, the internal landscaping or the expressway.",
     tienDoDoan: [
-      "Construction is real and verifiable. As at August 2026 tower 8 had reached floor 27, and towers 5 to 7 had completed floor 20.",
-      "The handover date is another matter: the developer lists it as being updated, and we are not going to improve on that by guessing. For a foreign buyer this is the central term of the deal, because your instalments are tied to a construction calendar and your fifty-year clock starts at the certificate. Get the date, and whatever remedy applies if it slips, into the contract before any money moves."
+      "Construction is real and verifiable. Phase 1 topped out on 7 November 2026, and the phase 2 towers are still rising.",
+      "The handover date is less precise: the developer expects the first apartments from the third quarter of 2027 and has not published a date for each tower. For a foreign buyer this is the central term of the deal, because your instalments are tied to a construction calendar and your fifty-year clock starts at the certificate. Get the date, and whatever remedy applies if it slips, into the contract before any money moves."
     ],
     tienIchTieuDe: "What Bluemarq has committed to building",
     tienIch: [

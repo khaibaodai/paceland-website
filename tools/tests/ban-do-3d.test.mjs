@@ -46,7 +46,7 @@ test("trang 3D đủ mô tả, ảnh chia sẻ và dữ liệu cấu trúc khớ
     const moTa = meta(/<meta name="description" content="([^"]+)">/);
     assert.ok(moTa.length >= 110 && moTa.length <= 170, `${rel}: mô tả dài ${moTa.length} ký tự`);
     assert.equal(meta(/<link rel="canonical" href="([^"]+)">/), url, `${rel}: canonical sai`);
-    assert.match(meta(/<meta property="og:image" content="([^"]+)">/), /^https:\/\/.+\.jpg$/, `${rel}: thiếu ảnh chia sẻ`);
+    assert.match(meta(/<meta property="og:image" content="([^"]+)">/), /^https:\/\/.+\.jpg(\?v=\w+)?$/, `${rel}: thiếu ảnh chia sẻ`);
     assert.equal((h.match(/<h1[\s>]/g) || []).length, 1, `${rel}: phải có đúng một thẻ h1`);
     const ld = [...h.matchAll(/<script type="application\/ld\+json"[^>]*>([\s\S]*?)<\/script>/g)].map((m) => JSON.parse(m[1]));
     const loai = (t) => ld.find((x) => x["@type"] === t);
@@ -74,7 +74,9 @@ test("nút bản đồ 3D trên trang dự án trỏ tới trang 3D có thật",
     if (!url) continue;
     n++;
     const page = "du-an/" + f.replace(/\.json$/, ".html");
-    assert.ok(exists(url.replace(/^\//, "")), `${f}: banDo3D.url ${url} không có file`);
+    const [tep, diem] = url.replace(/^\//, "").split("#");   // /3d/tp-hcm.html#<id>: mở bản đồ TP.HCM ngay tại dự án
+    assert.ok(exists(tep), `${f}: banDo3D.url ${url} không có file`);
+    if (diem) assert.ok(read(tep).includes(`data-toi="${diem}"`), `${f}: ${tep} chưa có dự án ${diem}`);
     assert.ok(read(page).includes(`href="${url}"`), `${page}: chưa có nút bản đồ 3D`);
   }
   assert.ok(n >= 1, "chưa dự án nào có banDo3D");

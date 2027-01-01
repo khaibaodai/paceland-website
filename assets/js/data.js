@@ -118,12 +118,12 @@ const PROJECTS = [
     "type": "Căn hộ",
     "status": "Đang mở bán",
     "offmarket": false,
-    "badge": "2 mặt sông Giồng Ông Tố",
+    "badge": "3 mặt sông Giồng Ông Tố",
     "priceText": "Từ ~6,6 tỉ",
     "priceValue": 6.6,
     "beds": "1–3 PN, Duplex & Penthouse",
     "size": "49,8 – 98,5 m²",
-    "handover": "Đang cập nhật",
+    "handover": "Căn đầu tiên từ quý III/2027",
     "cover": "assets/img/media/the-prive-2.jpg",
     "gallery": [
       "assets/img/media/the-prive-1.jpg",
@@ -133,7 +133,7 @@ const PROJECTS = [
     "short": "Tổ hợp căn hộ hạng sang 6,7 ha của Bluemarq Group (Đất Xanh cũ) tại Nam Rạch Chiếc — 12 tháp, 3.175 căn, ba mặt giáp sông Giồng Ông Tố, thiết kế chuẩn resort.",
     "description": [
       "The Privé là dự án căn hộ hạng sang quy mô 6,7 ha do Bluemarq Group (tiền thân Tập đoàn Đất Xanh) phát triển tại khu Nam Rạch Chiếc, phường An Phú (cũ), TP. Thủ Đức — cạnh đường Song Hành cao tốc, ba mặt giáp sông Giồng Ông Tố. Dự án gồm 12 tháp cao 33–35 tầng với 3.175 căn hộ 1–3 phòng ngủ, duplex và penthouse, diện tích phổ biến 49,8–98,5 m², mật độ xây dựng chỉ 25%.",
-      "Đơn giá tham khảo từ khoảng 133 triệu/m² (chưa VAT, tính theo tim tường — 07/2026). Hệ tiện ích nội khu dày đặc theo phong cách resort: 3 hồ bơi, phòng gym & boxing, golf 3D, sân tennis và pickleball, rạp phim mini, khu co-working, trường mầm non và trạm sạc xe điện. Tiến độ thực tế tháng 8/2026: tháp 8 đã lên tầng 27, các tháp 5–7 hoàn thành sàn tầng 20.",
+      "Đơn giá tham khảo từ khoảng 133 triệu/m² (chưa VAT, tính theo tim tường — 07/2026). Hệ tiện ích nội khu dày đặc theo phong cách resort: 3 hồ bơi, phòng gym & boxing, golf 3D, sân tennis và pickleball, rạp phim mini, khu co-working, trường mầm non và trạm sạc xe điện. Giai đoạn 1 cất nóc ngày 7/11/2026; căn đầu tiên dự kiến bàn giao từ quý III/2027.",
       "Với vị trí giữa tam giác Thủ Thiêm – An Phú – The Global City và nguồn cung căn hộ hạng sang khan hiếm tại Khu Đông, The Privé thuộc nhóm dự án được PaceLand theo sát giỏ hàng từng đợt mở bán — khách trong mạng lưới được ưu tiên căn tầng đẹp, view sông."
     ],
     "amenities": [
@@ -157,22 +157,22 @@ const PROJECTS = [
     "type": "Căn hộ",
     "status": "Đang mở bán",
     "offmarket": false,
-    "badge": "Bàn giao từ 2026",
+    "badge": "Cả 6 tháp đã cất nóc",
     "priceText": "Từ 9,5 tỉ",
     "priceValue": 9.5,
     "beds": "1–3 PN & Penthouse",
     "size": "51,9 – 104,8 m²",
-    "handover": "Từ Q2/2026",
+    "handover": "Từ quý III/2027",
     "cover": "assets/img/media/eaton-park-1.jpg",
     "gallery": [
       "assets/img/media/eaton-park-1.jpg",
       "assets/img/media/eaton-park-2.jpg",
       "assets/img/media/eaton-park-3.jpg"
     ],
-    "short": "Tổ hợp căn hộ hạng sang 3,76 ha của Gamuda Land (Malaysia) ngay mặt tiền Mai Chí Thọ — 6 tháp, 1.980 căn hộ, bàn giao từ Quý 2/2026.",
+    "short": "Tổ hợp căn hộ hạng sang 3,76 ha của Gamuda Land (Malaysia) ngay mặt tiền Mai Chí Thọ — 6 tháp, 1.980 căn hộ, đã cất nóc cả 6 tháp, bàn giao từ quý III/2027.",
     "description": [
       "Eaton Park do Gamuda Land — nhà phát triển Malaysia hoạt động tại Việt Nam từ 2007 — xây dựng trên khu đất 3,76 ha mặt tiền đại lộ Mai Chí Thọ, phường An Phú (cũ), TP. Thủ Đức. Quy mô 6 tháp cao 29–39 tầng gồm 1.980 căn hộ cùng 72 shophouse; kết nối thẳng về Thủ Thiêm, Quận 1 và cao tốc đi sân bay Long Thành.",
-      "Cơ cấu căn: 1PN (51,9–55,8 m²), 2PN (71,7–79,5 m²), 3PN (103,7–104,8 m²) và penthouse. Giá tham khảo giai đoạn 3 (07/2026): 1PN từ 9,5–10,5 tỉ; 2PN 13,5–15 tỉ; 3PN 20,5–21,5 tỉ. Bàn giao dự kiến từ Quý 2/2026 — thuộc nhóm dự án hạng sang hiếm hoi tại Khu Đông nhận nhà ngay trong năm. Toàn bộ 6 tháp đã cất nóc ngày 12/8/2026.",
+      "Cơ cấu căn: 1PN (51,9–55,8 m²), 2PN (71,7–79,5 m²), 3PN (103,7–104,8 m²) và penthouse. Giá tham khảo giai đoạn 3 (07/2026): 1PN từ 9,5–10,5 tỉ; 2PN 13,5–15 tỉ; 3PN 20,5–21,5 tỉ. Toàn bộ 6 tháp đã cất nóc ngày 12/8/2026; chủ đầu tư đặt mục tiêu bàn giao từ quý III/2027.",
       "Hai phân khu với 6 tháp đặt tên theo cảnh quan (Alpine, Forest, Cove, Lagoon, Grove, Strait). Tệp khách thuê chuyên gia quanh trục Mai Chí Thọ giúp Eaton Park vừa phù hợp ở thực vừa cho dòng tiền cho thuê ổn định — PaceLand tư vấn chọn tháp, tầng và layout theo mục tiêu của từng khách hàng."
     ],
     "amenities": [
@@ -185,8 +185,8 @@ const PROJECTS = [
       "Sân chơi trẻ em"
     ],
     "zones": [
-      { "name": "Phân khu 1", "type": "Tháp A1 Alpine · A2 Forest · A3 Cove · A4 Lagoon", "status": "Đang bàn giao" },
-      { "name": "Phân khu 2", "type": "Tháp A5 Grove · A6 Strait", "status": "Đang mở bán" }
+      { "name": "Giai đoạn 1", "type": "Tháp A5 Grove · A6 Strait", "status": "Đã cất nóc" },
+      { "name": "Giai đoạn 2", "type": "Tháp A1 Alpine · A2 Forest · A3 Cove · A4 Lagoon", "status": "Đã cất nóc" }
     ]
   },
   {
@@ -589,6 +589,74 @@ const PROJECTS = [
     ]
   },
   {
+    "id": "sarene",
+    "name": "Sarene",
+    "developer": "Đại Quang Minh (THACO)",
+    "location": "KĐT Sala, P. An Khánh (Thủ Thiêm, Quận 2 cũ), TP.HCM",
+    "area": "Khu Đông",
+    "segment": "Hạng sang",
+    "type": "Căn hộ",
+    "status": "Đang mở bán",
+    "offmarket": false,
+    "badge": "4 tháp 25 tầng",
+    "priceText": "Liên hệ bảng giá",
+    "priceValue": 0,
+    "beds": "1–4 PN",
+    "size": "68–180 m² thông thủy",
+    "handover": "Dự kiến tháng 12/2027",
+    "cover": "https://khaibaodai.github.io/paceland-3d/tp-hcm/ho-so/sarene.jpg",
+    "anhThe": "https://khaibaodai.github.io/paceland-3d/tp-hcm/ho-so/sarene-the.webp",
+    "gallery": [
+      "https://khaibaodai.github.io/paceland-3d/tp-hcm/ho-so/sarene.jpg"
+    ],
+    "short": "Bốn tháp 25 tầng với 493 căn hộ ở phía bắc khu đô thị Sala, Thủ Thiêm. Chủ đầu tư Đại Quang Minh dự kiến bàn giao tháng 12/2027.",
+    "description": [
+      "Sarene là khu căn hộ kết hợp thương mại ở lô 6.8, phân khu phía bắc của khu đô thị Sala, phường An Khánh (Thủ Thiêm, Quận 2 cũ). Chủ đầu tư là Công ty CP Đầu tư Địa ốc Đại Quang Minh, thành viên THACO. Dự án có bốn tháp 25 tầng đặt trên khối đế ba tầng, tổng cộng 493 căn hộ và 60 căn khối đế trên khu đất 1,63 ha.",
+      "Hai tháp Residence có 8–9 căn mỗi tầng, bàn giao hoàn thiện cơ bản. Hai tháp Edition chỉ có 3–4 căn mỗi tầng, bàn giao thô để chủ nhà tự thiết kế. Diện tích thông thủy từ khoảng 68 m² cho căn 1 phòng ngủ tới 180 m² cho căn 4 phòng ngủ.",
+      "Dự án khởi công ngày 13/1/2026, báo chí đưa tin mở bán ngày 3/9/2026. Chủ đầu tư dự kiến hoàn thành và bàn giao vào tháng 12/2027."
+    ],
+    "amenities": [
+      "Hồ bơi ion muối 35 m",
+      "Onsen, sauna",
+      "Phòng gym, yoga",
+      "Nhà tiện ích Central Pavilion"
+    ]
+  },
+  {
+    "id": "savila",
+    "name": "Savila",
+    "developer": "Đại Quang Minh (THACO)",
+    "location": "KĐT Sala, P. An Khánh (Thủ Thiêm, Quận 2 cũ), TP.HCM",
+    "area": "Khu Đông",
+    "segment": "Hạng sang",
+    "type": "Căn hộ",
+    "status": "Đang mở bán",
+    "offmarket": false,
+    "badge": "56 căn hộ lớn",
+    "priceText": "Liên hệ bảng giá",
+    "priceValue": 0,
+    "beds": "4 PN",
+    "size": "274–290 m² thông thủy",
+    "handover": "Dự kiến tháng 9/2027",
+    "cover": "https://khaibaodai.github.io/paceland-3d/tp-hcm/ho-so/savila.jpg",
+    "anhThe": "https://khaibaodai.github.io/paceland-3d/tp-hcm/ho-so/savila-the.webp",
+    "gallery": [
+      "https://khaibaodai.github.io/paceland-3d/tp-hcm/ho-so/savila.jpg"
+    ],
+    "short": "Hai tháp 12 tầng chỉ có 56 căn hộ rộng khoảng 274–290 m² ở phía nam khu đô thị Sala, Thủ Thiêm. Chủ đầu tư Đại Quang Minh dự kiến bàn giao tháng 9/2027.",
+    "description": [
+      "Savila là dự án căn hộ diện tích lớn ở lô C2, phân khu phía nam của khu đô thị Sala, phường An Khánh (Thủ Thiêm, Quận 2 cũ), sát trường Việt Úc. Chủ đầu tư là Công ty CP Đầu tư Địa ốc Đại Quang Minh, thành viên THACO.",
+      "Hai tháp cao 12 tầng, mỗi tầng một tháp chỉ 4 căn và căn nào cũng ở góc, có thang máy riêng. 56 căn hộ nằm ở tầng 5–11, rộng khoảng 274–290 m² thông thủy, bàn giao thô. Ba tầng dưới là 40 căn khối đế; tầng 4 và sân thượng dành cho tiện ích.",
+      "Dự án động thổ ngày 3/4/2026, báo chí đưa tin mở bán ngày 3/9/2026. Tới tháng 10/2026 công trình đã lên khỏi mặt đất và đang đổ sàn các tầng nổi. Chủ đầu tư dự kiến bàn giao vào tháng 9/2027."
+    ],
+    "amenities": [
+      "Hồ bơi vô cực 30 m trên sân thượng",
+      "Khu tắm khoáng, xông hơi",
+      "Mini golf, đường đi bộ",
+      "Phòng tiệc riêng"
+    ]
+  },
+  {
     "id": "palm-city",
     "name": "Palm City",
     "developer": "Cty Nam Rạch Chiếc (Tiến Phước – Trần Thái – Gateway)",
@@ -679,14 +747,14 @@ const PROJECTS = [
     "badge": "Bàn giao hoàn thiện",
     "priceText": "≈250 tr/m² (tham khảo 09/2026)",
     "priceValue": 15,
-    "beds": "Đang cập nhật",
+    "beds": "1–3 PN",
     "size": "85 căn · 21 tầng",
-    "handover": "Đã thi công hoàn thiện",
+    "handover": "Đã bàn giao những căn đầu tiên",
     "cover": "assets/img/media/the-berkley.jpg",
     "gallery": [
       "assets/img/media/the-berkley.jpg"
     ],
-    "short": "Tòa căn hộ hạng sang 21 tầng chỉ 85 căn của SonKim Land tại Thảo Điền — đã thi công hoàn thiện, cách ga An Phú tuyến Metro số 1 vài phút đi bộ, ra mắt 16/3/2026.",
+    "short": "Tòa căn hộ hạng sang 21 tầng chỉ 85 căn của SonKim Land tại Thảo Điền — đã hoàn thiện và bàn giao những căn đầu tiên, cách ga An Phú tuyến Metro số 1 vài phút đi bộ, ra mắt 16/3/2026.",
     "description": [
       "The Berkley tọa lạc tại 177 Võ Nguyên Giáp, phường An Khánh (khu Thảo Điền cũ) — tòa tháp 21 tầng với vỏn vẹn 85 căn hộ, con số hiếm thấy ở phân khúc hạng sang vốn thường tính bằng nghìn căn. Dự án do SonKim Land phát triển, ra mắt ngày 16/3/2026 khi phần thi công đã hoàn thiện: khách xem căn thật, không mua trên giấy.",
       "Vị trí nằm gần ga An Phú của tuyến Metro số 1, giữa cộng đồng cư dân quốc tế Thảo Điền với hệ trường quốc tế, nhà hàng và tiện ích ven sông dày đặc bậc nhất TP.HCM. Đơn giá tham khảo quanh 250 triệu/m² (09/2026).",
@@ -701,35 +769,35 @@ const PROJECTS = [
   },
   {
     "id": "the-megapolis-thu-thiem",
-    "name": "The Megapolis Thủ Thiêm",
-    "developer": "SonKim Land (đề xuất, hợp tác MTR)",
-    "location": "Khu ga Thủ Thiêm, TP. Thủ Đức",
+    "name": "Metronas Thủ Thiêm",
+    "developer": "SonKim Land",
+    "location": "Cạnh ga Thủ Thiêm, P. An Khánh (Quận 2 cũ)",
     "area": "Khu Đông",
     "segment": "Hạng sang",
     "type": "Căn hộ",
     "status": "Sắp ra mắt",
     "offmarket": false,
-    "badge": "Phức hợp TOD ga Thủ Thiêm",
+    "badge": "Tên cũ: The Megapolis",
     "priceText": "Chưa công bố",
     "priceValue": 0,
-    "beds": "Đang cập nhật",
-    "size": "Khu đất ga 17,2 ha",
-    "handover": "Đang cập nhật",
+    "beds": "1–4 PN, duplex, penthouse",
+    "size": "45–228 m² (căn 1–4 PN, tham khảo)",
+    "handover": "Chưa công bố",
     "cover": "assets/img/media/the-megapolis-thu-thiem.jpg",
     "gallery": [
       "assets/img/media/the-megapolis-thu-thiem.jpg"
     ],
-    "short": "Đề xuất khu đô thị phức hợp TOD của SonKim Land quanh ga Thủ Thiêm — điểm gặp của Metro số 2, đường sắt tốc độ cao Bắc – Nam và tuyến Thủ Thiêm – Long Thành; đã ký MOU với MTR ngày 9/9/2026.",
+    "short": "Tên chính thức từ 14/12/2026 của The Megapolis Thủ Thiêm, khu phức hợp cạnh ga Thủ Thiêm do SonKim Land phát triển. Phân khu đầu tiên The Orbis dự kiến có hai tháp căn hộ 53 và 60 tầng; chưa có ngày mở bán và bảng giá.",
     "description": [
-      "The Megapolis Thủ Thiêm là đề xuất phát triển khu đô thị phức hợp theo mô hình TOD (đô thị gắn nhà ga) trên khu đất ga Thủ Thiêm rộng 17,2 ha — nơi hội tụ ba tuyến hạ tầng chiến lược: Metro số 2, đường sắt tốc độ cao Bắc – Nam và tuyến Thủ Thiêm – Long Thành đi sân bay quốc tế mới.",
-      "Ngày 9/9/2026, SonKim Land ký biên bản ghi nhớ hợp tác với MTR — nhà phát triển TOD vận hành hệ thống metro Hong Kong — với quy mô đề xuất khoảng 550.000 m² sàn thương mại, văn phòng và khách sạn. Dự án đang ở giai đoạn đề xuất: chưa mở bán, chưa có bảng giá.",
-      "PaceLand theo sát tiến trình pháp lý của dự án. Khách quan tâm mô hình TOD đầu tiên tại Thủ Thiêm nên đăng ký sớm để nhận thông tin ngay khi có cấu trúc sản phẩm chính thức."
+      "Metronas Thủ Thiêm là tên chính thức SonKim Land công bố ngày 14/12/2026 cho khu đô thị phức hợp ga Thủ Thiêm, trước đây thị trường gọi là The Megapolis Thủ Thiêm. Khu đất nằm giữa đại lộ Mai Chí Thọ và đường Lương Định Của, cạnh nhà ga đón metro số 2, tuyến Thủ Thiêm – Long Thành và đường sắt tốc độ cao Bắc – Nam.",
+      "Phân khu đầu tiên là The Orbis, hai tháp dự kiến cao 53 và 60 tầng với căn 1–4 phòng ngủ, duplex và penthouse. Cả khu dự kiến gần 4.000 căn hộ cùng khoảng 550.000 m² sàn thương mại, văn phòng, khách sạn. Tính đến 1/1/2027, chủ đầu tư chưa công bố ngày khởi công, ngày mở bán và bảng giá.",
+      "PaceLand theo dõi hồ sơ pháp lý của dự án và báo cho khách khi có văn bản đủ điều kiện bán."
     ],
     "amenities": [
-      "Điểm gặp 3 tuyến đường sắt",
-      "MOU SonKim Land × MTR (9/9/2026)",
-      "≈550.000 m² TMDV (đề xuất)",
-      "Mô hình TOD đầu tiên tại Thủ Thiêm"
+      "Cạnh ga của 3 tuyến đường sắt",
+      "The Orbis: 2 tháp 53 và 60 tầng",
+      "Gần 4.000 căn hộ (dự kiến)",
+      "≈550.000 m² thương mại (dự kiến)"
     ]
   },
   {
@@ -742,20 +810,20 @@ const PROJECTS = [
     "type": "Nhà phố thương mại",
     "status": "Đang mở bán",
     "offmarket": false,
-    "badge": "Cất nóc 12/2025",
+    "badge": "Bàn giao từ 12/2026",
     "priceText": "Liên hệ bảng giá",
     "priceValue": 0,
     "beds": "Nhà phố · shophouse · biệt thự song lập",
     "size": "8,6 ha · 355 căn",
-    "handover": "Từ quý IV/2026",
+    "handover": "Đợt đầu từ 26/12/2026",
     "cover": "assets/img/media/senturia-an-phu.jpg",
     "gallery": [
       "assets/img/media/senturia-an-phu.jpg"
     ],
-    "short": "Khu compound thấp tầng 8,6 ha của Tiến Phước tại Nam Rạch Chiếc — 355 căn nhà phố, shophouse và biệt thự song lập mặt tiền đường Song Hành cao tốc; cất nóc 12/2025, bàn giao từ quý IV/2026.",
+    "short": "Khu compound thấp tầng 8,6 ha của Tiến Phước tại Nam Rạch Chiếc — 355 căn nhà phố, shophouse và biệt thự song lập mặt tiền đường Song Hành cao tốc; cất nóc 12/2025, bàn giao đợt đầu từ 26/12/2026.",
     "description": [
       "Senturia An Phú là khu nhà ở thấp tầng quy mô 8,6 ha do Tiến Phước phát triển tại Nam Rạch Chiếc, mặt tiền đường Song Hành cao tốc Long Thành. Dự án gồm 355 căn: 202 nhà phố liên kế, 91 nhà phố thương mại và 62 biệt thự song lập trong compound an ninh khép kín.",
-      "Toàn khu đã cất nóc ngày 29/12/2025, dự kiến bàn giao từ quý IV/2026 — khách mua giai đoạn này nhìn được sản phẩm thật và đo đếm chính xác tiến độ. Vị trí nằm giữa tam giác An Phú – The Global City – The Privé, hưởng trọn hạ tầng và tiện ích của cụm dự án Nam Rạch Chiếc.",
+      "Toàn khu cất nóc ngày 29/12/2025 và bàn giao đợt đầu từ ngày 26/12/2026, nên anh/chị xem được nhà thật trước khi quyết định. Vị trí nằm giữa tam giác An Phú – The Global City – The Privé, hưởng trọn hạ tầng và tiện ích của cụm dự án Nam Rạch Chiếc.",
       "Nhà phố xây sẵn trong compound tại Khu Đông là dòng sản phẩm khan hiếm; Senturia An Phú thuộc nhóm được khách tích sản hỏi nhiều nhất trong danh mục thấp tầng của PaceLand."
     ],
     "amenities": [
@@ -1962,11 +2030,11 @@ const POSTS = [
     "date": "10/09/2026",
     "readtime": "7 phút đọc",
     "cover": "assets/img/media/eaton-park-2.jpg",
-    "excerpt": "Với ~8 tỉ: The Privé cho căn 1PN từ ~6,6 tỉ (đơn giá ~133 triệu/m²) và còn dư ngân sách; Eaton Park cần nhích lên ~9,5 tỉ nhưng nhận nhà ngay từ Quý 2/2026. Bảng so sánh 8 tiêu chí và gợi ý chọn theo từng mục tiêu.",
+    "excerpt": "Với ~8 tỉ: The Privé cho căn 1PN từ ~6,6 tỉ (đơn giá ~133 triệu/m²) và còn dư ngân sách; Eaton Park cần nhích lên ~9,5 tỉ, đổi lại cả 6 tháp đã cất nóc. Bảng so sánh 8 tiêu chí và gợi ý chọn theo từng mục tiêu.",
     "body": [
       {
         "t": "p",
-        "c": "Trả lời nhanh: với đúng <b>8 tỉ</b>, <a href='/du-an/the-prive.html'>The Privé</a> là lựa chọn vừa vặn — căn 1PN từ ~6,6 tỉ (đơn giá tham khảo ~133 triệu/m² tim tường, chưa VAT — 07/2026), còn dư ngân sách cho nội thất và chi phí. <a href='/du-an/eaton-park.html'>Eaton Park</a> có 1PN từ ~9,5 tỉ — vượt tầm 8 tỉ khoảng 15–20%, đổi lại <b>nhận nhà ngay từ Quý 2/2026</b>."
+        "c": "Trả lời nhanh: với đúng <b>8 tỉ</b>, <a href='/du-an/the-prive.html'>The Privé</a> là lựa chọn vừa vặn — căn 1PN từ ~6,6 tỉ (đơn giá tham khảo ~133 triệu/m² tim tường, chưa VAT — 07/2026), còn dư ngân sách cho nội thất và chi phí. <a href='/du-an/eaton-park.html'>Eaton Park</a> có 1PN từ ~9,5 tỉ — vượt tầm 8 tỉ khoảng 15–20%, đổi lại <b>cả 6 tháp đã cất nóc từ 12/8/2026</b>, bàn giao từ quý III/2027."
       },
       {
         "t": "p",
@@ -1992,7 +2060,7 @@ const POSTS = [
             ],
             [
               "Vị trí",
-              "Nam Rạch Chiếc — 2 mặt sông Giồng Ông Tố",
+              "Nam Rạch Chiếc — 3 mặt sông Giồng Ông Tố",
               "Mặt tiền đại lộ Mai Chí Thọ"
             ],
             [
@@ -2012,8 +2080,8 @@ const POSTS = [
             ],
             [
               "Bàn giao",
-              "Đang cập nhật",
-              "Từ Quý 2/2026 (PK1 đang bàn giao)"
+              "Căn đầu từ quý III/2027",
+              "Từ quý III/2027, cả 6 tháp đã cất nóc"
             ],
             [
               "Mật độ & tiện ích",
@@ -2022,8 +2090,8 @@ const POSTS = [
             ],
             [
               "Thế mạnh nổi bật",
-              "Giá vào thấp hơn, quỹ căn lớn, 2 mặt sông",
-              "Nhận nhà ngay, chuẩn bàn giao Gamuda, tệp khách thuê chuyên gia"
+              "Giá vào thấp hơn, quỹ căn lớn, 3 mặt sông",
+              "Xong kết cấu cả 6 tháp, chuẩn bàn giao Gamuda, tệp khách thuê chuyên gia"
             ]
           ]
         }
@@ -2036,7 +2104,7 @@ const POSTS = [
         "t": "ul",
         "c": [
           "<b>Ngân sách đúng 8 tỉ, ưu tiên vừa túi:</b> The Privé — vào 1PN từ ~6,6 tỉ, còn dư 1–1,5 tỉ dự phòng nội thất, thuế phí.",
-          "<b>Cần ở ngay hoặc cho thuê ngay trong 2026:</b> Eaton Park — bàn giao từ Q2/2026, trục Mai Chí Thọ có sẵn tệp khách thuê chuyên gia nước ngoài.",
+          "<b>Muốn dự án đã xong phần thô toàn khu:</b> Eaton Park — cả 6 tháp cất nóc từ 12/8/2026, bàn giao từ quý III/2027, trục Mai Chí Thọ có sẵn tệp khách thuê chuyên gia nước ngoài.",
           "<b>Đầu tư đón chu kỳ giá:</b> The Privé mở bán nhiều đợt theo 12 tháp — cơ hội vào sớm ở các đợt giá đầu; Eaton Park mặt bằng giá đã qua 3 giai đoạn.",
           "<b>Dùng đòn bẩy ngân hàng:</b> tính thử lãi vay và dòng tiền tại <a href='/cong-cu.html'>Công cụ tài sản PaceLand</a> trước khi quyết định."
         ]
@@ -2049,7 +2117,7 @@ const POSTS = [
         "t": "ul",
         "c": [
           "<b>8 tỉ mua được căn nào ở Eaton Park?</b> — Rất khó: 1PN đã từ ~9,5 tỉ (07/2026). Cần nhích ngân sách, hoặc chọn The Privé.",
-          "<b>The Privé bao giờ bàn giao?</b> — Chủ đầu tư chưa công bố mốc chính thức; PaceLand cập nhật theo từng đợt mở bán.",
+          "<b>The Privé bao giờ bàn giao?</b> — Căn đầu tiên dự kiến từ quý III/2027, chủ đầu tư công bố tại lễ cất nóc giai đoạn 1 ngày 7/11/2026; mốc riêng của từng tháp chưa công bố.",
           "<b>Giá trên đã gồm VAT chưa?</b> — Chưa: đơn giá The Privé ~133 tr/m² là giá tim tường chưa VAT; số Eaton Park là giá giỏ hàng GĐ3 tham khảo 07/2026."
         ]
       },
@@ -2098,7 +2166,7 @@ const POSTS = [
               "Hạng sang",
               "Từ ~6,6 tỉ",
               "49,8–98,5 m²",
-              "Đang cập nhật"
+              "Căn đầu từ quý III/2027"
             ],
             [
               "<a href='/du-an/eaton-park.html'>Eaton Park</a>",
@@ -2106,7 +2174,7 @@ const POSTS = [
               "Hạng sang",
               "Từ 9,5 tỉ",
               "51,9–104,8 m²",
-              "Từ Q2/2026"
+              "Từ quý III/2027"
             ],
             [
               "<a href='/du-an/one-central-saigon.html'>One Central Saigon</a>",

@@ -381,7 +381,7 @@ function renderProjectDetail(p, d) {
   }
   const td = d.tienDo;
   if (td && ((td.moc || []).length || td.intro)) {
-    h += dSec("Tiến độ xây dựng", td.capNhat);
+    h += dSec("Tiến độ xây dựng", td.capNhat, neo("tien-do"));
     h += dIntro(td.intro);
     h += dTable(td.moc);
     h += dImg(td.image, `Tiến độ ${p.name}`);
@@ -411,7 +411,7 @@ function renderProjectDetail(p, d) {
   }
   const mbg = d.matBang;
   if (mbg && (mbg.intro || mbg.image)) {
-    h += dSec(mbg.tieuDe || "Mặt bằng dự án");
+    h += dSec(mbg.tieuDe || "Mặt bằng dự án", "", neo("mat-bang"));
     h += dIntro(mbg.intro);
     h += dImg(mbg.image, `Mặt bằng ${p.name}`);
     if ((mbg.diem || []).length) h += dGems(mbg.diem);
@@ -441,7 +441,7 @@ function renderProjectDetail(p, d) {
   }
   const pl = d.phapLy;
   if (pl && (pl.items || []).length) {
-    h += dSec("Pháp lý dự án");
+    h += dSec("Pháp lý dự án", "", neo("phap-ly"));
     h += dIntro(pl.intro);
     h += `<ul class="mt-3" style="list-style:none;display:grid;gap:.5rem">${pl.items.map((x) => `<li style="display:flex;gap:.55rem;align-items:baseline"><span style="color:#1E7A3C;font-weight:800;flex:none">✓</span><span style="font-size:.94rem">${mdB(String(x))}</span></li>`).join("")}</ul>`;
     h += pl.note ? `<div class="mt-3" style="border:1px solid rgba(199,0,24,.2);background:rgba(199,0,24,.04);border-radius:10px;padding:.85rem 1.05rem;font-size:.9rem;max-width:78ch">${mdB(pl.note)}</div>` : "";
@@ -515,6 +515,10 @@ for (const p of PROJECTS) {
     address: { "@type": "PostalAddress", ...(dd.duong ? { streetAddress: dd.duong } : {}), addressLocality: "TP. Hồ Chí Minh", addressCountry: "VN" },
   };
   const seo = (detail && detail.seo) || {};
+  /* Mô tả viết tay dùng {gia} thay cho con số: giá lấy từ priceText, nên đổi giá ở data.js (hay trong admin) là mô tả đổi theo */
+  const giaGon = p.priceText.replace(/\s*\([^)]*\)/g, "").replace(/[~≈]\s*/g, "khoảng ").replace("tr/m²", "triệu/m²").replace(/^Từ/, "từ");
+  /* Ảnh khi gửi link (Zalo, Facebook): anhChiaSe là ảnh 1200×630 có tên dự án, không có thì dùng ảnh bìa */
+  const anhGui = seo.anhChiaSe ? { url: seo.anhChiaSe, alt: seo.altChiaSe || "", co: [1200, 630] } : null;
   const keuGoi = (detail && detail.keuGoi) || (thongTin ? { tieuDe: `Theo dõi thông tin ${p.name}`, moTa: "PaceLand cập nhật khi chủ đầu tư công bố thông tin mới." } : null);
   const coForm = !!(keuGoi && keuGoi.form);
 
@@ -564,14 +568,15 @@ ${coForm ? formNhanTin(p, keuGoi) : keuGoi ? ctaBand(esc(keuGoi.tieuDe), keuGoi)
 
   const html = pageShell({
     title: seo.title || `${p.name} — ${p.location} | ${p.priceText} | PaceLand`,
-    desc: seo.desc || stripTags(p.short) + ` ${p.type} ${p.segment.toLowerCase()}, ${p.size}, ${p.beds}, bàn giao ${p.handover}. Giá ${p.priceText.toLowerCase()}.`,
+    desc: (seo.desc || "").replace("{gia}", giaGon) || stripTags(p.short) + ` ${p.type} ${p.segment.toLowerCase()}, ${p.size}, ${p.beds}, bàn giao ${p.handover}. Giá ${p.priceText.toLowerCase()}.`,
     canonical,
-    ogImage: cover,
+    robots: "index, follow, max-image-preview:large",
+    ogImage: anhGui ? anhGui.url : cover,
     ogType: "website",
     ldTags: [ldTag("pl-ld-org", ORG_LD), thongTin ? ldTag("pl-ld-place", placeLd) : ldTag("pl-ld-product", productLd), ldTag("pl-ld-breadcrumb", breadcrumbLd(crumbs)), ...(faqLd ? [ldTag("pl-ld-faq", faqLd)] : [])],
     bodyMain,
-    ogImageAlt: seo.anhAlt || "",
-    ogImageSize: seo.anhCo || null,
+    ogImageAlt: anhGui ? anhGui.alt : seo.anhAlt || "",
+    ogImageSize: anhGui ? anhGui.co : seo.anhCo || null,
   });
   fs.writeFileSync(path.join(ROOT, "du-an", `${p.id}.html`), html);
   projectPages++;

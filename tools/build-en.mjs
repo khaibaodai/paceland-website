@@ -338,6 +338,7 @@ const TEL_PL = `<a href="tel:${PHONE}">${PHONE_TEXT}</a>`;
 /* ---------- nội dung từng trang ---------- */
 
 const NGAY_CAP_NHAT = "21 December 2026";
+const NGAY_MOI = "1 January 2027";       // trang dự án, Thao Dien, Thu Thiem: đã sửa theo số liệu mới
 
 const PAGES = [
   /* ====================== 1. TRANG CHU ====================== */
@@ -660,7 +661,7 @@ const PAGES = [
 <section class="en-hero en-hero--slim">
   <div class="container">
     <div>
-      <span class="eyebrow">Updated ${NGAY_CAP_NHAT}</span>
+      <span class="eyebrow">Updated ${NGAY_MOI}</span>
       <h1>Ranked by how much of it already exists</h1>
       <p class="sub">Most comparisons of this kind are sorted by price. For someone buying from another country, the more useful order is how much of the building is finished, because that decides how long your money sits with a developer before you hold anything.</p>
     </div>
@@ -760,8 +761,8 @@ const PAGES = [
           <tr>
             <td><b><a href="/en/the-prive.html">The Privé</a></b><br><small>Nam Rach Chiec &middot; Bluemarq Group</small></td>
             <td>&asymp; VND 133m per m&sup2;<br><small>ex-VAT, Jul 2026</small></td>
-            <td><b>Advanced, date open</b><br><small>handover not published</small></td>
-            <td>Construction is verifiable tower by tower, but the handover date has not been released. Settle it in the contract before paying.</td>
+            <td><b>Phase 1 topped out Nov 2026</b><br><small>first handovers expected from Q3 2027</small></td>
+            <td>Construction is verifiable, but no handover date has been published for each tower. Settle yours in the contract before paying.</td>
           </tr>
         </tbody>
       </table>
@@ -1160,7 +1161,7 @@ const PAGES = [
 <section class="en-hero en-hero--slim">
   <div class="container">
     <div>
-      <span class="eyebrow">Updated ${NGAY_CAP_NHAT}</span>
+      <span class="eyebrow">Updated ${NGAY_MOI}</span>
       <h1>Thao Dien: what you are actually buying into</h1>
       <p class="sub">Almost every foreign buyer in this city is shown Thao Dien within the first week. Very few are told that the ward of that name was abolished in 2025, that four of its streets are the subject of an active anti-flood project, or that prices inside this one neighbourhood vary by more than two to one. All three are on the public record.</p>
       <div class="lp-chips">
@@ -1245,8 +1246,8 @@ const PAGES = [
 
       <ul>
         <li><b><a href="/en/the-berkley.html">The Berkley</a></b> is in Thao Dien itself, on Vo Nguyen Giap, a few minutes' walk from An Phu station. Twenty-one floors and only <b>85 apartments</b>, already built, launched March 2026. The one in this area you can walk into before you buy. It is also the tightest foreign quota in the city at 25 units.</li>
-        <li><b><a href="/en/eaton-park.html">Eaton Park</a></b> is on Mai Chi Tho in An Phu: six towers, 1,980 apartments by Gamuda Land, all topped out, handover already running. Built for the landlord case, in the corridor where that case is strongest.</li>
-        <li><b><a href="/en/the-prive.html">The Privé</a></b> is further out at Nam Rach Chiec in An Phu, 3,175 apartments across twelve towers, at a materially lower price per square metre. Construction is well advanced, but the handover date has not been published, which is the open question on that one.</li>
+        <li><b><a href="/en/eaton-park.html">Eaton Park</a></b> is on Mai Chi Tho in An Phu: six towers, 1,980 apartments by Gamuda Land, all topped out in August 2026, handover expected from the third quarter of 2027. Built for the landlord case, in the corridor where that case is strongest.</li>
+        <li><b><a href="/en/the-prive.html">The Privé</a></b> is further out at Nam Rach Chiec in An Phu, 3,175 apartments across twelve towers, at a materially lower price per square metre. Phase 1 topped out in November 2026 and the first apartments are expected from the third quarter of 2027, but no date has been published for each tower, which is the open question on that one.</li>
       </ul>
       <h2>The spread inside one neighbourhood</h2>
       <p>The reference band for Thao Dien and An Phu together is VND 85&ndash;140m per square metre. The Berkley, inside Thao Dien, is quoted at around VND 250m. So the top of this one small area is roughly double the bottom of it, and the newest luxury tower sits above both.</p>
@@ -1353,7 +1354,7 @@ const PAGES = [
   /* ====================== 8. KHU THU THIEM ====================== */
   /* Cùng loại trang khu với mục 7. Khác Thảo Điền ở chỗ: KHÔNG có
      trang dự án tiếng Anh nào nằm trong Thủ Thiêm (Metropole là giao
-     dịch kín, Megapolis mới là đề xuất), nên trang này không dẫn
+     dịch kín, Metronas chưa mở bán), nên trang này không dẫn
      khách tới một căn hộ Thủ Thiêm — nó nói thẳng rằng gần như không
      mua mới được, rồi dẫn sang Thảo Điền / An Phú.
      vi: null vì bài /bai-viet/thu-thiem-2026-nguon-cung.html là bài
@@ -1371,12 +1372,12 @@ const PAGES = [
 <section class="en-hero en-hero--slim">
   <div class="container">
     <div>
-      <span class="eyebrow">Updated ${NGAY_CAP_NHAT}</span>
+      <span class="eyebrow">Updated ${NGAY_MOI}</span>
       <h1>Thu Thiem: thirty years on, and still mostly empty land</h1>
       <p class="sub">Every pitch for this city arrives at Thu Thiem eventually: 657 hectares in a bend of the river, directly opposite the old centre, now part of the site of Vietnam's international financial centre. All of that is real and on the statute book. What tends to be left out is that the project was approved in 1996, that much of the peninsula is still vacant, that eight of its plots went back to auction this year because the previous winners walked away from their deposits, and that there is very little here a foreign buyer can actually purchase today.</p>
       <div class="lp-chips">
         <span class="chip"><b>657</b> ha, approved in 1996</span>
-        <span class="chip"><b>0</b> Metro stations on the peninsula</span>
+        <span class="chip"><b>0</b> Metro stations open today</span>
         <span class="chip"><b>8</b> plots re-auctioned in 2026</span>
       </div>
     </div>
@@ -1387,11 +1388,11 @@ const PAGES = [
   <div class="container">
     <div class="en-prose en-prose--dark">
       <span class="eyebrow">Start here</span>
-      <h2>You almost certainly cannot buy a new apartment in Thu Thiem</h2>
-      <p>This is the first thing a foreign buyer should be told about Thu Thiem, and it is usually the last. The new-build market here is very nearly closed, for the simple reason that there is almost nothing finished to sell.</p>
-      <p>What exists: three delivered subdivisions of <b>The Metropole Thu Thiem</b>, handed over and now trading only as resale, with a fourth phase, The OpusK, scheduled for the second quarter of 2027. Beyond that there is a transit-oriented proposal at the Thu Thiem rail yard which has signed a memorandum with an operator but has published no product, no prices and no launch. And beyond that there is land.</p>
+      <h2>There is very little you can buy new in Thu Thiem</h2>
+      <p>This is the first thing a foreign buyer should be told about Thu Thiem, and it is usually the last. The new-build market here is very small, for the simple reason that there is almost nothing finished to sell.</p>
+      <p>What exists: three delivered subdivisions of <b>The Metropole Thu Thiem</b>, handed over and now trading only as resale, with a fourth phase, The OpusK, scheduled for the second quarter of 2027. Two projects in the Sala area, <a href="/du-an/sarene.html" hreflang="vi" lang="vi">Sarene</a> and <a href="/du-an/savila.html" hreflang="vi" lang="vi">Savila</a>, went on sale in September 2026 and are still under construction, with handover planned for late 2027. Beyond that there is <a href="/du-an/the-megapolis-thu-thiem.html" hreflang="vi" lang="vi">Metronas Thu Thiem</a>, beside the future Thu Thiem station, which announced its name and its first two towers on 14 December 2026 but has published no launch date and no prices. And beyond that there is land.</p>
       <p>That land has not been sold yet. <b>Eight plots in Thu Thiem, totalling more than 13.8 hectares, sit on Ho Chi Minh City's 2026 land-auction list</b>, and they are on it because earlier winning bidders either failed to complete their payment obligations or abandoned their deposits outright. A plot still being auctioned in 2026 is not an apartment anyone moves into before the 2030s.</p>
-      <p>So when you are offered "an apartment in Thu Thiem", it is almost always one of three things: a resale unit in a delivered Metropole phase, a unit in a project that is <i>near</i> Thu Thiem rather than in it, or a reservation in something that has not launched. Each of those can be a sensible purchase. They are three completely different transactions, with different risks, different paperwork and different prices, and the word Thu Thiem does not tell you which one you are being shown.</p>
+      <p>So when you are offered "an apartment in Thu Thiem", it is almost always one of three things: a resale unit in a delivered Metropole phase, a unit in a project that is <i>near</i> Thu Thiem rather than in it, or a unit in something that is still under construction or has not launched. Each of those can be a sensible purchase. They are three completely different transactions, with different risks, different paperwork and different prices, and the word Thu Thiem does not tell you which one you are being shown.</p>
       <p>We would rather put that at the top of the page than halfway through a sales call.</p>
     </div>
   </div>
@@ -1409,7 +1410,7 @@ const PAGES = [
           <tr><th scope="row">Where it is</th><td>A peninsula of about <b>657 hectares</b> inside a bend of the Saigon River, directly across the water from the old city centre. Administratively part of An Khanh ward, Ho Chi Minh City; formerly Thu Thiem ward of District 2, then of Thu Duc City.</td></tr>
           <tr><th scope="row">Approved</th><td><b>4 June 1996</b>, under Prime Minister Vo Van Kiet. Assembling the land took more than a decade and relocated close to <b>15,000 households</b>; clearance now stands above 99%. The city's stated public target is completion before 2030.</td></tr>
           <tr><th scope="row">Administration</th><td>Thu Thiem ward was dissolved on 1 July 2025 under Resolution 1685/NQ-UBTVQH15 and merged, together with Thao Dien, An Loi Dong, An Khanh and part of An Phu, into a single new ward named <b>An Khanh</b>. Your contract and your ownership certificate will say An Khanh.</td></tr>
-          <tr><th scope="row">Metro</th><td><b>None on the peninsula.</b> Line 1 runs underground from Ben Thanh to Ba Son, then crosses the river north of Thu Thiem and continues up the Hanoi Highway. The nearest station, <b>Ba Son</b>, is on the District 1 side, reached across the Ba Son Bridge. A Ben Thanh to Thu Thiem alignment appears on city planning drawings, with no confirmed line number and no date.</td></tr>
+          <tr><th scope="row">Metro</th><td><b>None open on the peninsula yet.</b> Line 1 runs underground from Ben Thanh to Ba Son, then crosses the river north of Thu Thiem and continues up the Hanoi Highway. The nearest station, <b>Ba Son</b>, is on the District 1 side, reached across the Ba Son Bridge. Metro Line 2 is coming: its underground section of about 6.8 km from Ben Thanh to Thu Thiem broke ground on 29 April 2026 and is planned to open from the third quarter of 2030, with stations on the peninsula.</td></tr>
           <tr><th scope="row">Road links</th><td><b>Ba Son Bridge</b>, called Thu Thiem 2 until it was renamed in June 2023, opened on 28 April 2022: six lanes, an 885.7 m cable-stayed span, a reported VND 3,080 to 3,100 billion. The <b>Saigon River tunnel</b> has carried Mai Chi Tho Boulevard beneath the river since 2011. Thu Thiem Bridge 1 connects to Binh Thanh.</td></tr>
           <tr><th scope="row">Thu Thiem Bridge 4</th><td>The city People's Council approved the investment policy in <b>early February 2026</b>: about VND 5,063 billion, roughly 2.16 km of which 1.635 km is bridge, construction targeted to start in the third quarter of 2026 and finish in the fourth quarter of 2028. We have found no published confirmation that it has started.</td></tr>
           <tr><th scope="row">Financial centre</th><td><b>Resolution 222/2025/QH15</b>, dated 27 June 2025 and in force from 1 September 2025, established Vietnam's International Financial Centre across Ho Chi Minh City and Da Nang. The Ho Chi Minh City footprint of roughly 898 hectares spans parts of Ben Thanh and Sai Gon wards as well as Thu Thiem, so Thu Thiem is one component of it, not the whole of it. A <b>9.2-hectare core</b> inside Thu Thiem is planned in the first phase to house the regulators, supervisors and specialist tribunals.</td></tr>
@@ -1444,7 +1445,7 @@ const PAGES = [
       <p>If someone shows you a Thu Thiem land-value chart, ask one question. Which of these transactions actually completed?</p>
       <h2>3,790 apartments, empty for eleven years</h2>
       <p>In the Binh Khanh area of Thu Thiem stand <b>3,790 resettlement apartments</b>, built for households displaced by the project and finished in <b>2015</b>. They were never occupied. Parts of them have degraded in the weather. The city tried to auction the block four times from 2017 onward and failed each time. The fifth attempt, on <b>11 December 2026</b>, finally succeeded: bidding opened above VND 18,253 billion and closed above <b>VND 18,313 billion</b>, which is roughly VND 4.8 billion per apartment by our own arithmetic, with the buyer named as a Vietnamese developer and more than VND 14,663 billion still to pay.</p>
-      <p>That sale is ten days old as we write. We have no view yet on what the buyer will do with the block, and nor does anyone else honestly.</p>
+      <p>That sale is three weeks old as we write. We have no view yet on what the buyer will do with the block, and nor does anyone else honestly.</p>
       <p>We include it because it is the clearest single illustration of what this place has been: a project where thousands of finished apartments can stand unused for over a decade a few hundred metres from land valued, on paper, at the highest figures in the country. Both facts are true at once. Any account of Thu Thiem that gives you only one of them is selling you something.</p>
       <h2>How the land was assembled, and what was found</h2>
       <p>Ho Chi Minh City's land acquisition for this project has been the subject of sustained official scrutiny. The Government Inspectorate concluded that a <b>4.3-hectare</b> area of the former Binh An ward fell outside the approved project boundary and that the city had departed from the approved plan in recovering it. A compensation package covering <b>331 households</b> was subsequently approved by the city's elected council, offering affected families a choice of cash, land or resettlement housing. Sixty-three serving and former officials received sanctions of varying severity over their roles. Most of the detailed published coverage runs from roughly 2018 to 2020, and we cannot verify from public sources what remains outstanding today.</p>
@@ -1480,8 +1481,8 @@ const PAGES = [
       <p>Three honest options, in the order most buyers end up choosing them.</p>
       <ul>
         <li><b>Buy resale in a delivered Metropole phase.</b> This is the only way to own a finished apartment inside Thu Thiem today. It is a private transaction at a private price, it sits well above the general Thu Thiem reference band, and the foreign quota in each of those buildings was largely allocated years ago, so availability depends on who happens to be selling. Our Vietnamese page for the project carries the current detail: <a href="/du-an/metropole-thu-thiem.html" hreflang="vi" lang="vi">The Metropole Thu Thiem</a>.</li>
-        <li><b>Buy across the bridge and keep the access.</b> The buildable, foreign-eligible stock in this half of the city is in <a href="/en/thao-dien.html">Thao Dien</a> and An Phu, a few kilometres east along Mai Chi Tho Boulevard, with two Metro Line 1 stations that Thu Thiem does not have. <a href="/en/the-berkley.html">The Berkley</a> is finished and walkable today; <a href="/en/eaton-park.html">Eaton Park</a> is handing over now. You get the proximity without the completion risk.</li>
-        <li><b>Wait, deliberately.</b> If you specifically want new-build in Thu Thiem, the honest advice is that the thing to watch is the land auctions, not the launch calendar. Nothing new gets built on plots that have not been sold. We will tell you when that changes, and we have no incentive to tell you early.</li>
+        <li><b>Buy across the bridge and keep the access.</b> The buildable, foreign-eligible stock in this half of the city is in <a href="/en/thao-dien.html">Thao Dien</a> and An Phu, a few kilometres east along Mai Chi Tho Boulevard, with two Metro Line 1 stations that Thu Thiem does not have. <a href="/en/the-berkley.html">The Berkley</a> is finished and walkable today; <a href="/en/eaton-park.html">Eaton Park</a> has topped out and is due to hand over from the third quarter of 2027. You get the proximity with far less completion risk.</li>
+        <li><b>Buy off-plan, or wait, deliberately.</b> If you specifically want new-build in Thu Thiem, Sarene and Savila are the two projects selling today. Savila's parcel is on the city's December 2026 list of projects open to foreign ownership; for Sarene we have not been able to confirm that. Being on the list is a starting point, not a guarantee that quota is left in a given tower, so ask for it in writing together with the sale-eligibility letter. Beyond those two, the thing to watch is the land auctions, not the launch calendar.</li>
       </ul>
       <h2>The thirty per cent cap, applied here</h2>
       <p>Foreign buyers may own no more than <b>30% of the apartments in any one apartment building</b>. The cap is counted per building, not per project and not per district, and the ceilings are not pooled. Our <a href="/en/foreign-ownership-vietnam.html">guide to foreign ownership in Vietnam</a> sets out the statute, the fifty-year term and what happens when you resell.</p>
@@ -1534,7 +1535,7 @@ const PAGES = [
             name: "Is there a Metro station in Thu Thiem?",
             acceptedAnswer: {
               "@type": "Answer",
-              text: "No. Metro Line 1 runs underground from Ben Thanh to Ba Son station, then crosses the Saigon River north of the Thu Thiem peninsula and continues up the Hanoi Highway, so no Line 1 station is on the peninsula itself. The nearest station is Ba Son, on the District 1 side, reached across the Ba Son Bridge. A Ben Thanh to Thu Thiem metro alignment appears on city planning drawings but has no confirmed line number or construction date."
+              text: "Not yet. Metro Line 1 runs underground from Ben Thanh to Ba Son station, then crosses the Saigon River north of the Thu Thiem peninsula and continues up the Hanoi Highway, so no Line 1 station is on the peninsula itself. The nearest station is Ba Son, on the District 1 side, reached across the Ba Son Bridge. Metro Line 2 is coming: its underground section of about 6.8 km from Ben Thanh to Thu Thiem broke ground on 29 April 2026 and is planned to open from the third quarter of 2030, with stations on the peninsula."
             }
           },
           {

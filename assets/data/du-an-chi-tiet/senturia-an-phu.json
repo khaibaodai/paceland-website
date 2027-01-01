@@ -1,7 +1,17 @@
 {
- "capNhat": "2026-09-15",
+ "capNhat": "2027-01-01",
+ "seo": {
+  "title": "Senturia An Phú Tiến Phước: giá, mặt bằng, pháp lý | PaceLand",
+  "desc": "Senturia An Phú có 355 căn nhà phố, nhà phố thương mại và biệt thự song lập ở Nam Rạch Chiếc. Giá tham khảo, mặt bằng, pháp lý, bàn giao từ 26/12/2026.",
+  "anhChiaSe": "https://khaibaodai.github.io/paceland-3d/tp-hcm/ho-so/senturia-an-phu-chia-se.jpg",
+  "altChiaSe": "Phối cảnh Senturia An Phú, kèm chữ 355 nhà phố, biệt thự, khu Nam Rạch Chiếc và logo PaceLand"
+ },
+ "banDo3D": {
+  "url": "/3d/tp-hcm.html#senturia-an-phu",
+  "label": "Xem vị trí trên bản đồ 3D"
+ },
  "tongQuan": {
-  "intro": "Senturia An Phú là khu nhà ở thấp tầng của Tiến Phước; pháp nhân đứng tên dự án là Công ty TNHH Bất động sản Nguyên Phương, thành viên Công ty CP Bất động sản Tiến Phước. Tên pháp lý là Khu nhà ở thấp tầng OTM4 trong khu dân cư Nam Rạch Chiếc, phường Bình Trưng (An Phú, Quận 2 cũ). Khu đất 8,6 ha mặt tiền đường Song Hành cao tốc TP.HCM – Long Thành – Dầu Giây, 1 cạnh giáp rạch Mương Kênh, có **355 căn** gồm 202 nhà phố liên kế, 91 nhà phố thương mại và 62 biệt thự song lập; 1,29 ha dành cho công viên trung tâm, mặt nước và tiện ích. Khởi công tháng 12/2024, cất nóc ngày 29/12/2025, chủ đầu tư đặt mốc bàn giao từ quý IV/2026.",
+  "intro": "Senturia An Phú là khu nhà ở thấp tầng của Tiến Phước; pháp nhân đứng tên dự án là Công ty TNHH Bất động sản Nguyên Phương, thành viên Công ty CP Bất động sản Tiến Phước. Tên pháp lý là Khu nhà ở thấp tầng OTM4 trong khu dân cư Nam Rạch Chiếc, phường Bình Trưng (An Phú, Quận 2 cũ). Khu đất 8,6 ha mặt tiền đường Song Hành cao tốc TP.HCM – Long Thành – Dầu Giây, 1 cạnh giáp rạch Mương Kênh, có **355 căn** gồm 202 nhà phố liên kế, 91 nhà phố thương mại và 62 biệt thự song lập; 1,29 ha dành cho công viên trung tâm, mặt nước và tiện ích. Khởi công tháng 12/2024, cất nóc ngày 29/12/2025; chủ đầu tư bắt đầu bàn giao từ ngày 26/12/2026.",
   "thongSo": [
    {
     "label": "Tên thương mại",
@@ -69,7 +79,7 @@
    },
    {
     "label": "Bàn giao",
-    "value": "Từ quý IV/2026 theo chủ đầu tư; lịch thanh toán ghi thông báo bàn giao không trễ hơn 25/6/2027"
+    "value": "Đợt đầu từ 26/12/2026; lịch thanh toán ghi thông báo bàn giao không trễ hơn 25/6/2027"
    }
   ],
   "chiSo": [
@@ -90,8 +100,8 @@
    },
    {
     "label": "Bàn giao",
-    "value": "Quý IV/2026",
-    "note": "cất nóc 29/12/2025"
+    "value": "26/12/2026",
+    "note": "ngày bắt đầu bàn giao đợt đầu"
    }
   ]
  },
@@ -108,7 +118,7 @@
   "lyDo": [
    {
     "title": "Trả 30 % là nhận nhà",
-    "text": "Lịch thanh toán 48 tháng của chủ đầu tư: đặt cọc 500 triệu, ký hợp đồng mua bán 10 % (đã gồm cọc), 1 tháng sau 5 %, đến khi có thông báo bàn giao — dự kiến quý IV/2026 — trả thêm 15 %, và 5 % cuối khi nhận giấy chứng nhận. **65 %** còn lại ngân hàng giải ngân, chủ đầu tư hỗ trợ lãi suất 0 % trong 24 tháng đầu."
+    "text": "Lịch thanh toán 48 tháng của chủ đầu tư: đặt cọc 500 triệu, ký hợp đồng mua bán 10 % (đã gồm cọc), 1 tháng sau 5 %, đến khi có thông báo bàn giao trả thêm 15 %, và 5 % cuối khi nhận giấy chứng nhận. **65 %** còn lại ngân hàng giải ngân, chủ đầu tư hỗ trợ lãi suất 0 % trong 24 tháng đầu."
    },
    {
     "title": "Ân hạn nợ gốc 48 tháng",
@@ -152,8 +162,8 @@
   ]
  },
  "tienDo": {
-  "capNhat": "Tháng 6/2026",
-  "intro": "Theo bảng tiến độ trên website chủ đầu tư: khởi công đào móng, ép cọc toàn khu tháng 12/2024; tháng 6/2025 xong phần thô tầng trệt và tầng lửng các block đầu tiên; cất nóc ngày 29/12/2025. Đến cuối tháng 6/2026 **hơn 90 %** khối lượng xây thô đã xong, các dãy nhà phố vườn, nhà phố thương mại và biệt thự song lập đang tô mặt ngoài, lắp hệ cửa kính; quý III/2026 trải nhựa đường nội khu, bó vỉa hè và làm cảnh quan để bàn giao từ quý IV/2026. Tuổi Trẻ ngày 2/6/2026 ghi nhận công trường bằng flycam với cùng mốc bàn giao quý IV/2026.",
+  "capNhat": "Tháng 12/2026",
+  "intro": "Theo bảng tiến độ trên website chủ đầu tư: khởi công đào móng, ép cọc toàn khu tháng 12/2024; tháng 6/2025 xong phần thô tầng trệt và tầng lửng các block đầu tiên; cất nóc ngày 29/12/2025. Đến cuối tháng 6/2026 **hơn 90 %** khối lượng xây thô đã xong, các dãy nhà phố vườn, nhà phố thương mại và biệt thự song lập đang tô mặt ngoài, lắp hệ cửa kính; quý III/2026 trải nhựa đường nội khu, bó vỉa hè và làm cảnh quan để bàn giao từ quý IV/2026. Ngày 26/12/2026 chủ đầu tư bắt đầu đón khách nhận nhà; theo [VnExpress ngày 28/12/2026](https://vnexpress.net/senturia-an-phu-don-nhung-chu-nhan-dau-tien-ve-an-cu-5160852.html), đường nội khu, công viên và hồ cảnh quan khi đó còn đang hoàn thiện.",
   "moc": [
    {
     "label": "Khởi công",
@@ -173,7 +183,7 @@
    },
    {
     "label": "Bàn giao",
-    "value": "Từ quý IV/2026"
+    "value": "Đợt đầu từ 26/12/2026"
    },
    {
     "label": "Nhà mẫu",
@@ -314,8 +324,8 @@
     "text": "Quyết định giao đất 5452/QĐ-UBND (13/10/2017), quy hoạch 1/500 số 895/QĐ-UBND (17/4/2018), chấp thuận chủ trương đầu tư 7348/QĐ-UBND (27/5/2025), giấy phép xây dựng 05/GPXD (8/8/2025), cam kết bảo lãnh của OCB (6/11/2025) và văn bản đủ điều kiện bán 13775/SXD-PTĐT (23/4/2026) — chủ đầu tư công bố đủ số văn bản trên website. Tuổi Trẻ 27/5/2026 ghi dự án đã đủ điều kiện ký hợp đồng mua bán sau khi được thành phố gỡ vướng thủ tục."
    },
    {
-    "title": "Nhận nhà cuối 2026, không chờ 3 năm",
-    "text": "Cất nóc 29/12/2025, xây thô hơn 90 % vào cuối tháng 6/2026, bàn giao từ quý IV/2026 theo chủ đầu tư. Nhà thấp tầng đã có hình hài, anh/chị đến công trường là đối chiếu được tiến độ với lời chào bán."
+    "title": "Đã bàn giao đợt đầu, không chờ 3 năm",
+    "text": "Cất nóc 29/12/2025, bàn giao đợt đầu từ 26/12/2026. Đường nội khu, công viên và hồ cảnh quan còn đang hoàn thiện, anh/chị đến tận nơi là đối chiếu được nhà thật với lời chào bán."
    },
    {
     "title": "Trả 30 % đến khi nhận nhà, ân hạn gốc 48 tháng",
@@ -377,7 +387,7 @@
   },
   {
    "q": "Senturia An Phú khi nào bàn giao?",
-   "a": "Senturia An Phú cất nóc ngày 29/12/2025, đến cuối tháng 6/2026 xây thô hơn 90 %; chủ đầu tư đặt mốc bàn giao từ quý IV/2026 và lịch thanh toán ghi thông báo bàn giao không trễ hơn ngày 25/6/2027. Tuổi Trẻ ngày 27/5 và 2/6/2026 cũng ghi mốc bàn giao quý IV/2026."
+   "a": "Senturia An Phú bàn giao đợt đầu từ ngày 26/12/2026, theo [VnExpress ngày 28/12/2026](https://vnexpress.net/senturia-an-phu-don-nhung-chu-nhan-dau-tien-ve-an-cu-5160852.html); đường nội khu, công viên và hồ cảnh quan khi đó còn đang hoàn thiện. Lịch thanh toán ghi thông báo bàn giao không trễ hơn ngày 25/6/2027."
   },
   {
    "q": "Senturia An Phú đã đủ điều kiện bán chưa, pháp lý thế nào?",

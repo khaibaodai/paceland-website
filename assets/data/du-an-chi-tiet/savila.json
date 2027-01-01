@@ -1,0 +1,378 @@
+{
+  "capNhat": "2027-01-01",
+  "seo": {
+    "title": "Savila Sala Thủ Thiêm: 56 Sky Villa, diện tích, tiến độ | PaceLand",
+    "desc": "Savila có 2 tháp 12 tầng, 56 căn hộ rộng khoảng 274–290 m² ở phía nam khu đô thị Sala, Thủ Thiêm. Diện tích, tiện ích, tiến độ, pháp lý, có ghi nguồn.",
+    "anhAlt": "Mô hình 3D hai tháp căn hộ Savila ở phía nam khu đô thị Sala, phía sau là Sarene và trung tâm Quận 1 cũ",
+    "anhChiaSe": "https://khaibaodai.github.io/paceland-3d/tp-hcm/ho-so/savila-chia-se.jpg",
+    "altChiaSe": "Mô hình 3D hai tháp Savila, kèm chữ 2 tháp, 56 căn hộ, khu đô thị Sala và logo PaceLand"
+  },
+  "banDo3D": {
+    "url": "/3d/tp-hcm.html#savila",
+    "label": "Xem vị trí trên bản đồ 3D"
+  },
+  "mucLuc": [
+    {
+      "ten": "Vị trí",
+      "id": "vi-tri"
+    },
+    {
+      "ten": "Giá",
+      "id": "gia"
+    },
+    {
+      "ten": "So với Sarene",
+      "id": "so-sanh"
+    },
+    {
+      "ten": "Hỏi nhanh",
+      "id": "hoi-nhanh"
+    }
+  ],
+  "tongQuan": {
+    "intro": "Số liệu lấy từ tài liệu của chủ đầu tư (bản tháng 7 và tháng 11/2026), CafeLand và báo chí. Chỗ nào các nguồn lệch nhau, chúng tôi nói rõ.",
+    "chiSo": [
+      {
+        "label": "Căn hộ",
+        "value": "56",
+        "note": "chưa kể 40 căn khối đế"
+      },
+      {
+        "label": "Số tháp",
+        "value": "2",
+        "note": "cao 12 tầng, 3 tầng hầm"
+      },
+      {
+        "label": "Mỗi tầng một tháp",
+        "value": "4 căn",
+        "note": "căn nào cũng ở góc"
+      },
+      {
+        "label": "Dự kiến bàn giao",
+        "value": "9/2027",
+        "note": "theo chủ đầu tư, tháng 9/2026"
+      }
+    ],
+    "thongSo": [
+      {
+        "label": "Tên đầy đủ",
+        "value": "Savila – Sky Villa Collection"
+      },
+      {
+        "label": "Tên pháp lý",
+        "value": "Chung cư C2, dự án thành phần số 6, Khu III",
+        "note": "Theo CafeLand"
+      },
+      {
+        "label": "Chủ đầu tư",
+        "value": "Công ty CP Đầu tư Địa ốc Đại Quang Minh",
+        "note": "Thành viên THACO"
+      },
+      {
+        "label": "Phân phối, vận hành",
+        "value": "THISO",
+        "note": "Thành viên THACO"
+      },
+      {
+        "label": "Địa chỉ",
+        "value": "Lô C2, góc đường Hoàng Thế Thiện và trục nối Sala Bắc – Nam, phường An Khánh, TP.HCM",
+        "note": "Thủ Thiêm, Quận 2 cũ"
+      },
+      {
+        "label": "Diện tích đất",
+        "value": "6.803 m²"
+      },
+      {
+        "label": "Mật độ xây dựng",
+        "value": "Khối đế 73 %, khối tháp 60 %"
+      },
+      {
+        "label": "Hệ số sử dụng đất",
+        "value": "4,86 lần"
+      },
+      {
+        "label": "Số tầng",
+        "value": "12 tầng, 3 tầng hầm",
+        "note": "Tầng 1–3 căn khối đế, tầng 4 tiện ích, tầng 5–11 căn hộ, tầng 12 sân thượng tiện ích"
+      },
+      {
+        "label": "Số căn",
+        "value": "56 căn hộ, 40 căn khối đế"
+      },
+      {
+        "label": "Thiết kế",
+        "value": "DP Consulting"
+      },
+      {
+        "label": "Tổng thầu",
+        "value": "SOL E&C"
+      },
+      {
+        "label": "Động thổ",
+        "value": "3/4/2026"
+      },
+      {
+        "label": "Dự kiến bàn giao",
+        "value": "Tháng 9/2027"
+      }
+    ]
+  },
+  "tienDo": {
+    "capNhat": "Tháng 10/2026",
+    "intro": "Dự án động thổ ngày 3/4/2026. [CafeLand ghi](https://cafeland.vn/du-an/savila-sala-thu-thiem-6446.html) tới tháng 10/2026 công trình đã lên cốt 0.00 (ngang mặt đất) và đang đổ sàn các tầng nổi. Chúng tôi chưa tìm thấy thông tin mới hơn về số tầng đã xong.",
+    "moc": [
+      {
+        "label": "3/4/2026",
+        "value": "Động thổ"
+      },
+      {
+        "label": "3/9/2026",
+        "value": "Báo chí đưa tin mở bán Savila cùng Sarene"
+      },
+      {
+        "label": "Tháng 10/2026",
+        "value": "Lên cốt 0.00, đang đổ sàn các tầng nổi"
+      },
+      {
+        "label": "Tháng 9/2027",
+        "value": "Dự kiến bàn giao"
+      }
+    ]
+  },
+  "viTri": {
+    "intro": "Savila nằm phía nam đại lộ Mai Chí Thọ, trên đường Hoàng Thế Thiện. Phía tây, qua trục nối Sala Bắc – Nam, là chung cư Sarina; phía nam là trường Việt Úc và khu nhà phố Sari Town.",
+    "image": {
+      "src": "https://khaibaodai.github.io/paceland-3d/tp-hcm/ho-so/savila-vi-tri.webp",
+      "w": 1600,
+      "h": 1160,
+      "srcNho": "https://khaibaodai.github.io/paceland-3d/tp-hcm/ho-so/savila-vi-tri-dien-thoai.webp",
+      "wNho": 1000,
+      "hNho": 940,
+      "alt": "Vị trí Savila trong khu đô thị Sala, Thủ Thiêm, so với cầu Ba Son, Landmark 81 và metro số 1",
+      "note": "Vị trí Savila nhìn từ phía nam lên phía bắc, chụp từ [bản đồ 3D TP.HCM của PaceLand](/3d/tp-hcm.html#savila). Khối nhà dự án là mô hình minh họa."
+    },
+    "khoangCach": [
+      {
+        "label": "Trường Quốc tế Việt Úc (Sala)",
+        "value": "0,12 km"
+      },
+      {
+        "label": "Thiso Mall Sala",
+        "value": "0,9 km"
+      },
+      {
+        "label": "Cầu Ba Son",
+        "value": "2,1 km"
+      },
+      {
+        "label": "Landmark 81",
+        "value": "2,4 km"
+      },
+      {
+        "label": "Ga Ba Son, metro số 1",
+        "value": "2,4 km"
+      },
+      {
+        "label": "Bệnh viện Quốc tế Mỹ (AIH)",
+        "value": "2,8 km"
+      },
+      {
+        "label": "Chợ Bến Thành",
+        "value": "3,4 km"
+      },
+      {
+        "label": "Sân bay Tân Sơn Nhất",
+        "value": "9,3 km"
+      }
+    ],
+    "note": "Khoảng cách đường chim bay, PaceLand đo trên bản đồ 3D. Đường xe chạy sẽ dài hơn.",
+    "diem": [
+      {
+        "title": "Metro số 2 còn vài năm nữa",
+        "text": "Chủ đầu tư giới thiệu hai ga ở hai cửa ngõ khu đô thị của metro số 2. Đoạn Bến Thành – Thủ Thiêm khởi công ngày 29/4/2026, mục tiêu hoàn thành năm 2030 và tới cuối năm 2026 [vẫn đang hoàn thiện thiết kế](https://vietnam.vn/tien-do-8-tuyen-metro-trong-diem-tai-tp-hcm-ba-tuyen-du-kien-khoi-cong-ngay-4-1-2027). Nghĩa là trong vài năm đầu ở đây, anh/chị đi lại bằng đường bộ qua cầu Ba Son, cầu Thủ Thiêm và hầm sông Sài Gòn."
+      },
+      {
+        "title": "Hỏi trước về các lô kế bên",
+        "text": "Phía bắc, bên kia đường Hoàng Thế Thiện, là lô làm trung tâm thương mại; phía đông, bên kia đường Bùi Thiện Ngộ, là lô C3. Savila chỉ cao 12 tầng, nên chiều cao được duyệt của hai lô này ảnh hưởng nhiều tới tầm nhìn."
+      }
+    ]
+  },
+  "tienIch": {
+    "tieuDe": "Tiện ích",
+    "intro": "Mỗi tháp có hai tầng tiện ích riêng: tầng 4 và sân thượng tầng 12. Danh mục theo tài liệu của chủ đầu tư:",
+    "items": [
+      "Sân thượng: hồ bơi vô cực ion muối 30 m, jacuzzi",
+      "Sân thượng: hồ bơi và khu chơi nước cho trẻ em",
+      "Sân thượng: vườn treo, lối dạo, lounge",
+      "Tầng 4: khu tắm khoáng, xông hơi, phòng massage",
+      "Tầng 4: phòng thể thao, mini golf, đường đi bộ",
+      "Tầng 4: phòng giải trí gia đình, khu chơi trong nhà cho trẻ em",
+      "Tầng 4: phòng tiệc riêng, khu nướng ngoài trời",
+      "Tầng 4: không gian làm việc, sảnh đa năng"
+    ]
+  },
+  "loaiCan": [
+    {
+      "name": "Panorama Villa",
+      "dienTich": "289,1–289,9 m²",
+      "text": "28 căn: 14 căn “view mở” và 14 căn “view tĩnh” theo cách gọi của chủ đầu tư. Diện tích sàn khoảng 312–313 m²."
+    },
+    {
+      "name": "Garden Villa",
+      "dienTich": "273,8 m²",
+      "text": "28 căn. Diện tích sàn 293,2 m²."
+    },
+    {
+      "name": "Căn khối đế",
+      "dienTich": "231–329,7 m² sàn",
+      "text": "40 căn ba tầng ở tầng 1–3, mỗi tháp 20 căn, vừa mở cửa hàng vừa ở được."
+    }
+  ],
+  "mucRieng": [
+    {
+      "id": "gia",
+      "title": "Giá Savila bao nhiêu?",
+      "intro": "Tính tới ngày 1/1/2027, chủ đầu tư **chưa công bố bảng giá ra công chúng**, nên trang này không ghi giá từng căn. CafeLand ghi [giá tham khảo trên thị trường từ 184 triệu đồng/m²](https://cafeland.vn/du-an/savila-sala-thu-thiem-6446.html), cập nhật ngày 19/12/2026. Znews ngày 10/12/2026 lại ghi [giá chào bán khoảng 250 triệu đồng/m²](https://znews.vn/thu-thiem-sap-co-them-ca-nghin-can-ho-moi-post1700122.html). Hai nguồn chênh nhau nhiều, và đều không phải bảng giá của chủ đầu tư, nên anh/chị hỏi giá đúng căn mình xem.",
+      "note": "Anh/chị cần giá của một căn cụ thể, PaceLand hỏi rồi gửi lại kèm nguồn."
+    },
+    {
+      "id": "so-sanh",
+      "title": "Sarene hay Savila?",
+      "intro": "Hai dự án cùng chủ đầu tư, cùng nằm trong khu đô thị Sala và được giới thiệu cùng đợt, nhưng hợp với hai nhu cầu khác nhau. Sarene có nhiều cỡ căn để chọn. Savila chỉ có căn lớn, ít hàng xóm.",
+      "bang": [
+        {
+          "label": "Vị trí",
+          "value": "Sarene: phía bắc đại lộ Mai Chí Thọ. Savila: phía nam, gần trường Việt Úc"
+        },
+        {
+          "label": "Quy mô",
+          "value": "Sarene: 4 tháp 25 tầng, 493 căn hộ. Savila: 2 tháp 12 tầng, 56 căn hộ"
+        },
+        {
+          "label": "Diện tích thông thủy",
+          "value": "Sarene: khoảng 68–180 m². Savila: khoảng 274–290 m²"
+        },
+        {
+          "label": "Số căn mỗi tầng",
+          "value": "Sarene: 8–9 căn ở Residence, 3–4 căn ở Edition. Savila: 4 căn"
+        },
+        {
+          "label": "Nhà bàn giao thế nào",
+          "value": "Sarene: Residence hoàn thiện cơ bản, Edition giao thô. Savila: giao thô"
+        },
+        {
+          "label": "Dự kiến bàn giao",
+          "value": "Sarene: tháng 12/2027. Savila: tháng 9/2027"
+        }
+      ]
+    }
+  ],
+  "diemNoiBat": {
+    "intro": "Ba điều PaceLand thấy nên cân nhắc trước khi chọn căn ở đây:",
+    "items": [
+      {
+        "title": "Riêng tư",
+        "text": "Cả hai tháp chỉ có 56 căn hộ. Mỗi tầng 4 căn nhưng chia hai sảnh, nên mỗi sảnh chỉ phục vụ 2 căn một tầng; căn nào cũng có thang máy riêng lên tận nhà."
+      },
+      {
+        "title": "Giao thô",
+        "text": "Toàn bộ căn hộ bàn giao thô. Với nhà rộng gần 290 m², chi phí và thời gian làm nội thất là khoản lớn, anh/chị nên tính luôn từ đầu."
+      },
+      {
+        "title": "Chi phí hằng tháng",
+        "text": "Phí quản lý chung cư thường tính theo mét vuông, nên căn lớn đóng nhiều hơn hẳn căn thường. Hỏi mức phí dự kiến trước khi quyết định."
+      }
+    ]
+  },
+  "phapLy": {
+    "intro": "Những văn bản liên quan mà PaceLand tìm thấy trên nguồn công khai tới ngày 1/1/2027:",
+    "items": [
+      "Quyết định 4856/QĐ-UBND ngày 11/9/2017 của UBND TP.HCM: chấp thuận đầu tư các dự án thành phần số 1 đến số 7 thuộc Khu III, phía nam đường Mai Chí Thọ",
+      "Danh mục nhà ở mà tổ chức, cá nhân nước ngoài được sở hữu, UBND TP.HCM công bố tháng 12/2026: [có dự án thành phần số 1 đến số 7 của Khu III](https://cafef.vn/4-du-an-nha-o-co-tong-dien-tich-dat-900000m2-cua-dai-quang-minh-duoc-ban-cho-nguoi-nuoc-ngoai-188261208160721193.chn)"
+    ],
+    "note": "Chúng tôi **chưa tìm thấy** giấy phép xây dựng, bảo lãnh ngân hàng và văn bản xác nhận Savila đủ điều kiện bán nhà ở hình thành trong tương lai trên nguồn công khai. Trước khi đặt cọc, anh/chị yêu cầu bên bán cho xem đủ ba giấy này và hỏi rõ căn định mua có đang thế chấp hay không."
+  },
+  "chuDauTu": {
+    "ten": "Công ty CP Đầu tư Địa ốc Đại Quang Minh (thành viên THACO)",
+    "text": "Công ty thành lập ngày 22/3/2011, trụ sở tại 10 Mai Chí Thọ, phường An Khánh, là chủ đầu tư khu đô thị Sala và cầu Ba Son (tên cũ: cầu Thủ Thiêm 2). Sala tạm ngưng xây mới từ năm 2018; Sarene, khởi công ngày 13/1/2026, mở đầu giai đoạn xây dựng tiếp theo. Việc phân phối và vận hành do THISO, một thành viên khác của THACO, phụ trách."
+  },
+  "faq": [
+    {
+      "q": "Savila ở đâu?",
+      "a": "Savila ở lô C2, góc đường Hoàng Thế Thiện và trục nối Sala Bắc – Nam, phường An Khánh, TP.HCM (Thủ Thiêm, Quận 2 cũ), thuộc phân khu phía nam của khu đô thị Sala, cạnh trường Việt Úc."
+    },
+    {
+      "q": "Savila có bao nhiêu căn?",
+      "a": "Savila có 2 tháp cao 12 tầng với 56 căn hộ ở tầng 5–11, mỗi tầng một tháp 4 căn, cộng 40 căn khối đế ba tầng ở tầng 1–3."
+    },
+    {
+      "q": "Căn hộ Savila rộng bao nhiêu?",
+      "a": "Diện tích thông thủy khoảng 273,8 m² với Garden Villa và 289–290 m² với Panorama Villa. Diện tích sàn tương ứng khoảng 293 và 312–313 m². Mặt bằng mẫu vẽ 4 phòng ngủ."
+    },
+    {
+      "q": "Giá Savila bao nhiêu một mét vuông?",
+      "a": "Chủ đầu tư chưa công bố bảng giá ra công chúng. Znews ngày 10/12/2026 ghi giá chào bán khoảng 250 triệu đồng/m², còn CafeLand ghi giá tham khảo từ 184 triệu đồng/m² (19/12/2026). Hai con số này chỉ để tham khảo."
+    },
+    {
+      "q": "Khi nào Savila bàn giao?",
+      "a": "Chủ đầu tư dự kiến bàn giao vào tháng 9/2027, theo thông tin báo Tiền Phong đăng ngày 3/9/2026. Dự án động thổ ngày 3/4/2026. Nhà bàn giao thô."
+    },
+    {
+      "q": "Người nước ngoài có mua được Savila không?",
+      "a": "Savila là dự án thành phần số 6 của Khu III theo CafeLand, và dự án thành phần số 1 đến số 7 của khu này nằm trong danh mục nhà ở người nước ngoài được sở hữu do UBND TP.HCM công bố tháng 12/2026. Luật Nhà ở giới hạn người nước ngoài sở hữu không quá 30 % số căn hộ trong một tòa chung cư, nên cần hỏi tòa đó còn chỗ hay không."
+    },
+    {
+      "q": "Savila khác Sarene thế nào?",
+      "a": "Savila ở phía nam đại lộ Mai Chí Thọ, chỉ có 56 căn lớn khoảng 274–290 m², giao thô. Sarene ở phía bắc, có 493 căn từ khoảng 68 tới 180 m²; tháp Residence giao hoàn thiện cơ bản, tháp Edition giao thô."
+    }
+  ],
+  "nguon": [
+    {
+      "ten": "Tài liệu giới thiệu dự án của chủ đầu tư, tháng 7 và tháng 11/2026",
+      "url": ""
+    },
+    {
+      "ten": "savila.vn",
+      "url": "https://savila.vn/"
+    },
+    {
+      "ten": "Tiền Phong, 3/9/2026",
+      "url": "https://tienphong.vn/chinh-thuc-mo-ban-hai-du-an-sarene-va-savila-post1873429.tpo"
+    },
+    {
+      "ten": "CafeLand, cập nhật 19/12/2026",
+      "url": "https://cafeland.vn/du-an/savila-sala-thu-thiem-6446.html"
+    },
+    {
+      "ten": "CafeF về danh mục nhà ở cho người nước ngoài",
+      "url": "https://cafef.vn/4-du-an-nha-o-co-tong-dien-tich-dat-900000m2-cua-dai-quang-minh-duoc-ban-cho-nguoi-nuoc-ngoai-188261208160721193.chn"
+    },
+    {
+      "ten": "Znews về nguồn cung Thủ Thiêm, 10/12/2026",
+      "url": "https://znews.vn/thu-thiem-sap-co-them-ca-nghin-can-ho-moi-post1700122.html"
+    }
+  ],
+  "keuGoi": {
+    "tieuDe": "Hỏi PaceLand về Savila",
+    "moTa": "Để lại số, PaceLand gọi lại trong ngày để cùng anh/chị đọc mặt bằng, diện tích và so Savila với các dự án khác ở Thủ Thiêm. Miễn phí.",
+    "nut": "Hỏi về Savila",
+    "form": {
+      "nhuCau": [
+        "Mua để ở",
+        "Mua để đầu tư",
+        "So sánh dự án ở Thủ Thiêm",
+        "Hỏi thông tin dự án"
+      ],
+      "camOn": "Đã nhận thông tin. PaceLand gọi lại anh/chị trong ngày.",
+      "note": "Bằng việc gửi, anh/chị đồng ý để PaceLand liên hệ về dự án này."
+    }
+  },
+  "lienQuan": {
+    "tieuDe": "Dự án khác ở Thủ Thiêm",
+    "ids": [
+      "sarene",
+      "metropole-thu-thiem",
+      "the-megapolis-thu-thiem"
+    ]
+  }
+}
