@@ -1696,7 +1696,7 @@ const PAGES = [
 <p>These are protected by the Vietnamese Law on Intellectual Property. Copyright exists from the moment a work is created, whether or not it is registered.</p>`],
         ["others", "What belongs to others", dsPl([
           "Project names, logos, renderings, floor plans and sales documents belong to the developers or other rights holders. We use them to present the projects.",
-          'Map data belongs to <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap contributors</a> (ODbL licence), Overture Maps, Google Open Buildings, Microsoft and Copernicus. Satellite images belong to Esri, Maxar and Earthstar Geographics.',
+          'Map data belongs to <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap contributors</a> (ODbL licence), Overture Maps, Google Open Buildings, Microsoft, Copernicus and ESA WorldCover. Satellite images belong to Esri, Maxar and Earthstar Geographics.',
           "Open-source libraries such as three.js, and fonts, follow their own licences.",
           "Images and figures quoted from the press and state documents belong to the source named beside them."
         ])],
